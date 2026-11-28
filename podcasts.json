@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:23:30+00:00",
+  "updated": "2026-11-28T15:35:56+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -8,9 +8,9 @@
       "blurb": "WSJ's flagship news brief: the top business and market stories in about 10-15 minutes, twice a day. The easiest daily habit of the five.",
       "apple": "https://podcasts.apple.com/us/podcast/wsj-whats-news/id152016440",
       "latest": {
-        "title": "Is Medicare for All Within Reach? (A.M. Edition for Nov. 25)",
+        "title": "The Growing Cost of Caring for America's Aging Population (P.M. Edition for Nov. 25)",
         "date": "Wed, 25 Nov 2026",
-        "url": "https://www.wsj.com/podcasts/whats-news"
+        "url": "https://podcasts.apple.com/us/podcast/the-growing-cost-of-caring-for-americas-aging-population/id152016440?i=1000804079818"
       }
     },
     {
@@ -29,8 +29,8 @@
       "apple": "https://podcasts.apple.com/us/podcast/thoughts-on-the-market/id1466686717",
       "web": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
       "latest": {
-        "title": "Holiday Shopping in 2026: Higher Spending, Fewer Bags",
-        "date": "Wed, 25 Nov 2026",
+        "title": "Giving Thanks After a Bumpy Year in Markets",
+        "date": "Fri, 27 Nov 2026",
         "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market"
       }
     },
@@ -59,7 +59,7 @@
     {
       "show": "Thoughts on the Market",
       "from": "Morgan Stanley",
-      "title": "Holiday Shopping in 2026: Higher Spending, Fewer Bags",
+      "title": "Giving Thanks After a Bumpy Year in Markets",
       "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market"
     },
     {
@@ -71,8 +71,8 @@
     {
       "show": "What's News",
       "from": "The Wall Street Journal",
-      "title": "Tech Stocks Recover After U.S. Wipeout",
-      "url": "https://podcasts.apple.com/us/podcast/wsj-whats-news/id152016440"
+      "title": "The Growing Cost of Caring for America's Aging Population",
+      "url": "https://podcasts.apple.com/us/podcast/the-growing-cost-of-caring-for-americas-aging-population/id152016440?i=1000804079818"
     }
   ],
   "wsj": {
