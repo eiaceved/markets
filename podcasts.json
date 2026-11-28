@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T15:19:41+00:00",
+  "updated": "2026-11-28T15:23:30+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -57,16 +57,16 @@
   ],
   "latest": [
     {
-      "show": "The Markets",
-      "from": "Goldman Sachs",
-      "title": "The Outlook for Retail Stocks as Black Friday Approaches",
-      "url": "https://www.goldmansachs.com/podcasts/the-markets"
-    },
-    {
       "show": "Thoughts on the Market",
       "from": "Morgan Stanley",
       "title": "Holiday Shopping in 2026: Higher Spending, Fewer Bags",
       "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market"
+    },
+    {
+      "show": "The Markets",
+      "from": "Goldman Sachs",
+      "title": "The Outlook for Retail Stocks as Black Friday Approaches",
+      "url": "https://www.goldmansachs.com/podcasts/the-markets"
     },
     {
       "show": "What's News",
