@@ -1,6 +1,6 @@
 {
  "label": "Saturday, November 28, 2026 · weekend edition",
- "updated": "2026-11-29T00:32:59+00:00",
+ "updated": "2026-11-29T14:49:59+00:00",
  "items": [
   {
    "source": "Yahoo Finance",
@@ -63,6 +63,11 @@
    "name": "Gold",
    "value": 3668.5,
    "chg": "+2.91%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 59969.0,
+   "chg": "+1.29%"
   }
  ],
  "podcasts": {
