@@ -1,6 +1,6 @@
 {
  "label": "Sunday, November 29, 2026 · weekend edition",
- "updated": "2026-11-29T18:13:18+00:00",
+ "updated": "2026-11-29T20:36:25+00:00",
  "items": [
   {
    "source": "NPR",
@@ -62,12 +62,12 @@
   {
    "name": "Gold",
    "value": 3668.5,
-   "chg": "+2.91%"
+   "chg": "+0.00%"
   },
   {
    "name": "Bitcoin",
-   "value": 60006.0,
-   "chg": "+1.09%"
+   "value": 60286.0,
+   "chg": "+1.70%"
   }
  ],
  "podcasts": {
