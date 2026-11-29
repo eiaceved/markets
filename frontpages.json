@@ -19,6 +19,12 @@
       "source": "bostonglobe.com",
       "img": "frontpages/globe-2026-11-29.jpg",
       "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-11-29/front-page-large.jpg"
+    },
+    {
+      "name": "The Washington Post",
+      "source": "washingtonpost.com",
+      "img": "frontpages/wap-2026-11-29.jpg",
+      "url": "https://dedq39jz5ilmb.cloudfront.net/20261129/A01_RE_EZ_DAILY_20261129.pdf"
     }
   ],
   "history": [
