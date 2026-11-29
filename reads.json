@@ -1,91 +1,91 @@
 {
- "label": "Saturday, November 28, 2026 · weekend edition",
- "updated": "2026-11-29T14:51:04+00:00",
- "items": [
-  {
-   "source": "Yahoo Finance",
-   "title": "Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
-   "take": "Friday's shortened Black Friday session closed with broad gains: the S&P rose 1.6%, the Nasdaq 2.3%, and the fear gauge collapsed 11% to 23.81 as chip and AI names extended their comeback. The Dow sealed its best week since 2022, though the tape is still nursing a bruising November."
+  "label": "Sunday, November 29, 2026 \u00b7 weekend edition",
+  "updated": "2026-11-29T15:35:00+00:00",
+  "items": [
+    {
+      "source": "NPR",
+      "title": "Regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "take": "The OCC shut Evansville's United Fidelity Bank on Friday with $5.9 billion in assets and handed it to First-Citizens, making it the seventh U.S. bank failure of 2026 and the largest since Republic First in April 2024. Deposit Insurance Fund coverage and quick First-Citizens takeover mean this looks like an isolated credit story, not 2023's contagion."
+    },
+    {
+      "source": "Washington Post",
+      "title": "Tech leaders wanted Huang back. They rang Vance.",
+      "url": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
+      "take": "A weekend reconstruction of the frantic 48 hours between Huang's resignation and his reinstatement says tech leaders went straight to Vice President Vance to push for his return. It underlines how much Washington is now inside the Nvidia story: the House interviews him behind closed doors Dec. 1, and the Senate holds a public hearing Dec. 3."
+    },
+    {
+      "source": "Financial Market News",
+      "title": "Nvidia's Southeast Asia pause turns a demand question into a policy one",
+      "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-fbef",
+      "take": "Nvidia told partners to stop shipping servers built on its chips to Malaysia, Singapore, Thailand and Indonesia under the new Commerce licensing rule, moving part of its fastest-growing demand onto Washington's pace. Quick licenses make it a delay; a lowered outlook makes it lost demand. The stock now carries less leadership risk and more policy risk."
+    },
+    {
+      "source": "Financial Market News",
+      "title": "Record results were not enough this week",
+      "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-fbef",
+      "take": "HPE grew revenue 50% to $14.55 billion and nearly doubled its growth outlook, yet fell 16.3% the next day as margins slipped and will ease further. The lesson of the holiday week: stocks kept most of Monday's rebound, but AI now has to earn gains on cost, not demand alone."
+    },
+    {
+      "source": "TipRanks",
+      "title": "The week ahead: payrolls, ISMs, and Huang in the Senate",
+      "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-november-29",
+      "take": "It's jobs week: ISM manufacturing Tuesday, ADP Wednesday, ISM services Thursday, and November payrolls Friday at 8:30 a.m. ET. The tape settled into Friday's close (10-year at 4.94%, gold $3,668.50, oil near $83) and the market's main scheduled risk is Huang's Senate hearing Thursday."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 7297.49,
+      "chg": "+1.60%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 50774.94,
+      "chg": "+1.18%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 24129.5,
+      "chg": "+2.31%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 4.94,
+      "chg": "+1.82%"
+    },
+    {
+      "name": "VIX",
+      "value": 23.81,
+      "chg": "-11.16%"
+    },
+    {
+      "name": "Gold",
+      "value": 3668.5,
+      "chg": "+2.91%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 59917.0,
+      "chg": "+1.11%"
+    }
+  ],
+  "podcasts": {
+    "wsj": {
+      "latest": {
+        "title": "Nvidia Moves On From Jensen Huang",
+        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+      }
+    },
+    "tom": {
+      "latest": {
+        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+        "url": "https://rss.art19.com/thoughts-on-the-market"
+      }
+    }
   },
-  {
-   "source": "Economic Times",
-   "title": "Wall Street closes Black Friday in style; Amazon jumps 4% as holiday shopping kicks off",
-   "url": "https://economictimes.indiatimes.com/world/business/us-stock-market-closes-thanksgiving-holiday-black-friday-in-style-wall-street-stocks-that-help-sp-500-nasdaq-dow-jones-fly/articleshow/136235330.cms?from=mdr",
-   "take": "The relief rally carried through the half-day session: Amazon jumped 4% on the first day of the holiday-shopping weekend while the broader retailer group was mixed. Investors treated the session as a breather in a volatile month rather than a resolution."
-  },
-  {
-   "source": "CNBC",
-   "title": "Six key questions raised by Jensen Huang's return to Nvidia",
-   "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-politics-market.html",
-   "take": "Nvidia reinstated Jensen Huang 11 days after his resignation, and the stock has added nearly $1 trillion since, a rebound that powered this week's tape. But internal and external probes, plus December congressional hearings on China chip access, keep governance questions open over the AI leader."
-  },
-  {
-   "source": "Investing.com",
-   "title": "Gold rebounds for the week, but Fed rate-hike fears keep bears in control",
-   "url": "https://www.investing.com/analysis/gold-rebounds-for-the-week-but-fed-rate-hike-fears-keep-bears-in-control-200692447",
-   "take": "Gold jumped 2.9% Friday to reclaim its week, yet the December 9 Fed meeting looms: PCE inflation ran at 3.8% in October (core 3.3%), and a hike is all but certain. Treasury yields ticked up too, the 10-year at 4.91% ending an eight-day run of price gains."
-  },
-  {
-   "source": "MLQ",
-   "title": "Cyber Week tracker: NRF sees a $1 trillion holiday season for the first time",
-   "url": "https://mlq.ai/news/black-friday-2026-adobe-tracks-825-billion-online-so-far-up-91/",
-   "take": "The retail federation expects holiday sales to top $1 trillion for the first time (+4.2%), Mastercard is even more upbeat at 5.5%, and Salesforce forecasts $84 billion of US online sales over Cyber Week. The test now: whether this month's hot online pace is real demand or spending pulled forward."
-  }
- ],
- "tape": [
-  {
-   "name": "S&P 500",
-   "value": 7297.49,
-   "chg": "+1.60%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 50774.94,
-   "chg": "+1.18%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 24129.5,
-   "chg": "+2.31%"
-  },
-  {
-   "name": "10-Yr",
-   "value": 4.94,
-   "chg": "+1.82%"
-  },
-  {
-   "name": "VIX",
-   "value": 23.81,
-   "chg": "-11.16%"
-  },
-  {
-   "name": "Gold",
-   "value": 3668.5,
-   "chg": "+2.91%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": 59924.0,
-   "chg": "+1.24%"
-  }
- ],
- "podcasts": {
-  "wsj": {
-   "latest": {
-    "title": "Nvidia Moves On From Jensen Huang",
-    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-   }
-  },
-  "tom": {
-   "latest": {
-    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-    "url": "https://rss.art19.com/thoughts-on-the-market"
-   }
-  }
- },
- "audio": "audio/read-daily/2026-11-28.mp3",
- "audio_seconds": 61.1
+  "audio": "audio/read-daily/2026-11-29.mp3",
+  "audio_seconds": 66
 }
