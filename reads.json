@@ -1,91 +1,91 @@
 {
-  "label": "Monday, November 30, 2026",
-  "updated": "2026-11-30T15:20:00+00:00",
-  "items": [
-    {
-      "source": "WSJ",
-      "title": "SpaceX and Tesla near a $3 trillion mega-merger",
-      "url": "https://podcasts.apple.com/us/podcast/spacex-and-tesla-near-%243-trillion-mega-merger/id152016440?i=1000804848957",
-      "take": "SpaceX and Tesla moved closer to a merger that would consolidate Elon Musk's business empire in what could be the largest corporate tie-up ever. Tesla stock rose 4.9% Monday while SpaceX shares slipped; analysts at CLSA argue Tesla could command a premium, making the stock a buy."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Anthropic's stunning stock rebound is continuing",
-      "url": "https://finance.yahoo.com/",
-      "take": "Anthropic shares climbed another 10% Monday after sliding below their $83 IPO price last week, one of the fastest unravelings of a major public listing in recent years. The Nasdaq rose on Tesla and Anthropic, building on last week's tech comeback."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Memory stocks extend their run. Nvidia gets bumped as a 'top pick'.",
-      "url": "https://finance.yahoo.com/",
-      "take": "Memory names kept Monday's run going while Morgan Stanley replaced Nvidia with a different AI chip stock as its top pick; Nvidia is barely higher. Analysts still see three reasons to take another look at the stock ahead of Huang's Senate hearing."
-    },
-    {
-      "source": "Washington Post",
-      "title": "Huang faces high-risk testimony",
-      "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
-      "take": "Jensen Huang heads to Washington this week with a small army of lobbyists helping him prep, and lawmakers from both parties have questions about AI and its China ties. Even a Republican House member is criticizing the White House's intervention that reinstated him."
-    },
-    {
-      "source": "CNBC",
-      "title": "Treasury yields rise on final November trading day as markets await jobs data",
-      "url": "https://www.cnbc.com/markets/",
-      "take": "The 10-year pushed toward 5% on the last trading day of November, with the week's big scheduled number Friday's November payrolls report. Oil also gained, though crude is headed for its first monthly loss since June."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7315.48,
-      "chg": "+0.25%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50844.56,
-      "chg": "+0.14%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24254.4,
-      "chg": "+0.52%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.97,
-      "chg": "+0.73%"
-    },
-    {
-      "name": "VIX",
-      "value": 23.43,
-      "chg": "-1.60%"
-    },
-    {
-      "name": "Gold",
-      "value": 3668.6,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 58986.0,
-      "chg": "-1.43%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Monday, November 30, 2026",
+ "updated": "2026-11-30T15:24:32+00:00",
+ "items": [
+  {
+   "source": "WSJ",
+   "title": "SpaceX and Tesla near a $3 trillion mega-merger",
+   "url": "https://podcasts.apple.com/us/podcast/spacex-and-tesla-near-%243-trillion-mega-merger/id152016440?i=1000804848957",
+   "take": "SpaceX and Tesla moved closer to a merger that would consolidate Elon Musk's business empire in what could be the largest corporate tie-up ever. Tesla stock rose 4.9% Monday while SpaceX shares slipped; analysts at CLSA argue Tesla could command a premium, making the stock a buy."
   },
-  "audio": "audio/read-daily/2026-11-30.mp3",
-  "audio_seconds": 55
+  {
+   "source": "Yahoo Finance",
+   "title": "Anthropic's stunning stock rebound is continuing",
+   "url": "https://finance.yahoo.com/",
+   "take": "Anthropic shares climbed another 10% Monday after sliding below their $83 IPO price last week, one of the fastest unravelings of a major public listing in recent years. The Nasdaq rose on Tesla and Anthropic, building on last week's tech comeback."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Memory stocks extend their run. Nvidia gets bumped as a 'top pick'.",
+   "url": "https://finance.yahoo.com/",
+   "take": "Memory names kept Monday's run going while Morgan Stanley replaced Nvidia with a different AI chip stock as its top pick; Nvidia is barely higher. Analysts still see three reasons to take another look at the stock ahead of Huang's Senate hearing."
+  },
+  {
+   "source": "Washington Post",
+   "title": "Huang faces high-risk testimony",
+   "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+   "take": "Jensen Huang heads to Washington this week with a small army of lobbyists helping him prep, and lawmakers from both parties have questions about AI and its China ties. Even a Republican House member is criticizing the White House's intervention that reinstated him."
+  },
+  {
+   "source": "CNBC",
+   "title": "Treasury yields rise on final November trading day as markets await jobs data",
+   "url": "https://www.cnbc.com/markets/",
+   "take": "The 10-year pushed toward 5% on the last trading day of November, with the week's big scheduled number Friday's November payrolls report. Oil also gained, though crude is headed for its first monthly loss since June."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7326.38,
+   "chg": "+0.40%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50879.89,
+   "chg": "+0.21%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24314.18,
+   "chg": "+0.77%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.98,
+   "chg": "+0.85%"
+  },
+  {
+   "name": "VIX",
+   "value": 23.15,
+   "chg": "-2.77%"
+  },
+  {
+   "name": "Gold",
+   "value": 3664.8,
+   "chg": "-0.10%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 58958.0,
+   "chg": "-1.60%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-11-30.mp3",
+ "audio_seconds": 55
 }
