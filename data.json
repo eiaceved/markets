@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:28:09",
+ "updated": "2026-12-01T16:39:31",
  "quotes": {
   "AAPL": {
    "name": "Apple",
@@ -556,7 +556,7 @@
     "$29.89",
     "75.82%",
     "\u2014",
-    "$984M"
+    "$990M"
    ],
    [
     "Oct 30, 2026",
@@ -720,12 +720,12 @@
  "notable": {
   "SPCX": {
    "name": "Space Exploration Technologies",
-   "price": 137.92,
-   "chg": 4.33,
-   "chgPct": 3.24,
-   "vol": "93,963,748",
-   "range": "130.06 - 138.50",
-   "mcap": "1.87T"
+   "price": 139.8,
+   "chg": 1.88,
+   "chgPct": 1.36,
+   "vol": "32,412,846",
+   "range": "138.26 - 140.41",
+   "mcap": "1.90T"
   },
   "SKHY": {
    "name": "SK hynix",
