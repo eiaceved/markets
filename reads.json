@@ -1,91 +1,91 @@
 {
- "label": "Tuesday, December 1, 2026",
- "updated": "2026-12-02T14:59:17+00:00",
- "items": [
-  {
-   "source": "CNBC",
-   "title": "Nvidia CEO Jensen Huang testifies before Congress as GTC DC kicks off",
-   "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-   "take": "Huang faces a closed-door House interview Tuesday, with the public Senate Banking Committee hearing Thursday on protecting America's AI advantage. Nvidia named a new chief compliance officer and rolled out chip-tracking and export-control measures at GTC Washington that reassured investors after a 25% November slide."
+  "label": "Wednesday, December 2, 2026",
+  "updated": "2026-12-02T15:20:00+00:00",
+  "items": [
+    {
+      "source": "WSJ",
+      "title": "Warren Buffett is dead at 96",
+      "url": "https://podcasts.apple.com/us/podcast/warren-buffett-is-dead-at-96/id152016440?i=1000805159663",
+      "take": "Warren Buffett, the world's most widely admired investor, died at 96, ending a six-decade run atop Berkshire Hathaway and an era of value investing. WSJ's Jason Zweig, who corresponded with Buffett for years, says his influence reached far beyond the market."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "Huang's marathon House testimony leaves lawmakers unconvinced",
+      "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html",
+      "take": "After 11 hours of closed-door House questioning, Huang acknowledged reports that Nvidia chips were smuggled to China and denied sharing sensitive information with a woman lawmakers suspect of working for Chinese intelligence. Both parties called his answers unconvincing; Nvidia's general counsel faces Congress Wednesday ahead of Thursday's public Senate Banking hearing."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "Job openings jump to 7.74 million, the highest since May 2024",
+      "url": "https://www.tastylive.com/news-insights/did-the-markets-just-suddenly-decide-the-economy-is-great-again-",
+      "take": "October JOLTS openings came in at 7.74 million, well above the 7.46 million expected, a fresh sign labor demand is holding. The ISM manufacturing index also beat, at 55.4 versus a 55.0 forecast, with new orders improving."
+    },
+    {
+      "source": "Saxo",
+      "title": "Yields climb, dollar hits a 20-month high as markets price a Fed hike",
+      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
+      "take": "The strong data sent Treasuries sharply lower, pushed the 10-year yield back above 5% and lifted the dollar to a 20-month high. Traders now price a 25-basis-point hike at next week's Fed meeting, with two more before June."
+    },
+    {
+      "source": "ChartMill",
+      "title": "Oil jumps nearly 5% after new attacks on Saudi energy sites",
+      "url": "https://www.chartmill.com/news/AMZN/Chartmill-59377-stock-market-today-chip-rally-nvidia-huang-hearing-willful-blindness-marvell-yields-2026-12-01",
+      "take": "Crude surged almost 5% after fresh tanker attacks and strikes on Saudi energy infrastructure lifted supply-risk premium. Energy strength is part of why the Dow is outperforming while the Nasdaq lags."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 7404.18,
+      "chg": "-0.00%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 51322.93,
+      "chg": "+0.76%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 24653.52,
+      "chg": "-0.59%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 5.08,
+      "chg": "+0.44%"
+    },
+    {
+      "name": "VIX",
+      "value": 19.12,
+      "chg": "-0.73%"
+    },
+    {
+      "name": "Gold",
+      "value": 3682.6,
+      "chg": "+1.51%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 59290.0,
+      "chg": "-2.11%"
+    }
+  ],
+  "podcasts": {
+    "wsj": {
+      "latest": {
+        "title": "Nvidia Moves On From Jensen Huang",
+        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+      }
+    },
+    "tom": {
+      "latest": {
+        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+        "url": "https://rss.art19.com/thoughts-on-the-market"
+      }
+    }
   },
-  {
-   "source": "Yahoo Finance",
-   "title": "Bitcoin climbs back above $60,000 after Anthropic encryption scare",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
-   "take": "Bitcoin rebounded 3% Tuesday after Anthropic said its research into theoretical weaknesses in post-quantum encryption poses no immediate threat to real-world security systems. Speculation its models had cracked encryption fueled Monday's crypto sell-off; Anthropic also delayed its next AI model by at least six weeks, and cybersecurity stocks rallied."
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "November's ledger: S&P's worst month since March",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-pause-dollar-supported-020339209.html",
-   "take": "The S&P 500 fell 3.1% in November, its worst month since March, and the Nasdaq logged its weakest November since the 2008 financial crisis. A tech-led rebound over the final sessions kept the damage contained as stocks kick off December."
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "ISM manufacturing and JOLTS job openings due at 10 a.m. ET",
-   "url": "https://finance.yahoo.com/",
-   "take": "The ISM manufacturing index is expected to ease to 55.0 from 55.5, with job openings seen falling to 7.43 million from 7.52 million. The data feeds into Friday's November payrolls report and next week's Federal Reserve decision."
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "Tesla and SpaceX shares rise on merger report",
-   "url": "https://finance.yahoo.com/",
-   "take": "Tesla and SpaceX each gained more than 3% Monday on the report the two Musk companies are closing in on a merger. Tesla's annual meeting Thursday is now a date to watch for any confirmation."
-  }
- ],
- "tape": [
-  {
-   "name": "S&P 500",
-   "value": 7416.01,
-   "chg": "+0.16%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 51391.48,
-   "chg": "+0.90%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 24703.46,
-   "chg": "-0.39%"
-  },
-  {
-   "name": "10-Yr",
-   "value": 5.07,
-   "chg": "+0.40%"
-  },
-  {
-   "name": "VIX",
-   "value": 19.52,
-   "chg": "+1.35%"
-  },
-  {
-   "name": "Gold",
-   "value": 3684.7,
-   "chg": "+1.57%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": 59771.0,
-   "chg": "-2.00%"
-  }
- ],
- "podcasts": {
-  "wsj": {
-   "latest": {
-    "title": "Nvidia Moves On From Jensen Huang",
-    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-   }
-  },
-  "tom": {
-   "latest": {
-    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-    "url": "https://rss.art19.com/thoughts-on-the-market"
-   }
-  }
- },
- "audio": "audio/read-daily/2026-12-01.mp3",
- "audio_seconds": 64
+  "audio": "audio/read-daily/2026-12-02.mp3",
+  "audio_seconds": 25
 }
