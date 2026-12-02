@@ -1,91 +1,91 @@
 {
-  "label": "Wednesday, December 2, 2026",
-  "updated": "2026-12-02T15:20:00+00:00",
-  "items": [
-    {
-      "source": "WSJ",
-      "title": "Warren Buffett is dead at 96",
-      "url": "https://podcasts.apple.com/us/podcast/warren-buffett-is-dead-at-96/id152016440?i=1000805159663",
-      "take": "Warren Buffett, the world's most widely admired investor, died at 96, ending a six-decade run atop Berkshire Hathaway and an era of value investing. WSJ's Jason Zweig, who corresponded with Buffett for years, says his influence reached far beyond the market."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Huang's marathon House testimony leaves lawmakers unconvinced",
-      "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html",
-      "take": "After 11 hours of closed-door House questioning, Huang acknowledged reports that Nvidia chips were smuggled to China and denied sharing sensitive information with a woman lawmakers suspect of working for Chinese intelligence. Both parties called his answers unconvincing; Nvidia's general counsel faces Congress Wednesday ahead of Thursday's public Senate Banking hearing."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Job openings jump to 7.74 million, the highest since May 2024",
-      "url": "https://www.tastylive.com/news-insights/did-the-markets-just-suddenly-decide-the-economy-is-great-again-",
-      "take": "October JOLTS openings came in at 7.74 million, well above the 7.46 million expected, a fresh sign labor demand is holding. The ISM manufacturing index also beat, at 55.4 versus a 55.0 forecast, with new orders improving."
-    },
-    {
-      "source": "Saxo",
-      "title": "Yields climb, dollar hits a 20-month high as markets price a Fed hike",
-      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
-      "take": "The strong data sent Treasuries sharply lower, pushed the 10-year yield back above 5% and lifted the dollar to a 20-month high. Traders now price a 25-basis-point hike at next week's Fed meeting, with two more before June."
-    },
-    {
-      "source": "ChartMill",
-      "title": "Oil jumps nearly 5% after new attacks on Saudi energy sites",
-      "url": "https://www.chartmill.com/news/AMZN/Chartmill-59377-stock-market-today-chip-rally-nvidia-huang-hearing-willful-blindness-marvell-yields-2026-12-01",
-      "take": "Crude surged almost 5% after fresh tanker attacks and strikes on Saudi energy infrastructure lifted supply-risk premium. Energy strength is part of why the Dow is outperforming while the Nasdaq lags."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7404.18,
-      "chg": "-0.00%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 51322.93,
-      "chg": "+0.76%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24653.52,
-      "chg": "-0.59%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.08,
-      "chg": "+0.44%"
-    },
-    {
-      "name": "VIX",
-      "value": 19.12,
-      "chg": "-0.73%"
-    },
-    {
-      "name": "Gold",
-      "value": 3682.6,
-      "chg": "+1.51%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 59290.0,
-      "chg": "-2.11%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Wednesday, December 2, 2026",
+ "updated": "2026-12-02T17:44:31+00:00",
+ "items": [
+  {
+   "source": "WSJ",
+   "title": "Warren Buffett is dead at 96",
+   "url": "https://podcasts.apple.com/us/podcast/warren-buffett-is-dead-at-96/id152016440?i=1000805159663",
+   "take": "Warren Buffett, the world's most widely admired investor, died at 96, ending a six-decade run atop Berkshire Hathaway and an era of value investing. WSJ's Jason Zweig, who corresponded with Buffett for years, says his influence reached far beyond the market."
   },
-  "audio": "audio/read-daily/2026-12-02.mp3",
-  "audio_seconds": 25
+  {
+   "source": "Yahoo Finance",
+   "title": "Huang's marathon House testimony leaves lawmakers unconvinced",
+   "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html",
+   "take": "After 11 hours of closed-door House questioning, Huang acknowledged reports that Nvidia chips were smuggled to China and denied sharing sensitive information with a woman lawmakers suspect of working for Chinese intelligence. Both parties called his answers unconvincing; Nvidia's general counsel faces Congress Wednesday ahead of Thursday's public Senate Banking hearing."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Job openings jump to 7.74 million, the highest since May 2024",
+   "url": "https://www.tastylive.com/news-insights/did-the-markets-just-suddenly-decide-the-economy-is-great-again-",
+   "take": "October JOLTS openings came in at 7.74 million, well above the 7.46 million expected, a fresh sign labor demand is holding. The ISM manufacturing index also beat, at 55.4 versus a 55.0 forecast, with new orders improving."
+  },
+  {
+   "source": "Saxo",
+   "title": "Yields climb, dollar hits a 20-month high as markets price a Fed hike",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026",
+   "take": "The strong data sent Treasuries sharply lower, pushed the 10-year yield back above 5% and lifted the dollar to a 20-month high. Traders now price a 25-basis-point hike at next week's Fed meeting, with two more before June."
+  },
+  {
+   "source": "ChartMill",
+   "title": "Oil jumps nearly 5% after new attacks on Saudi energy sites",
+   "url": "https://www.chartmill.com/news/AMZN/Chartmill-59377-stock-market-today-chip-rally-nvidia-huang-hearing-willful-blindness-marvell-yields-2026-12-01",
+   "take": "Crude surged almost 5% after fresh tanker attacks and strikes on Saudi energy infrastructure lifted supply-risk premium. Energy strength is part of why the Dow is outperforming while the Nasdaq lags."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7417.79,
+   "chg": "+0.18%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 51336.97,
+   "chg": "+0.79%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24733.54,
+   "chg": "-0.27%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.07,
+   "chg": "+0.28%"
+  },
+  {
+   "name": "VIX",
+   "value": 18.6,
+   "chg": "-3.43%"
+  },
+  {
+   "name": "Gold",
+   "value": 3672.6,
+   "chg": "+1.24%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 59438.0,
+   "chg": "-2.09%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-02.mp3",
+ "audio_seconds": 25
 }
