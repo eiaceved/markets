@@ -1,91 +1,91 @@
 {
-  "label": "Thursday, December 3, 2026",
-  "updated": "2026-12-03T15:20:00+00:00",
-  "items": [
-    {
-      "source": "CNBC",
-      "title": "Huang testifies publicly before Senate Banking Committee",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-      "take": "Jensen Huang is in his first public congressional testimony this morning, before the Senate Banking Committee's hearing titled Protecting America's AI Advantage. Top Democrat Elizabeth Warren says he lied repeatedly on Tuesday, while chairman Tim Scott is demanding clear answers and ordering Nvidia to preserve records."
-    },
-    {
-      "source": "WSJ",
-      "title": "Bitcoin plunges to a two-year low on AI encryption fears",
-      "url": "https://podcasts.apple.com/us/podcast/could-ai-usher-in-bitcoin-doomsday/id152016440?i=1000805458246",
-      "take": "Bitcoin is down more than 10% to about $53,000, a two-year low, after warnings that an AI cryptography breakthrough could threaten the encryption underlying digital coins. It's the sharpest single-day drop since the Anthropic paper scare last month."
-    },
-    {
-      "source": "Zacks",
-      "title": "ADP shows +76,000 private jobs; Friday's payrolls decide the Fed's path",
-      "url": "https://www.zacks.com/stock/news/3039004/stock-market-news-for-dec-3-2026",
-      "take": "Private payrolls rose 76,000 in November, near forecasts, though manufacturing shed 5,000. A December rate hike is now priced at roughly 100%, and Friday's November jobs report decides whether the Fed hikes once or starts a series."
-    },
-    {
-      "source": "FinScans",
-      "title": "Dollar index touches 105.00 for the first time since March 2025",
-      "url": "https://finscans.com/news/2026/12/03/us-dollar-index-hits-10500-high-as-fed-tightening-bets",
-      "take": "The dollar hit 105.00 overnight, its strongest in 20 months, on firm ADP data and hawkish Fed bets. It gave back most of the gain, with ISM services and weekly claims today the next tests."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Layoff plans tick up in November as Goldman flags AI job displacement",
-      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
-      "take": "Challenger's November report shows planned job cuts rising, and a new Goldman Sachs report finds growing signs AI is displacing workers. It lands as stocks slip ahead of today's ISM services print."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7367.8,
-      "chg": "-0.45%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50914.07,
-      "chg": "-0.67%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24634.89,
-      "chg": "-0.22%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.06,
-      "chg": "-0.28%"
-    },
-    {
-      "name": "VIX",
-      "value": 19.39,
-      "chg": "+5.50%"
-    },
-    {
-      "name": "Gold",
-      "value": 3789.9,
-      "chg": "+3.00%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 52959.0,
-      "chg": "-10.81%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Thursday, December 3, 2026",
+ "updated": "2026-12-03T17:39:39+00:00",
+ "items": [
+  {
+   "source": "CNBC",
+   "title": "Huang testifies publicly before Senate Banking Committee",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "take": "Jensen Huang is in his first public congressional testimony this morning, before the Senate Banking Committee's hearing titled Protecting America's AI Advantage. Top Democrat Elizabeth Warren says he lied repeatedly on Tuesday, while chairman Tim Scott is demanding clear answers and ordering Nvidia to preserve records."
   },
-  "audio": "audio/read-daily/2026-12-03.mp3",
-  "audio_seconds": 72
+  {
+   "source": "WSJ",
+   "title": "Bitcoin plunges to a two-year low on AI encryption fears",
+   "url": "https://podcasts.apple.com/us/podcast/could-ai-usher-in-bitcoin-doomsday/id152016440?i=1000805458246",
+   "take": "Bitcoin is down more than 10% to about $53,000, a two-year low, after warnings that an AI cryptography breakthrough could threaten the encryption underlying digital coins. It's the sharpest single-day drop since the Anthropic paper scare last month."
+  },
+  {
+   "source": "Zacks",
+   "title": "ADP shows +76,000 private jobs; Friday's payrolls decide the Fed's path",
+   "url": "https://www.zacks.com/stock/news/3039004/stock-market-news-for-dec-3-2026",
+   "take": "Private payrolls rose 76,000 in November, near forecasts, though manufacturing shed 5,000. A December rate hike is now priced at roughly 100%, and Friday's November jobs report decides whether the Fed hikes once or starts a series."
+  },
+  {
+   "source": "FinScans",
+   "title": "Dollar index touches 105.00 for the first time since March 2025",
+   "url": "https://finscans.com/news/2026/12/03/us-dollar-index-hits-10500-high-as-fed-tightening-bets",
+   "take": "The dollar hit 105.00 overnight, its strongest in 20 months, on firm ADP data and hawkish Fed bets. It gave back most of the gain, with ISM services and weekly claims today the next tests."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Layoff plans tick up in November as Goldman flags AI job displacement",
+   "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+   "take": "Challenger's November report shows planned job cuts rising, and a new Goldman Sachs report finds growing signs AI is displacing workers. It lands as stocks slip ahead of today's ISM services print."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7410.02,
+   "chg": "+0.12%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 51098.34,
+   "chg": "-0.31%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24810.08,
+   "chg": "+0.49%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.1,
+   "chg": "+0.41%"
+  },
+  {
+   "name": "VIX",
+   "value": 18.32,
+   "chg": "-0.33%"
+  },
+  {
+   "name": "Gold",
+   "value": 3767.5,
+   "chg": "+2.39%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 53250.0,
+   "chg": "-10.42%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-03.mp3",
+ "audio_seconds": 72
 }
