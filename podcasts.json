@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:21:30+00:00",
+  "updated": "2026-12-04T15:10:00+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -18,7 +18,11 @@
       "cadence": "Daily, mornings",
       "blurb": "Tom Keene, Paul Sweeney, Lisa Abramowicz and Jonathan Ferro with the morning's markets conversation and big interviews. Longer-form: good for a walk to campus.",
       "apple": "https://podcasts.apple.com/us/podcast/bloomberg-surveillance/id296237493",
-      "web": "https://www.bloomberg.com/podcasts/series/bloomberg-surveillance"
+      "web": "https://www.bloomberg.com/podcasts/series/bloomberg-surveillance",
+      "latest": {
+        "title": "Instant Reaction: Key Takeaways From Jensen Huang's Senate Testimony",
+        "url": "https://podcasts.apple.com/us/podcast/instant-reaction-key-takeaways-from-jensen-huangs-senate/id296237493?i=1000805549471"
+      }
     },
     {
       "name": "Thoughts on the Market",
