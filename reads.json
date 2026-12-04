@@ -1,91 +1,91 @@
 {
-  "label": "Friday, December 4, 2026",
-  "updated": "2026-12-04T15:07:00+00:00",
-  "items": [
-    {
-      "source": "CNBC",
-      "title": "November payrolls fall 6,000, complicating the Fed's hike plan",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "take": "Payrolls unexpectedly dropped 6,000 in November against forecasts of a 90,000 gain, though unemployment slipped to 4.0% as the labor force shrank. Apollo's Torsten Slok says it's no longer obvious the Fed should hike next week, deepening the split inside the Fed."
-    },
-    {
-      "source": "Benzinga",
-      "title": "Nasdaq slides over 300 points at the open as tech stumbles",
-      "url": "https://www.benzinga.com/markets/market-summary/26/12/63870739/nasdaq-falls-over-300-points-us-economy-loses-6000-jobs-in-november",
-      "take": "The Nasdaq fell more than 1% at Friday's open while the Dow rose, extending the split after Nvidia slid on Huang's Senate testimony. The weak jobs print muddies the picture: fewer workers argue for a cut even as inflation argues for a hike."
-    },
-    {
-      "source": "IC Markets",
-      "title": "Cybersecurity stocks surge as the encryption scare plays out",
-      "url": "https://www.ic.com/blog/wall-street-ends-mixed-as-cybersecurity-stocks-surge-4th-december-2026-ic/",
-      "take": "Thursday's session closed mixed but cybersecurity ripped: Cisco gained 7.5% and Palo Alto Networks 14.2% on expectations of heavier security spending. Jobless claims fell to 181,000, the lowest since 1969, and ISM services rose to 55.8."
-    },
-    {
-      "source": "WSJ",
-      "title": "OpenAI trails its fourth-quarter revenue target by nearly 20%",
-      "url": "https://thebostonreport.com/2026/12/04/november-2026-jobs-report-payrolls-fall-unemployment-4-percent",
-      "take": "The WSJ reports OpenAI is tracking about 20% short of its fourth-quarter revenue target, and AI stocks slid before the bell on the news. It adds to the pressure on the AI trade that Huang's hearing kicked off."
-    },
-    {
-      "source": "investingLive",
-      "title": "Bitcoin breaks its November low as crypto keeps sliding",
-      "url": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
-      "take": "Bitcoin fell through its November low to around $52,000, extending Thursday's two-year-low plunge on the AI encryption scare. Gold and oil are also softer this morning."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7327.51,
-      "chg": "-1.06%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 51187.08,
-      "chg": "+0.06%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24235.43,
-      "chg": "-2.17%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.0,
-      "chg": "-1.50%"
-    },
-    {
-      "name": "VIX",
-      "value": 21.11,
-      "chg": "+14.36%"
-    },
-    {
-      "name": "Gold",
-      "value": 3755.6,
-      "chg": "-0.41%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 51579.0,
-      "chg": "-1.94%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Friday, December 4, 2026",
+ "updated": "2026-12-04T17:39:08+00:00",
+ "items": [
+  {
+   "source": "CNBC",
+   "title": "November payrolls fall 6,000, complicating the Fed's hike plan",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "take": "Payrolls unexpectedly dropped 6,000 in November against forecasts of a 90,000 gain, though unemployment slipped to 4.0% as the labor force shrank. Apollo's Torsten Slok says it's no longer obvious the Fed should hike next week, deepening the split inside the Fed."
   },
-  "audio": "audio/read-daily/2026-12-03.mp3",
-  "audio_seconds": 72
+  {
+   "source": "Benzinga",
+   "title": "Nasdaq slides over 300 points at the open as tech stumbles",
+   "url": "https://www.benzinga.com/markets/market-summary/26/12/63870739/nasdaq-falls-over-300-points-us-economy-loses-6000-jobs-in-november",
+   "take": "The Nasdaq fell more than 1% at Friday's open while the Dow rose, extending the split after Nvidia slid on Huang's Senate testimony. The weak jobs print muddies the picture: fewer workers argue for a cut even as inflation argues for a hike."
+  },
+  {
+   "source": "IC Markets",
+   "title": "Cybersecurity stocks surge as the encryption scare plays out",
+   "url": "https://www.ic.com/blog/wall-street-ends-mixed-as-cybersecurity-stocks-surge-4th-december-2026-ic/",
+   "take": "Thursday's session closed mixed but cybersecurity ripped: Cisco gained 7.5% and Palo Alto Networks 14.2% on expectations of heavier security spending. Jobless claims fell to 181,000, the lowest since 1969, and ISM services rose to 55.8."
+  },
+  {
+   "source": "WSJ",
+   "title": "OpenAI trails its fourth-quarter revenue target by nearly 20%",
+   "url": "https://thebostonreport.com/2026/12/04/november-2026-jobs-report-payrolls-fall-unemployment-4-percent",
+   "take": "The WSJ reports OpenAI is tracking about 20% short of its fourth-quarter revenue target, and AI stocks slid before the bell on the news. It adds to the pressure on the AI trade that Huang's hearing kicked off."
+  },
+  {
+   "source": "investingLive",
+   "title": "Bitcoin breaks its November low as crypto keeps sliding",
+   "url": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
+   "take": "Bitcoin fell through its November low to around $52,000, extending Thursday's two-year-low plunge on the AI encryption scare. Gold and oil are also softer this morning."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7305.71,
+   "chg": "-1.35%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50963.36,
+   "chg": "-0.38%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24211.53,
+   "chg": "-2.27%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.01,
+   "chg": "-1.34%"
+  },
+  {
+   "name": "VIX",
+   "value": 19.95,
+   "chg": "+8.07%"
+  },
+  {
+   "name": "Gold",
+   "value": 3793.2,
+   "chg": "+0.59%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 50418.0,
+   "chg": "-5.19%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-03.mp3",
+ "audio_seconds": 72
 }
