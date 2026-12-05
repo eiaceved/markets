@@ -1,6 +1,6 @@
 {
  "label": "Friday, December 4, 2026",
- "updated": "2026-12-05T00:37:57+00:00",
+ "updated": "2026-12-05T14:37:22+00:00",
  "items": [
   {
    "source": "CNBC",
@@ -61,13 +61,13 @@
   },
   {
    "name": "Gold",
-   "value": 3820.1,
-   "chg": "+1.30%"
+   "value": 3783.3,
+   "chg": "+0.33%"
   },
   {
    "name": "Bitcoin",
-   "value": 44874.0,
-   "chg": "-15.41%"
+   "value": 43250.0,
+   "chg": "-15.92%"
   }
  ],
  "podcasts": {
