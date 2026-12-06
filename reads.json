@@ -1,6 +1,6 @@
 {
  "label": "Saturday, December 5, 2026",
- "updated": "2026-12-06T00:39:05+00:00",
+ "updated": "2026-12-06T14:44:07+00:00",
  "items": [
   {
    "source": "Yahoo Finance",
@@ -66,8 +66,8 @@
   },
   {
    "name": "Bitcoin",
-   "value": 43238.0,
-   "chg": "-3.54%"
+   "value": 46268.0,
+   "chg": "+7.23%"
   }
  ],
  "podcasts": {
