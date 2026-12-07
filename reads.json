@@ -1,6 +1,6 @@
 {
  "label": "Sunday, December 6, 2026",
- "updated": "2026-12-06T20:42:12+00:00",
+ "updated": "2026-12-07T00:36:33+00:00",
  "items": [
   {
    "source": "BBN Times",
@@ -61,13 +61,13 @@
   },
   {
    "name": "Gold",
-   "value": 3783.3,
-   "chg": "+0.00%"
+   "value": 3843.4,
+   "chg": "+1.59%"
   },
   {
    "name": "Bitcoin",
-   "value": 46727.0,
-   "chg": "+7.98%"
+   "value": 46543.0,
+   "chg": "+7.66%"
   }
  ],
  "podcasts": {
