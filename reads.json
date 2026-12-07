@@ -1,91 +1,91 @@
 {
-  "label": "Monday, December 7, 2026",
-  "updated": "2026-12-07T15:22:00+00:00",
-  "items": [
-    {
-      "source": "Reuters",
-      "title": "Stocks fall before Nvidia earnings, Fed meeting",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
-      "take": "European stocks and US futures slid Monday on lingering Nvidia and AI-spending worries, with S&P futures off 0.15% and Nasdaq futures down 0.70% into the first full 23-hour trading session. The tape shows the Nasdaq down 1.3% in early trading with the VIX back above 22."
-    },
-    {
-      "source": "The Company Chronicle",
-      "title": "Nvidia slides 4% as 23-hour trading begins",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-7-2026",
-      "take": "Five venues including Nasdaq opened a near-round-the-clock session Sunday at 9pm ET, and the early verdict sent Nvidia down 4% to about $133. Cooling-equipment maker Modexus jumped 52% on a takeover report."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Bitcoin catches relief near $46,000-47,000 after a brutal week",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html",
-      "take": "Bitcoin bounced 17% off Saturday's low near $41,000 and the tape shows it about $47,200, up 2%, after shedding roughly 22% last week. Deutsche Bank points to four drivers: tighter Fed expectations, record ETF outflows, the AI selloff, and the AI-and-quantum threat to crypto's cryptography."
-    },
-    {
-      "source": "Fortune",
-      "title": "A hike is priced at 95%; the open question is 2027",
-      "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks/",
-      "take": "CME FedWatch puts Wednesday's quarter-point hike at about 95%, taking the target range to 4.00-4.25%. The real debate is whether the Fed signals more tightening in 2027, with several officials calling inflation sticky."
-    },
-    {
-      "source": "The Company Chronicle",
-      "title": "The week's calendar",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-7-2026",
-      "take": "Wednesday brings the Fed decision, existing home sales and Nvidia's 10-Q deadline, with the classified Huang hearing Tuesday. Thursday brings November CPI, forecast at 3.7% year over year with core at 2.9%, plus jobless claims."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7241.69,
-      "chg": "-0.76%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50641.62,
-      "chg": "-0.23%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 23882.98,
-      "chg": "-1.26%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.02,
-      "chg": "-0.04%"
-    },
-    {
-      "name": "VIX",
-      "value": 22.71,
-      "chg": "+4.80%"
-    },
-    {
-      "name": "Gold",
-      "value": 3801.9,
-      "chg": "+0.49%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 47157.0,
-      "chg": "+2.19%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Monday, December 7, 2026",
+ "updated": "2026-12-07T17:41:20+00:00",
+ "items": [
+  {
+   "source": "Reuters",
+   "title": "Stocks fall before Nvidia earnings, Fed meeting",
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
+   "take": "European stocks and US futures slid Monday on lingering Nvidia and AI-spending worries, with S&P futures off 0.15% and Nasdaq futures down 0.70% into the first full 23-hour trading session. The tape shows the Nasdaq down 1.3% in early trading with the VIX back above 22."
   },
-  "audio": "audio/read-daily/2026-12-07.mp3",
-  "audio_seconds": 54
+  {
+   "source": "The Company Chronicle",
+   "title": "Nvidia slides 4% as 23-hour trading begins",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-7-2026",
+   "take": "Five venues including Nasdaq opened a near-round-the-clock session Sunday at 9pm ET, and the early verdict sent Nvidia down 4% to about $133. Cooling-equipment maker Modexus jumped 52% on a takeover report."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Bitcoin catches relief near $46,000-47,000 after a brutal week",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html",
+   "take": "Bitcoin bounced 17% off Saturday's low near $41,000 and the tape shows it about $47,200, up 2%, after shedding roughly 22% last week. Deutsche Bank points to four drivers: tighter Fed expectations, record ETF outflows, the AI selloff, and the AI-and-quantum threat to crypto's cryptography."
+  },
+  {
+   "source": "Fortune",
+   "title": "A hike is priced at 95%; the open question is 2027",
+   "url": "https://fortune.com/2026/12/07/traders-flinch-as-bitcoin-nvidia-and-the-fed-set-negative-tone-for-stocks/",
+   "take": "CME FedWatch puts Wednesday's quarter-point hike at about 95%, taking the target range to 4.00-4.25%. The real debate is whether the Fed signals more tightening in 2027, with several officials calling inflation sticky."
+  },
+  {
+   "source": "The Company Chronicle",
+   "title": "The week's calendar",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-7-2026",
+   "take": "Wednesday brings the Fed decision, existing home sales and Nvidia's 10-Q deadline, with the classified Huang hearing Tuesday. Thursday brings November CPI, forecast at 3.7% year over year with core at 2.9%, plus jobless claims."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7208.39,
+   "chg": "-1.22%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50400.26,
+   "chg": "-0.71%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 23744.48,
+   "chg": "-1.83%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.02,
+   "chg": "-0.12%"
+  },
+  {
+   "name": "VIX",
+   "value": 24.0,
+   "chg": "+10.75%"
+  },
+  {
+   "name": "Gold",
+   "value": 3773.3,
+   "chg": "-0.26%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 47229.0,
+   "chg": "+1.50%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-07.mp3",
+ "audio_seconds": 54
 }
