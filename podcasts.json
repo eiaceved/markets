@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:22:30+00:00",
+  "updated": "2026-12-08T15:08:00+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -59,22 +59,14 @@
   ],
   "latest": [
     {
-      "show": "Thoughts on the Market",
-      "from": "Morgan Stanley",
-      "title": "Giving Thanks After a Bumpy Year in Markets",
-      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market"
+      "show": "Bloomberg Surveillance",
+      "title": "Markets and Taxes (Tue Dec 8: Henrietta Treyz, Veda Partners)",
+      "url": "https://podcasts.apple.com/us/podcast/markets-and-taxes/id296237493?i=1000806391113"
     },
     {
-      "show": "The Markets",
-      "from": "Goldman Sachs",
-      "title": "The Outlook for Retail Stocks as Black Friday Approaches",
-      "url": "https://www.goldmansachs.com/podcasts/the-markets"
-    },
-    {
-      "show": "What's News",
-      "from": "The Wall Street Journal",
-      "title": "The Growing Cost of Caring for America's Aging Population",
-      "url": "https://podcasts.apple.com/us/podcast/the-growing-cost-of-caring-for-americas-aging-population/id152016440?i=1000804079818"
+      "show": "Bloomberg Surveillance TV",
+      "title": "December 7th, 2026 (Kevin Gordon, Charles Schwab)",
+      "url": "https://podcasts.apple.com/us/podcast/bloomberg-surveillance-tv-december-7th-2026/id296237493?i=1000806209957"
     }
   ],
   "wsj": {
