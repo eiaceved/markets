@@ -1,6 +1,6 @@
 {
  "label": "Tuesday, December 8, 2026 · morning edition",
- "updated": "2026-12-08T17:42:29+00:00",
+ "updated": "2026-12-08T20:43:09+00:00",
  "items": [
   {
    "source": "AOL/The Morning Brew of the tape",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7238.38,
-   "chg": "+0.22%"
+   "value": 7261.78,
+   "chg": "+0.54%"
   },
   {
    "name": "Dow 30",
-   "value": 50512.96,
-   "chg": "+0.18%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 23985.28,
+   "value": 50756.48,
    "chg": "+0.67%"
   },
   {
+   "name": "Nasdaq",
+   "value": 24034.32,
+   "chg": "+0.87%"
+  },
+  {
    "name": "10-Yr",
-   "value": 4.98,
-   "chg": "-0.54%"
+   "value": 5.0,
+   "chg": "+0.00%"
   },
   {
    "name": "VIX",
-   "value": 22.38,
-   "chg": "-3.78%"
+   "value": 21.56,
+   "chg": "-7.31%"
   },
   {
    "name": "Gold",
-   "value": 3799.1,
-   "chg": "+0.38%"
+   "value": 3791.8,
+   "chg": "+0.18%"
   },
   {
    "name": "Bitcoin",
-   "value": 46897.0,
-   "chg": "-0.95%"
+   "value": 47691.0,
+   "chg": "-0.01%"
   }
  ],
  "podcasts": {
