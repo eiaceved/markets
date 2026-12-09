@@ -1,91 +1,91 @@
 {
-  "label": "Wednesday, December 9, 2026 \u00b7 Fed day edition",
-  "updated": "2026-12-09T15:12:00+00:00",
-  "items": [
-    {
-      "source": "Reuters",
-      "title": "Fed set to hike a quarter point; the 2027 path is the real story",
-      "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
-      "take": "The decision lands at 11am Pacific with the move to 4.00%-4.25% all but priced. Updated projections and Kevin Warsh's presser will show how much more tightening officials expect next year, with investors already anticipating two quarter-point hikes in 2027 despite pressure from the White House to cut."
-    },
-    {
-      "source": "Market wrap (Clar\u00edn/CME)",
-      "title": "Futures wobbled at the open, then steadied ahead of the decision",
-      "url": "https://www.clarin.com/us-news/what-time-is-the-federal-reserve-rate-decision-today-december-9-stock-market-retreats-on-rate-hike-bets_0_8vELOb3y27.html",
-      "take": "S&P futures opened down about 0.5% and the Nasdaq 1% on hike bets, but the tape is green as the morning goes on with the VIX back under 21. Bank of America and JPMorgan expect consecutive January and March hikes; Mohamed El-Erian cautions markets may have gotten carried away with three."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin reclaims $50,000 as ETF money finally returns",
-      "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
-      "take": "Bitcoin sits above $50,000 this morning, up more than 8%, after spot ETF inflows topped $600 million in two days following six weeks of outflows. Several prominent strategists, including JPMorgan's David Kelly, are calling today's hike a policy mistake given last week's weak jobs report."
-    },
-    {
-      "source": "Dow Jones via QUE.com",
-      "title": "Nvidia's delayed 10-Q is due today, with Broadcom reporting after the bell",
-      "url": "https://que.com/fed-decision-day-arrives-markets-brace-for-a-rate-hike-while-nvidia-races-its-filing-deadline/",
-      "take": "Nvidia races its extended filing deadline on Fed day itself, and any ugly surprise in the 10-Q could force analysts to rework 2027 earnings estimates. Broadcom reports after the close, the chip complex's other big test."
-    },
-    {
-      "source": "Dow Jones Newswires",
-      "title": "Lululemon is the day's retail casualty",
-      "url": "https://que.com/fed-decision-day-arrives-markets-brace-for-a-rate-hike-while-nvidia-races-its-filing-deadline/",
-      "take": "Lululemon's fiscal Q3 revenue fell 9% to $2.34 billion with comparable sales down 13%, and EPS of $1.74 came in well below the $2.59 of a year earlier. The company cut its 2026 revenue outlook to $10.26-$10.36 billion."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7284.27,
-      "chg": "+0.37%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50899.88,
-      "chg": "+0.32%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24155.77,
-      "chg": "+0.54%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.98,
-      "chg": "-0.42%"
-    },
-    {
-      "name": "VIX",
-      "value": 20.64,
-      "chg": "-5.45%"
-    },
-    {
-      "name": "Gold",
-      "value": 3818.2,
-      "chg": "+0.56%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 50669.0,
-      "chg": "+8.18%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Wednesday, December 9, 2026 · Fed day edition",
+ "updated": "2026-12-09T17:42:10+00:00",
+ "items": [
+  {
+   "source": "Reuters",
+   "title": "Fed set to hike a quarter point; the 2027 path is the real story",
+   "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+   "take": "The decision lands at 11am Pacific with the move to 4.00%-4.25% all but priced. Updated projections and Kevin Warsh's presser will show how much more tightening officials expect next year, with investors already anticipating two quarter-point hikes in 2027 despite pressure from the White House to cut."
   },
-  "audio": "audio/read-daily/2026-12-09.mp3",
-  "audio_seconds": 49
+  {
+   "source": "Market wrap (Clarín/CME)",
+   "title": "Futures wobbled at the open, then steadied ahead of the decision",
+   "url": "https://www.clarin.com/us-news/what-time-is-the-federal-reserve-rate-decision-today-december-9-stock-market-retreats-on-rate-hike-bets_0_8vELOb3y27.html",
+   "take": "S&P futures opened down about 0.5% and the Nasdaq 1% on hike bets, but the tape is green as the morning goes on with the VIX back under 21. Bank of America and JPMorgan expect consecutive January and March hikes; Mohamed El-Erian cautions markets may have gotten carried away with three."
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Bitcoin reclaims $50,000 as ETF money finally returns",
+   "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+   "take": "Bitcoin sits above $50,000 this morning, up more than 8%, after spot ETF inflows topped $600 million in two days following six weeks of outflows. Several prominent strategists, including JPMorgan's David Kelly, are calling today's hike a policy mistake given last week's weak jobs report."
+  },
+  {
+   "source": "Dow Jones via QUE.com",
+   "title": "Nvidia's delayed 10-Q is due today, with Broadcom reporting after the bell",
+   "url": "https://que.com/fed-decision-day-arrives-markets-brace-for-a-rate-hike-while-nvidia-races-its-filing-deadline/",
+   "take": "Nvidia races its extended filing deadline on Fed day itself, and any ugly surprise in the 10-Q could force analysts to rework 2027 earnings estimates. Broadcom reports after the close, the chip complex's other big test."
+  },
+  {
+   "source": "Dow Jones Newswires",
+   "title": "Lululemon is the day's retail casualty",
+   "url": "https://que.com/fed-decision-day-arrives-markets-brace-for-a-rate-hike-while-nvidia-races-its-filing-deadline/",
+   "take": "Lululemon's fiscal Q3 revenue fell 9% to $2.34 billion with comparable sales down 13%, and EPS of $1.74 came in well below the $2.59 of a year earlier. The company cut its 2026 revenue outlook to $10.26-$10.36 billion."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7241.03,
+   "chg": "-0.22%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50666.44,
+   "chg": "-0.14%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 23976.44,
+   "chg": "-0.21%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.97,
+   "chg": "-0.58%"
+  },
+  {
+   "name": "VIX",
+   "value": 21.48,
+   "chg": "-1.60%"
+  },
+  {
+   "name": "Gold",
+   "value": 3807.8,
+   "chg": "+0.28%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 50688.0,
+   "chg": "+8.14%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-09.mp3",
+ "audio_seconds": 49
 }
