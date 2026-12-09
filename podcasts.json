@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:08:00+00:00",
+  "updated": "2026-12-09T15:13:00+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -59,14 +59,14 @@
   ],
   "latest": [
     {
+      "show": "WSJ What's News",
+      "title": "Another Government Shutdown Looms (A.M. Edition for Dec. 9)",
+      "url": "https://podcasts.apple.com/us/podcast/wsj-whats-news/id152016440"
+    },
+    {
       "show": "Bloomberg Surveillance",
       "title": "Markets and Taxes (Tue Dec 8: Henrietta Treyz, Veda Partners)",
       "url": "https://podcasts.apple.com/us/podcast/markets-and-taxes/id296237493?i=1000806391113"
-    },
-    {
-      "show": "Bloomberg Surveillance TV",
-      "title": "December 7th, 2026 (Kevin Gordon, Charles Schwab)",
-      "url": "https://podcasts.apple.com/us/podcast/bloomberg-surveillance-tv-december-7th-2026/id296237493?i=1000806209957"
     }
   ],
   "wsj": {
