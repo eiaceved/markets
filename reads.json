@@ -1,6 +1,6 @@
 {
  "label": "Wednesday, December 9, 2026 · Fed day edition",
- "updated": "2026-12-10T00:39:53+00:00",
+ "updated": "2026-12-10T14:55:10+00:00",
  "items": [
   {
    "source": "Reuters",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7258.07,
-   "chg": "+0.01%"
+   "value": 7239.04,
+   "chg": "-0.26%"
   },
   {
    "name": "Dow 30",
-   "value": 50735.17,
-   "chg": "-0.01%"
+   "value": 50198.97,
+   "chg": "-1.06%"
   },
   {
    "name": "Nasdaq",
-   "value": 24063.38,
-   "chg": "+0.16%"
+   "value": 24113.45,
+   "chg": "+0.21%"
   },
   {
    "name": "10-Yr",
-   "value": 4.94,
-   "chg": "-1.34%"
+   "value": 4.99,
+   "chg": "+0.97%"
   },
   {
    "name": "VIX",
-   "value": 20.73,
-   "chg": "-5.04%"
+   "value": 20.43,
+   "chg": "-1.45%"
   },
   {
    "name": "Gold",
-   "value": 3842.3,
-   "chg": "+1.07%"
+   "value": 3789.1,
+   "chg": "-0.33%"
   },
   {
    "name": "Bitcoin",
-   "value": 50109.0,
-   "chg": "+5.64%"
+   "value": 48189.0,
+   "chg": "-4.74%"
   }
  ],
  "podcasts": {
