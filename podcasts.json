@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:16:00+00:00",
+  "updated": "2026-12-10T15:22:00+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -59,14 +59,14 @@
   ],
   "latest": [
     {
-      "show": "WSJ What's News",
-      "title": "It's Fed Day. Don't Hold Your Breath (A.M. Edition for Dec. 9)",
-      "url": "https://podcasts.apple.com/us/podcast/its-fed-day-dont-hold-your-breath/id152016440?i=1000806547936"
+      "show": "Goldman Sachs The Markets",
+      "title": "Why AI Capex Will Impact Markets Beyond Tech in 2027 (Dec 4)",
+      "url": "https://podcasts.apple.com/us/podcast/why-ai-capex-will-impact-markets-beyond-tech-in-2027/id1683802600?i=1000805708152"
     },
     {
-      "show": "Bloomberg Surveillance",
-      "title": "Markets and Taxes (Tue Dec 8: Henrietta Treyz, Veda Partners)",
-      "url": "https://podcasts.apple.com/us/podcast/markets-and-taxes/id296237493?i=1000806391113"
+      "show": "WSJ What's News",
+      "title": "It\u2019s Fed Day. Don\u2019t Hold Your Breath (A.M. Edition for Dec. 9)",
+      "url": "https://podcasts.apple.com/us/podcast/its-fed-day-dont-hold-your-breath/id152016440?i=1000806547936"
     }
   ],
   "wsj": {
