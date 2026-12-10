@@ -1,91 +1,91 @@
 {
- "label": "Wednesday, December 9, 2026 · Fed day edition",
- "updated": "2026-12-10T14:55:10+00:00",
- "items": [
-  {
-   "source": "Reuters",
-   "title": "Fed set to hike a quarter point; the 2027 path is the real story",
-   "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
-   "take": "The decision lands at 11am Pacific with the move to 4.00%-4.25% all but priced. Updated projections and Kevin Warsh's presser will show how much more tightening officials expect next year, with investors already anticipating two quarter-point hikes in 2027 despite pressure from the White House to cut."
+  "label": "Thursday, December 10, 2026 \u00b7 the morning after",
+  "updated": "2026-12-10T15:21:00+00:00",
+  "items": [
+    {
+      "source": "Reuters",
+      "title": "Fed hikes unanimously and points to at least two more in 2027",
+      "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+      "take": "The committee voted 12-0 for the quarter-point move, the second of 2026, and the new projections put it one participant away from signaling a third hike next year. Warsh called inflation too high but not deteriorating, and offered no explicit forward guidance."
+    },
+    {
+      "source": "CNBC takeaways",
+      "title": "The White House pushed the Fed for cuts; Warsh wasn't moved",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "take": "A Trump confidante emailed the governors over the weekend urging lower rates, excluding Warsh, and the chair deadpanned that he never received it. He also touted economic strength, and the Bank of Canada hiked a quarter point to 2.75% the same day."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "Stocks digested the hike and closed flat to slightly green",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+      "take": "Stocks sold off on the statement's hawkish tone but Warsh's presser calmed the room, and the S&P and Nasdaq eked out gains with the Dow little changed. The semiconductor ETF rose more than 3%, and bitcoin hovered near $50,000."
+    },
+    {
+      "source": "Yahoo Finance / TheStreet",
+      "title": "November CPI lands this morning",
+      "url": "https://finance.yahoo.com/economy/policy/articles/investors-face-fresh-warning-warsh-053700078.html",
+      "take": "November CPI is due today, with consensus at 3.7% headline and 2.87% core, the first big test of the Fed's 2027 path. Warsh's tone yesterday suggested the hikes continue until this number behaves."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "November home sales cratered to the worst year in three decades",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+      "take": "High mortgage rates and elevated prices pushed November sales to levels unseen since the aftermath of the mortgage crisis, cementing 2026 as the worst sales year in over 30 years. The housing lag is now a visible cost of the tightening cycle."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 7171.61,
+      "chg": "-1.19%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 49891.2,
+      "chg": "-1.66%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 23835.33,
+      "chg": "-0.95%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 4.96,
+      "chg": "+0.45%"
+    },
+    {
+      "name": "VIX",
+      "value": 21.53,
+      "chg": "+3.86%"
+    },
+    {
+      "name": "Gold",
+      "value": 3774.7,
+      "chg": "-0.71%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 47849.0,
+      "chg": "-5.17%"
+    }
+  ],
+  "podcasts": {
+    "wsj": {
+      "latest": {
+        "title": "Nvidia Moves On From Jensen Huang",
+        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+      }
+    },
+    "tom": {
+      "latest": {
+        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+        "url": "https://rss.art19.com/thoughts-on-the-market"
+      }
+    }
   },
-  {
-   "source": "Market wrap (Clarín/CME)",
-   "title": "Futures wobbled at the open, then steadied ahead of the decision",
-   "url": "https://www.clarin.com/us-news/what-time-is-the-federal-reserve-rate-decision-today-december-9-stock-market-retreats-on-rate-hike-bets_0_8vELOb3y27.html",
-   "take": "S&P futures opened down about 0.5% and the Nasdaq 1% on hike bets, but the tape is green as the morning goes on with the VIX back under 21. Bank of America and JPMorgan expect consecutive January and March hikes; Mohamed El-Erian cautions markets may have gotten carried away with three."
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Bitcoin reclaims $50,000 as ETF money finally returns",
-   "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
-   "take": "Bitcoin sits above $50,000 this morning, up more than 8%, after spot ETF inflows topped $600 million in two days following six weeks of outflows. Several prominent strategists, including JPMorgan's David Kelly, are calling today's hike a policy mistake given last week's weak jobs report."
-  },
-  {
-   "source": "Dow Jones via QUE.com",
-   "title": "Nvidia's delayed 10-Q is due today, with Broadcom reporting after the bell",
-   "url": "https://que.com/fed-decision-day-arrives-markets-brace-for-a-rate-hike-while-nvidia-races-its-filing-deadline/",
-   "take": "Nvidia races its extended filing deadline on Fed day itself, and any ugly surprise in the 10-Q could force analysts to rework 2027 earnings estimates. Broadcom reports after the close, the chip complex's other big test."
-  },
-  {
-   "source": "Dow Jones Newswires",
-   "title": "Lululemon is the day's retail casualty",
-   "url": "https://que.com/fed-decision-day-arrives-markets-brace-for-a-rate-hike-while-nvidia-races-its-filing-deadline/",
-   "take": "Lululemon's fiscal Q3 revenue fell 9% to $2.34 billion with comparable sales down 13%, and EPS of $1.74 came in well below the $2.59 of a year earlier. The company cut its 2026 revenue outlook to $10.26-$10.36 billion."
-  }
- ],
- "tape": [
-  {
-   "name": "S&P 500",
-   "value": 7239.04,
-   "chg": "-0.26%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 50198.97,
-   "chg": "-1.06%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 24113.45,
-   "chg": "+0.21%"
-  },
-  {
-   "name": "10-Yr",
-   "value": 4.99,
-   "chg": "+0.97%"
-  },
-  {
-   "name": "VIX",
-   "value": 20.43,
-   "chg": "-1.45%"
-  },
-  {
-   "name": "Gold",
-   "value": 3789.1,
-   "chg": "-0.33%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": 48189.0,
-   "chg": "-4.74%"
-  }
- ],
- "podcasts": {
-  "wsj": {
-   "latest": {
-    "title": "Nvidia Moves On From Jensen Huang",
-    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-   }
-  },
-  "tom": {
-   "latest": {
-    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-    "url": "https://rss.art19.com/thoughts-on-the-market"
-   }
-  }
- },
- "audio": "audio/read-daily/2026-12-09.mp3",
- "audio_seconds": 49
+  "audio": "audio/read-daily/2026-12-10.mp3",
+  "audio_seconds": 52
 }
