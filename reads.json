@@ -1,91 +1,91 @@
 {
-  "label": "Thursday, December 10, 2026 \u00b7 the morning after",
-  "updated": "2026-12-10T15:21:00+00:00",
-  "items": [
-    {
-      "source": "Reuters",
-      "title": "Fed hikes unanimously and points to at least two more in 2027",
-      "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
-      "take": "The committee voted 12-0 for the quarter-point move, the second of 2026, and the new projections put it one participant away from signaling a third hike next year. Warsh called inflation too high but not deteriorating, and offered no explicit forward guidance."
-    },
-    {
-      "source": "CNBC takeaways",
-      "title": "The White House pushed the Fed for cuts; Warsh wasn't moved",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "take": "A Trump confidante emailed the governors over the weekend urging lower rates, excluding Warsh, and the chair deadpanned that he never received it. He also touted economic strength, and the Bank of Canada hiked a quarter point to 2.75% the same day."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Stocks digested the hike and closed flat to slightly green",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-      "take": "Stocks sold off on the statement's hawkish tone but Warsh's presser calmed the room, and the S&P and Nasdaq eked out gains with the Dow little changed. The semiconductor ETF rose more than 3%, and bitcoin hovered near $50,000."
-    },
-    {
-      "source": "Yahoo Finance / TheStreet",
-      "title": "November CPI lands this morning",
-      "url": "https://finance.yahoo.com/economy/policy/articles/investors-face-fresh-warning-warsh-053700078.html",
-      "take": "November CPI is due today, with consensus at 3.7% headline and 2.87% core, the first big test of the Fed's 2027 path. Warsh's tone yesterday suggested the hikes continue until this number behaves."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "November home sales cratered to the worst year in three decades",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-      "take": "High mortgage rates and elevated prices pushed November sales to levels unseen since the aftermath of the mortgage crisis, cementing 2026 as the worst sales year in over 30 years. The housing lag is now a visible cost of the tightening cycle."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7171.61,
-      "chg": "-1.19%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 49891.2,
-      "chg": "-1.66%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 23835.33,
-      "chg": "-0.95%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.96,
-      "chg": "+0.45%"
-    },
-    {
-      "name": "VIX",
-      "value": 21.53,
-      "chg": "+3.86%"
-    },
-    {
-      "name": "Gold",
-      "value": 3774.7,
-      "chg": "-0.71%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 47849.0,
-      "chg": "-5.17%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Thursday, December 10, 2026 · the morning after",
+ "updated": "2026-12-10T17:52:34+00:00",
+ "items": [
+  {
+   "source": "Reuters",
+   "title": "Fed hikes unanimously and points to at least two more in 2027",
+   "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+   "take": "The committee voted 12-0 for the quarter-point move, the second of 2026, and the new projections put it one participant away from signaling a third hike next year. Warsh called inflation too high but not deteriorating, and offered no explicit forward guidance."
   },
-  "audio": "audio/read-daily/2026-12-10.mp3",
-  "audio_seconds": 52
+  {
+   "source": "CNBC takeaways",
+   "title": "The White House pushed the Fed for cuts; Warsh wasn't moved",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "take": "A Trump confidante emailed the governors over the weekend urging lower rates, excluding Warsh, and the chair deadpanned that he never received it. He also touted economic strength, and the Bank of Canada hiked a quarter point to 2.75% the same day."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Stocks digested the hike and closed flat to slightly green",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+   "take": "Stocks sold off on the statement's hawkish tone but Warsh's presser calmed the room, and the S&P and Nasdaq eked out gains with the Dow little changed. The semiconductor ETF rose more than 3%, and bitcoin hovered near $50,000."
+  },
+  {
+   "source": "Yahoo Finance / TheStreet",
+   "title": "November CPI lands this morning",
+   "url": "https://finance.yahoo.com/economy/policy/articles/investors-face-fresh-warning-warsh-053700078.html",
+   "take": "November CPI is due today, with consensus at 3.7% headline and 2.87% core, the first big test of the Fed's 2027 path. Warsh's tone yesterday suggested the hikes continue until this number behaves."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "November home sales cratered to the worst year in three decades",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+   "take": "High mortgage rates and elevated prices pushed November sales to levels unseen since the aftermath of the mortgage crisis, cementing 2026 as the worst sales year in over 30 years. The housing lag is now a visible cost of the tightening cycle."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7094.16,
+   "chg": "-2.26%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 49423.24,
+   "chg": "-2.59%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 23529.38,
+   "chg": "-2.22%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.92,
+   "chg": "-0.36%"
+  },
+  {
+   "name": "VIX",
+   "value": 24.53,
+   "chg": "+18.33%"
+  },
+  {
+   "name": "Gold",
+   "value": 3751.6,
+   "chg": "-1.32%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 47521.0,
+   "chg": "-6.40%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-10.mp3",
+ "audio_seconds": 52
 }
