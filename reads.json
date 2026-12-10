@@ -1,6 +1,6 @@
 {
  "label": "Thursday, December 10, 2026 · the morning after",
- "updated": "2026-12-10T17:52:34+00:00",
+ "updated": "2026-12-10T20:37:41+00:00",
  "items": [
   {
    "source": "Reuters",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7094.16,
-   "chg": "-2.26%"
+   "value": 7066.99,
+   "chg": "-2.63%"
   },
   {
    "name": "Dow 30",
-   "value": 49423.24,
-   "chg": "-2.59%"
+   "value": 49265.95,
+   "chg": "-2.90%"
   },
   {
    "name": "Nasdaq",
-   "value": 23529.38,
-   "chg": "-2.22%"
+   "value": 23419.0,
+   "chg": "-2.68%"
   },
   {
    "name": "10-Yr",
-   "value": 4.92,
-   "chg": "-0.36%"
+   "value": 4.93,
+   "chg": "-0.16%"
   },
   {
    "name": "VIX",
-   "value": 24.53,
-   "chg": "+18.33%"
+   "value": 26.0,
+   "chg": "+25.42%"
   },
   {
    "name": "Gold",
-   "value": 3751.6,
-   "chg": "-1.32%"
+   "value": 3719.6,
+   "chg": "-2.16%"
   },
   {
    "name": "Bitcoin",
-   "value": 47521.0,
-   "chg": "-6.40%"
+   "value": 47425.0,
+   "chg": "-4.51%"
   }
  ],
  "podcasts": {
