@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:22:00+00:00",
+  "updated": "2026-12-11T15:10:30+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -59,14 +59,14 @@
   ],
   "latest": [
     {
+      "show": "Morgan Stanley Thoughts on the Market",
+      "title": "The Fed's Path to More Hikes (Dec 10: Matthew Hornbach & Michael Gapen)",
+      "url": "https://podcasts.apple.com/us/podcast/the-feds-path-to-more-hikes/id1466686717?i=1000806854858"
+    },
+    {
       "show": "Goldman Sachs The Markets",
       "title": "Why AI Capex Will Impact Markets Beyond Tech in 2027 (Dec 4)",
       "url": "https://podcasts.apple.com/us/podcast/why-ai-capex-will-impact-markets-beyond-tech-in-2027/id1683802600?i=1000805708152"
-    },
-    {
-      "show": "WSJ What's News",
-      "title": "It\u2019s Fed Day. Don\u2019t Hold Your Breath (A.M. Edition for Dec. 9)",
-      "url": "https://podcasts.apple.com/us/podcast/its-fed-day-dont-hold-your-breath/id152016440?i=1000806547936"
     }
   ],
   "wsj": {
