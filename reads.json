@@ -1,91 +1,91 @@
 {
-  "label": "Friday, December 11, 2026 \u00b7 after the CPI print",
-  "updated": "2026-12-11T15:10:00+00:00",
-  "items": [
-    {
-      "source": "CNBC",
-      "title": "November CPI: in line, with core at its highest annual rate since May",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "take": "Consumer prices fell 0.1% in November for a 3.7% annual rate, with core up 0.2% for 2.9% yearly, both matching forecasts as receding energy offset persistent shelter costs. The relief is monthly only: price pressures look embedded."
-    },
-    {
-      "source": "Unusual Whales / markets",
-      "title": "Stocks sold the in-line print: S&P down ~3%",
-      "url": "https://unusualwhales.com/news/cpi-report-live-updates-november-2026",
-      "take": "The S&P closed down about 3% and the Nasdaq more after CPI cemented the next hike: money markets now price roughly an 80% probability of a January increase. Goldman's asset-management team called the January hike firmly on the table."
-    },
-    {
-      "source": "Reuters",
-      "title": "A soft report that does little to reduce inflation concerns",
-      "url": "https://finance.yahoo.com/economy/policy/articles/soft-inflation-report-does-little-140833907.html",
-      "take": "Gasoline declines gave households real monthly relief, but economists see the Fed with more work into 2027. Inflation traced to the Iran conflict earlier this year is still the story the Fed is fighting."
-    },
-    {
-      "source": "Charles Schwab",
-      "title": "The other half of the selloff: AI data-center worries",
-      "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-      "take": "A data-center construction delay compounded the inflation blues, and Caterpillar and the banks slid with chips. The AI trade now has a second worry beyond rates."
-    },
-    {
-      "source": "Market wrap",
-      "title": "What's next: PCE on Dec 23, January in the crosshairs",
-      "url": "https://world-today-journal.com/u-s-stocks-slide-as-november-cpi-hits-3-7-fueling-rate-hike-bets/",
-      "take": "The Fed's preferred PCE gauge lands December 23, and the next CPI follows in January, by which point the market expects the central bank to have hiked again. This morning's tape is steadying with the VIX easing off 25."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7043.05,
-      "chg": "-0.05%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 49122.08,
-      "chg": "-0.05%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 23372.12,
-      "chg": "+0.16%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.88,
-      "chg": "-1.05%"
-    },
-    {
-      "name": "VIX",
-      "value": 25.63,
-      "chg": "-2.29%"
-    },
-    {
-      "name": "Gold",
-      "value": 3712.7,
-      "chg": "-0.88%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 45793.0,
-      "chg": "-3.47%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Friday, December 11, 2026 · after the CPI print",
+ "updated": "2026-12-11T17:41:12+00:00",
+ "items": [
+  {
+   "source": "CNBC",
+   "title": "November CPI: in line, with core at its highest annual rate since May",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "take": "Consumer prices fell 0.1% in November for a 3.7% annual rate, with core up 0.2% for 2.9% yearly, both matching forecasts as receding energy offset persistent shelter costs. The relief is monthly only: price pressures look embedded."
   },
-  "audio": "audio/read-daily/2026-12-11.mp3",
-  "audio_seconds": 52
+  {
+   "source": "Unusual Whales / markets",
+   "title": "Stocks sold the in-line print: S&P down ~3%",
+   "url": "https://unusualwhales.com/news/cpi-report-live-updates-november-2026",
+   "take": "The S&P closed down about 3% and the Nasdaq more after CPI cemented the next hike: money markets now price roughly an 80% probability of a January increase. Goldman's asset-management team called the January hike firmly on the table."
+  },
+  {
+   "source": "Reuters",
+   "title": "A soft report that does little to reduce inflation concerns",
+   "url": "https://finance.yahoo.com/economy/policy/articles/soft-inflation-report-does-little-140833907.html",
+   "take": "Gasoline declines gave households real monthly relief, but economists see the Fed with more work into 2027. Inflation traced to the Iran conflict earlier this year is still the story the Fed is fighting."
+  },
+  {
+   "source": "Charles Schwab",
+   "title": "The other half of the selloff: AI data-center worries",
+   "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+   "take": "A data-center construction delay compounded the inflation blues, and Caterpillar and the banks slid with chips. The AI trade now has a second worry beyond rates."
+  },
+  {
+   "source": "Market wrap",
+   "title": "What's next: PCE on Dec 23, January in the crosshairs",
+   "url": "https://world-today-journal.com/u-s-stocks-slide-as-november-cpi-hits-3-7-fueling-rate-hike-bets/",
+   "take": "The Fed's preferred PCE gauge lands December 23, and the next CPI follows in January, by which point the market expects the central bank to have hiked again. This morning's tape is steadying with the VIX easing off 25."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7097.33,
+   "chg": "+0.72%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 49297.67,
+   "chg": "+0.30%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 23608.89,
+   "chg": "+1.18%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.87,
+   "chg": "-1.14%"
+  },
+  {
+   "name": "VIX",
+   "value": 23.65,
+   "chg": "-9.84%"
+  },
+  {
+   "name": "Gold",
+   "value": 3734.8,
+   "chg": "-0.29%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 46783.0,
+   "chg": "-1.63%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-11.mp3",
+ "audio_seconds": 52
 }
