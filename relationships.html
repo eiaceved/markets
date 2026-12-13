@@ -1,129 +1,673 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
 <title>Markets · Relationships</title>
 <style>
 :root{
-  color-scheme:light dark;box-sizing:border-box;
-  --bg:#f8f6f1;--surface:#ffffff;--surface-2:#f0ede5;--fg:#16233c;--fg-2:#41536d;--muted:#70809a;
-  --line:#e3e0d6;--line-soft:#edeae2;--accent:#1d3a6b;--accent-ink:#16305a;--accent-soft:#e9eef6;--on-accent:#fff;
-  --gold:#a9822c;--up:#0f7d46;--down:#bb3a34;--shadow:0 1px 2px rgba(22,35,60,.05),0 4px 14px rgba(22,35,60,.04);--gold-soft:rgba(169,130,44,.09);--gold-line:rgba(169,130,44,.38);
+  color-scheme:dark;
+  --bg:#0B111E;--surface:#131B2C;--surface-2:#1A2438;--fg:#E8EDF6;--fg-2:#C0CBDC;--muted:#A3B0C4;
+  --line:#2C3852;--line-soft:#212C43;--accent:#A9C6F5;--gold:#D9B45A;--gold-soft:rgba(217,180,90,.10);--gold-line:rgba(217,180,90,.42);
+  --up:#FFA94D;--up-soft:rgba(255,169,77,.13);--down:#74B9FF;--down-soft:rgba(116,185,255,.13);
+  --focus:#FFFFFF;--shadow:0 1px 2px rgba(0,0,0,.35),0 4px 14px rgba(0,0,0,.25);
+  --head:Archivo,"Arial Narrow",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
 }
-@media (prefers-color-scheme:dark){:root{
-  --bg:#0b111e;--surface:#131b2c;--surface-2:#1a2438;--fg:#e8edf6;--fg-2:#a9b6c9;--muted:#8a99b0;
-  --line:#28344c;--line-soft:#1f2a40;--accent:#8fb4f0;--accent-ink:#a9c6f5;--accent-soft:#152642;--on-accent:#0b111e;
-  --gold:#d9b45a;--up:#5adb97;--down:#f29b94;--shadow:0 1px 2px rgba(0,0,0,.35),0 4px 14px rgba(0,0,0,.25);--gold-soft:rgba(217,180,90,.10);--gold-line:rgba(217,180,90,.40);
-}}
-*{margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font:15px/1.55 "Source Sans 3",ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:1120px;margin:0 auto;padding:28px 20px 60px}
-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-h1{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:32px;letter-spacing:-.01em}
-.stamp{color:var(--gold);font:600 11px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.09em;text-transform:uppercase;background:var(--gold-soft);border:1px solid var(--gold-line);border-radius:99px;padding:7px 13px;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}.stamp::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto}
-.sub{color:var(--fg-2);margin:6px 0 26px;font-size:14px;max-width:70ch}
-h2{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:750;font-size:21px;margin:36px 0 2px;display:flex;align-items:center;gap:9px}
-h2::before{content:'';width:16px;height:4px;border-radius:2px;background:var(--gold);flex:0 0 auto}
-.lead{color:var(--muted);font-size:13.5px;margin:0 0 14px;max-width:75ch}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:760px){.grid{grid-template-columns:1fr}}
-.card{border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
-.card .head{display:flex;align-items:center;gap:10px;padding:13px 16px 11px;border-bottom:1px solid var(--line-soft);background:var(--surface-2)}
-.card .head .drv{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:16px}
-.card .head .tag{margin-left:auto;color:var(--muted);font:600 10.5px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:4px 9px}
-.card ul{list-style:none;padding:6px 16px 12px}
-.card li{display:flex;gap:9px;padding:7px 0;border-bottom:1px solid var(--line-soft);align-items:baseline}
-.card li:last-child{border-bottom:none}
-.card li .arrow{flex:0 0 auto;font-weight:800;width:16px;text-align:center}
-.card li .who{font-weight:600}
-.card li .why{color:var(--muted);font-size:12.5px;margin-left:auto;text-align:right;max-width:56%}
-.up{color:var(--up)}.down{color:var(--down)}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-@media(max-width:760px){.three{grid-template-columns:1fr}}
-.scene .head{display:flex;align-items:baseline;gap:8px;padding:13px 16px 4px}
-.scene .story{padding:4px 16px 14px;color:var(--fg-2);font-size:13.5px}
-.scene .tape{padding:0 16px 12px;display:flex;flex-wrap:wrap;gap:6px}
-.scene .tape span{font:500 11px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:99px;padding:5px 9px;background:var(--surface-2)}
-.ones{border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);padding:4px 0}
-.ones .row{display:flex;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line-soft);align-items:baseline}
-.ones .row:last-child{border-bottom:none}
-.ones .rule{font-weight:700;flex:0 0 38%;max-width:38%}
-.ones .rest{color:var(--fg-2);font-size:13.5px}
-footer{margin-top:36px;color:var(--muted);font-size:12px}
-a{color:var(--accent-ink);text-decoration:none}
-</style></head><body>
-<header><h1>Relationships</h1><span class="stamp">the map &middot; what moves what</span></header>
-<p class="sub">When one number moves, others follow. This is the plain-English map of what drags what, so the tape stops being eight separate numbers and starts being a few stories you can read at a glance.</p>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 "Source Sans 3",ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-<h2>The moves that travel</h2>
-<p class="lead">Five drivers that reach into everything else. If the driver is up or down, the arrows show what usually follows, and the small line says why. "Usually" is doing real work here: these are tendencies, not laws.</p>
-<div class="grid">
-  <div class="card"><div class="head"><span class="drv">Oil</span><span class="tag">up = pressure</span></div><ul>
-    <li><span class="arrow up">&#8593;</span><span class="who">Gas &amp; inflation</span><span class="why">fuel feeds into the price of nearly everything moved or made</span></li>
-    <li><span class="arrow up">&#8593;</span><span class="who">Energy stocks</span><span class="why">Exxon, Chevron and friends earn more per barrel</span></li>
-    <li><span class="arrow down">&#8595;</span><span class="who">Airlines &amp; shipping</span><span class="why">fuel is their biggest cost</span></li>
-    <li><span class="arrow down">&#8595;</span><span class="who">Odds of rate cuts</span><span class="why">the Fed fights inflation, so higher oil pushes cuts further out</span></li>
-  </ul></div>
-  <div class="card"><div class="head"><span class="drv">10-year yield</span><span class="tag">up = see-saw</span></div><ul>
-    <li><span class="arrow down">&#8595;</span><span class="who">Bond prices</span><span class="why">the see-saw rule: yield up, existing bonds worth less. Always</span></li>
-    <li><span class="arrow up">&#8593;</span><span class="who">Mortgage rates</span><span class="why">home loans price off the 10-year</span></li>
-    <li><span class="arrow down">&#8595;</span><span class="who">Tech &amp; growth stocks</span><span class="why">their profits sit far in the future, and higher yields shrink what that future is worth today</span></li>
-    <li><span class="arrow up">&#8593;</span><span class="who">The dollar</span><span class="why">higher US yields pull foreign money toward US bonds</span></li>
-  </ul></div>
-  <div class="card"><div class="head"><span class="drv">VIX</span><span class="tag">the fear gauge</span></div><ul>
-    <li><span class="arrow down">&#8595;</span><span class="who">Stocks, usually</span><span class="why">VIX measures fear, and fear climbs when stocks drop. It reads the market more than it moves it</span></li>
-    <li><span class="arrow up">&#8593;</span><span class="who">Safe havens</span><span class="why">bonds, gold and the dollar catch the money leaving risky trades</span></li>
-    <li><span class="arrow up">&#8593;</span><span class="who">Insurance costs</span><span class="why">VIX is literally the price of protecting a stock portfolio</span></li>
-  </ul></div>
-  <div class="card"><div class="head"><span class="drv">Dollar</span><span class="tag">up = squeeze</span></div><ul>
-    <li><span class="arrow down">&#8595;</span><span class="who">S&amp;P multinationals</span><span class="why">Apple, Nike and friends earn abroad; those profits buy fewer dollars back home</span></li>
-    <li><span class="arrow down">&#8595;</span><span class="who">Gold &amp; oil</span><span class="why">both are priced in dollars, so a stronger dollar makes them pricier for everyone else</span></li>
-    <li><span class="arrow up">&#8593;</span><span class="who">Your imports</span><span class="why">foreign goods get cheaper for Americans</span></li>
-  </ul></div>
-  <div class="card"><div class="head"><span class="drv">Gold</span><span class="tag">up = a question</span></div><ul>
-    <li><span class="arrow up">&#8593;</span><span class="who">Fear bid</span><span class="why">if stocks are falling with it, gold is the crisis hedge working</span></li>
-    <li><span class="arrow up">&#8593;</span><span class="who">Rate-cut bet</span><span class="why">if yields are falling with it, traders expect easier money</span></li>
-    <li><span class="arrow up">&#8593;</span><span class="who">Inflation hedge</span><span class="why">if inflation is climbing with it, it is buying power insurance</span></li>
-  </ul></div>
-  <div class="card"><div class="head"><span class="drv">Read them together</span><span class="tag">gold's trick</span></div><ul>
-    <li><span class="arrow up">&#8593;</span><span class="who">Gold alone says little</span><span class="why">the neighbours tell you which story is running: fear, rate cuts, or inflation. Same rule for every number: never read one line alone</span></li>
-  </ul></div>
+/* header */
+header.top{padding-top:28px;padding-bottom:6px}
+.titlerow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-family:var(--head);font-weight:800;font-size:32px;letter-spacing:-.01em}
+.stamp{color:var(--gold);font:600 13px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;background:var(--gold-soft);border:1px solid var(--gold-line);border-radius:99px;padding:7px 13px;display:inline-flex;align-items:center;gap:7px}
+.stamp::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.sub{color:var(--fg-2);margin:8px 0 0;max-width:68ch}
+.sub b{color:var(--fg)}
+
+/* today */
+.today{margin:16px 0 0;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+.today-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.today-k{font:600 13px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.todaylink{font-weight:700;text-decoration:none;color:var(--accent);padding:4px 0}
+.todaylink:hover{text-decoration:underline}
+.today-match{color:var(--fg-2);font-size:15px;display:flex;flex-direction:column;gap:8px}
+.today-match b{color:var(--fg)}
+
+/* sticky toc */
+nav.toc{position:sticky;top:0;z-index:20;background:rgba(11,17,30,.94);border-bottom:1px solid var(--line-soft);margin-top:18px}
+@supports (backdrop-filter:blur(6px)){nav.toc{background:rgba(11,17,30,.82);backdrop-filter:blur(8px)}}
+nav.toc ul{list-style:none;display:flex;gap:4px;overflow-x:auto;padding:8px 0;scrollbar-width:none}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:block;white-space:nowrap;text-decoration:none;color:var(--fg-2);font:600 14px/1 var(--head);padding:9px 12px;border-radius:99px;border:1px solid transparent}
+nav.toc a:hover{color:var(--fg);border-color:var(--line)}
+nav.toc a[aria-current="true"]{color:var(--bg);background:var(--fg)}
+
+/* sections */
+section.sec{scroll-margin-top:64px;padding-top:8px}
+h2{font-family:var(--head);font-weight:750;font-size:22px;margin:34px 0 4px;display:flex;align-items:center;gap:9px}
+h2::before{content:'';width:16px;height:4px;border-radius:2px;background:var(--gold);flex:0 0 auto}
+.lead{color:var(--fg-2);font-size:16px;margin:0 0 14px;max-width:70ch}
+
+/* direction marks */
+.ar{display:inline-flex;align-items:center;justify-content:center;font-weight:800;line-height:1}
+.ar.up{color:var(--up)}.ar.down{color:var(--down)}.ar.flat{color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:15px;color:var(--fg-2);margin:0 0 14px}
+.legend .key{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:99px;padding:4px 10px;background:var(--surface)}
+.legend .key.up{border-color:rgba(255,169,77,.5)}.legend .key.down{border-color:rgba(116,185,255,.5)}
+.st{display:inline-block;font:600 13px/1 var(--mono);letter-spacing:.02em;color:var(--fg-2);border:1px dashed var(--muted);border-radius:99px;padding:4px 8px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:5px;font:500 14px/1 var(--mono);border:1px solid var(--line);border-radius:99px;padding:6px 10px;background:var(--surface-2);color:var(--fg)}
+.chip.up{border-color:rgba(255,169,77,.55);background:var(--up-soft)}
+.chip.down{border-color:rgba(116,185,255,.55);background:var(--down-soft)}
+.chip .v{color:var(--fg-2)}
+
+/* map */
+.map{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}
+@media(min-width:860px){.map{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.map-fig{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:10px;box-shadow:var(--shadow)}
+.map-fig svg{display:block;width:100%;max-width:500px;height:auto;margin:0 auto}
+.map-hint{font-size:15px;color:var(--fg-2);text-align:center;margin:6px 0 2px}
+.map-controls{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.btn{font:700 15px/1 var(--head);color:var(--fg);background:var(--surface-2);border:1px solid var(--line);border-radius:99px;padding:10px 16px;cursor:pointer;min-height:40px}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+svg .dnode{cursor:pointer;outline:none}
+svg .dnode rect{fill:var(--surface-2);stroke:var(--line);stroke-width:1.5;transition:fill .2s,stroke .2s}
+svg .dnode:hover rect{stroke:var(--muted)}
+svg .dnode:focus-visible rect{stroke:var(--focus);stroke-width:3}
+svg .dnode.on.up rect{fill:#2B2418;stroke:var(--up);stroke-width:2.5}
+svg .dnode.on.down rect{fill:#16263D;stroke:var(--down);stroke-width:2.5}
+svg .dnode.on.ask rect{fill:#28241A;stroke:var(--gold);stroke-width:2.5}
+svg .dnode.on.up:focus-visible rect,svg .dnode.on.down:focus-visible rect,svg .dnode.on.ask:focus-visible rect{stroke:var(--focus);stroke-width:3}
+svg .dname{font:800 16px Archivo,sans-serif;fill:var(--fg)}
+svg .dstate{font:600 15px "Source Sans 3",sans-serif;fill:var(--muted)}
+svg .dnode.on.up .dstate{fill:var(--up)}svg .dnode.on.down .dstate{fill:var(--down)}svg .dnode.on.ask .dstate{fill:var(--gold)}
+svg .edge{fill:none;stroke:var(--line);stroke-width:1.4;transition:opacity .2s,stroke .2s}
+svg .edge.on{stroke-width:2.6}
+svg .edge.on.up{stroke:var(--up)}svg .edge.on.down{stroke:var(--down)}svg .edge.on.ask{stroke:var(--gold);stroke-dasharray:5 4}
+svg.has-on .edge:not(.on){opacity:.22}
+svg .enode rect{fill:var(--surface-2);stroke:var(--line);stroke-width:1.2;transition:opacity .2s}
+svg .ename{font:600 15px "Source Sans 3",sans-serif;fill:var(--fg)}
+svg .emark{font:800 16px "Source Sans 3",sans-serif}
+svg.has-on .enode:not(.on){opacity:.38}
+svg .enode.on.up rect{stroke:var(--up);fill:#2B2418}svg .enode.on.up .emark{fill:var(--up)}
+svg .enode.on.down rect{stroke:var(--down);fill:#16263D}svg .enode.on.down .emark{fill:var(--down)}
+svg .enode.on.ask rect{stroke:var(--gold);stroke-dasharray:4 3;fill:#28241A}svg .enode.on.ask .emark{fill:var(--gold)}
+.why-panel{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;box-shadow:var(--shadow);min-height:120px}
+.wp-head{font:800 19px/1.25 var(--head);display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.wp-sub{color:var(--fg-2);font-size:15px;margin-bottom:6px}
+
+/* effect lists (cards + why panel) */
+ul.fx{list-style:none}
+ul.fx li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:4px 8px;padding:9px 0;border-bottom:1px solid var(--line-soft)}
+ul.fx li:last-child{border-bottom:none}
+ul.fx .ar{font-size:18px;height:24px}
+ul.fx .if{font:600 13px/1 var(--mono);color:var(--gold);border:1px solid var(--gold-line);border-radius:4px;padding:4px 2px;height:max-content;margin-top:2px;text-align:center}
+.eff{font-weight:700;color:var(--fg)}
+.why{color:var(--fg-2);font-size:15px}
+
+/* driver cards */
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
+.card>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:13px 16px;background:var(--surface-2);border-bottom:1px solid var(--line-soft);cursor:pointer}
+.card>summary::-webkit-details-marker{display:none}
+.card .drv{font:800 18px/1.2 var(--head)}
+.card .tag{margin-left:auto;color:var(--fg-2);font:600 13px/1.1 var(--mono);letter-spacing:.04em;text-transform:uppercase;background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:5px 9px;text-align:right}
+.card .tag.gold{color:var(--gold);border-color:var(--gold-line);background:var(--gold-soft)}
+.chev{width:10px;height:10px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);margin:0 2px 4px 4px;flex:0 0 auto;transition:transform .2s}
+.card[open] .chev{transform:rotate(-135deg);margin-bottom:-4px}
+.card-body{padding:4px 16px 14px}
+.when{font:600 13px/1.2 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:12px 0 2px}
+.iv{margin-top:10px;border-left:3px solid var(--accent);background:rgba(169,198,245,.07);border-radius:0 8px 8px 0;padding:9px 12px;font-size:15px;color:var(--fg-2)}
+.iv b{display:block;color:var(--fg);font:700 13px/1.3 var(--mono);letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
+@media(min-width:760px){.card>summary{cursor:default}.chev{display:none}}
+.callout{margin-top:14px;border:1px solid var(--gold-line);border-left:6px solid var(--gold);background:var(--gold-soft);border-radius:12px;padding:14px 18px}
+.callout .k{font:800 18px/1.2 var(--head);color:var(--fg);margin-bottom:4px}
+.callout p{color:var(--fg-2)}
+.callout p b{color:var(--fg)}
+
+.fold>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer}
+.fold>summary::-webkit-details-marker{display:none}
+.fold[open]>summary .chev{transform:rotate(-135deg);margin-bottom:-4px}
+@media(min-width:760px){.fold>summary{cursor:default}.fold>summary .chev{display:none}}
+@media(max-width:759px){.fold:not([open])>summary h2{margin-bottom:6px}}
+/* row lists */
+.ones{border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);padding:4px 0}
+.ones .row{display:grid;grid-template-columns:1fr;gap:2px;padding:11px 16px;border-bottom:1px solid var(--line-soft)}
+@media(min-width:760px){.ones .row{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px}}
+.ones .row:last-child{border-bottom:none}
+.ones .rule{font-weight:700}
+.ones .rest{color:var(--fg-2);font-size:15px}
+
+/* scenes */
+.three{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:760px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.scene{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;box-shadow:var(--shadow);position:relative}
+.scene h3{font:800 18px/1.2 var(--head);margin-bottom:8px}
+.scene p{color:var(--fg-2);font-size:15px;margin-top:10px}
+.scene p b{color:var(--fg)}
+.scene.today-hit{border-color:var(--accent);box-shadow:0 0 0 2px rgba(169,198,245,.35)}
+.badge-today{display:inline-block;font:600 13px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--bg);background:var(--accent);border-radius:99px;padding:5px 9px;margin-bottom:8px}
+
+/* quiz */
+.quiz{border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);padding:16px 18px;max-width:760px}
+.q-meta{display:flex;justify-content:space-between;gap:10px;font:600 13px/1.2 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.q-prompt{font:800 20px/1.3 var(--head);margin:10px 0 10px;outline:none}
+.q-chips{margin:4px 0 14px}
+.q-opts{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:560px){.q-opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.opt{display:flex;align-items:center;gap:10px;text-align:left;font:600 16px/1.3 "Source Sans 3",sans-serif;color:var(--fg);background:var(--surface-2);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;min-height:48px;width:100%}
+.opt:hover:not([disabled]){border-color:var(--muted)}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:rgba(169,198,245,.12)}
+.opt .mk{margin-left:auto;font:700 13px/1 var(--mono);letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
+.opt.right{border-color:#7FD3A8;background:rgba(127,211,168,.10)}
+.opt.right .mk{color:#9BE3BC}
+.opt.wrong{border-color:#F0A3A3;background:rgba(240,163,163,.10)}
+.opt.wrong .mk{color:#F5B8B8}
+.opt[disabled]{cursor:default}
+.q-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.q-actions:empty{display:none}
+.q-fb{margin-top:12px;border-radius:10px;padding:12px 14px;background:var(--surface-2);border:1px solid var(--line)}
+.q-fb .res{font:800 17px/1.3 var(--head);margin-bottom:4px}
+.q-fb p{color:var(--fg-2);font-size:15px}
+.q-end .score{font:800 28px/1.2 var(--head);margin:6px 0;outline:none}
+
+footer.wrap{margin-top:40px;padding-top:16px;padding-bottom:40px;border-top:1px solid var(--line-soft);color:var(--muted);font-size:15px}
+
+@media(max-width:480px){
+  .wrap{padding:0 14px}
+  h1{font-size:28px}
+  .quiz{padding:14px}
+  .q-prompt{font-size:18px}
+  .map-fig{padding:4px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style></head><body>
+
+<header class="top wrap">
+  <div class="titlerow"><h1>Relationships</h1><span class="stamp">the map &middot; what moves what</span></div>
+  <p class="sub">When one number moves, others follow. This is the plain-English map of what drags what, so the tape stops being eight separate numbers and starts being a few stories you can read at a glance. <b>These are tendencies, not laws.</b></p>
+  <div class="today" id="today">
+    <div class="today-top"><span class="today-k">Today on the strip</span><a class="todaylink" href="/#markets-live" target="_top">See today&rsquo;s numbers &rarr;</a></div>
+    <div class="today-match" id="todayMatch" hidden></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="On this page"><div class="wrap"><ul>
+  <li><a href="#drivers">Drivers</a></li>
+  <li><a href="#big-three">Big three</a></li>
+  <li><a href="#scenes">Scenes</a></li>
+  <li><a href="#cheat">Cheat sheet</a></li>
+  <li><a href="#quiz">Quiz</a></li>
+</ul></div></nav>
+
+<main class="wrap">
+
+<section class="sec" id="drivers" aria-labelledby="h-drivers">
+<h2 id="h-drivers">The moves that travel</h2>
+<p class="lead">Five drivers reach into everything else. Tap one on the map to move it, and tap again to flip its direction. &ldquo;Usually&rdquo; is doing real work here.</p>
+<div class="legend">
+  <span class="key up"><span class="ar up" aria-hidden="true">&#8593;</span> rises</span>
+  <span class="key down"><span class="ar down" aria-hidden="true">&#8595;</span> falls</span>
+  <span>Color shows direction only, not good or bad. Where it&rsquo;s true, a tag says <span class="st" style="margin:0">good for stocks</span> or <span class="st" style="margin:0">bad for stocks</span>.</span>
 </div>
 
-<h2>The big three read together</h2>
+<div class="map">
+  <div class="map-fig">
+    <svg id="mapSvg" viewBox="0 0 380 452" role="group" aria-label="Relationship map. Five drivers on the left: Tab to one and press Enter to move it."></svg>
+    <p class="map-hint">Tap a driver. Tap again to flip it.</p>
+    <div class="map-controls"><button type="button" class="btn" id="mapFlip">Flip direction</button><button type="button" class="btn" id="mapReset">Clear</button></div>
+    <noscript><p class="map-hint">The interactive map needs JavaScript. The cards below hold the same links.</p></noscript>
+  </div>
+  <div class="why-panel" id="whyPanel" aria-live="polite"></div>
+</div>
+
+<h2 id="h-cards" style="font-size:19px">Driver by driver</h2>
+<div class="grid">
+  <details class="card" id="d-oil" open>
+    <summary><span class="drv">Oil</span><span class="tag">up = cost pressure</span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="card-body">
+      <p class="when">When oil rises</p>
+      <ul class="fx">
+        <li><span class="ar up" role="img" aria-label="rises">&#8593;</span><div><p class="eff">Gas &amp; inflation <span class="st">bad for stocks</span></p><p class="why">Fuel feeds into the price of nearly everything moved or made.</p></div></li>
+        <li><span class="ar up" role="img" aria-label="rises">&#8593;</span><div><p class="eff">Energy stocks</p><p class="why">Exxon, Chevron and friends earn more per barrel.</p></div></li>
+        <li><span class="ar down" role="img" aria-label="falls">&#8595;</span><div><p class="eff">Airlines &amp; shipping</p><p class="why">Fuel is their biggest cost, so margins get squeezed.</p></div></li>
+        <li><span class="ar down" role="img" aria-label="falls">&#8595;</span><div><p class="eff">Odds of rate cuts <span class="st">bad for stocks</span></p><p class="why">The Fed fights inflation, so pricier oil pushes cuts further out.</p></div></li>
+      </ul>
+      <p class="iv"><b>Use it in an interview</b>Casing a trucking or airline client? Fuel is the biggest cost, so oil swings hit margins first.</p>
+    </div>
+  </details>
+
+  <details class="card" id="d-y10" open>
+    <summary><span class="drv">10-year yield</span><span class="tag">up = see-saw</span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="card-body">
+      <p class="when">When the 10-year yield rises</p>
+      <ul class="fx">
+        <li><span class="ar down" role="img" aria-label="falls">&#8595;</span><div><p class="eff">Bond prices</p><p class="why">The see-saw: yield up, existing bonds are worth less. Always.</p></div></li>
+        <li><span class="ar up" role="img" aria-label="rises">&#8593;</span><div><p class="eff">Mortgage rates</p><p class="why">Home loans track the 10-year closely.</p></div></li>
+        <li><span class="ar down" role="img" aria-label="falls">&#8595;</span><div><p class="eff">Tech &amp; growth stocks</p><p class="why">Their profits sit far in the future, and higher yields shrink what that future is worth today.</p></div></li>
+        <li><span class="ar up" role="img" aria-label="rises">&#8593;</span><div><p class="eff">The dollar</p><p class="why">Higher US yields pull foreign money toward US bonds.</p></div></li>
+      </ul>
+      <p class="iv"><b>Use it in an interview</b>Valuing a company or a big project? Higher yields raise the cost of money, so future cash is worth less today and the bar for &ldquo;worth it&rdquo; goes up.</p>
+    </div>
+  </details>
+
+  <details class="card" id="d-vix" open>
+    <summary><span class="drv">VIX</span><span class="tag">the fear gauge</span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="card-body">
+      <p class="when">When the VIX rises</p>
+      <ul class="fx">
+        <li><span class="ar down" role="img" aria-label="falls">&#8595;</span><div><p class="eff">Stocks, usually</p><p class="why">Fear climbs when stocks drop. The VIX reads the market more than it moves it.</p></div></li>
+        <li><span class="ar up" role="img" aria-label="rises">&#8593;</span><div><p class="eff">Safe havens</p><p class="why">Bonds, gold and the dollar catch the money leaving risky trades.</p></div></li>
+        <li><span class="ar up" role="img" aria-label="rises">&#8593;</span><div><p class="eff">Cost of portfolio insurance</p><p class="why">The VIX is calculated from S&amp;P 500 option prices, which is what protection costs. High VIX, pricier protection.</p></div></li>
+      </ul>
+      <p class="iv"><b>Use it in an interview</b>Advising on an IPO or a big deal? When the VIX is high, investors want a bigger discount, so &ldquo;wait for calmer markets&rdquo; is a real recommendation.</p>
+    </div>
+  </details>
+
+  <details class="card" id="d-usd" open>
+    <summary><span class="drv">Dollar</span><span class="tag">up = squeeze</span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="card-body">
+      <p class="when">When the dollar rises</p>
+      <ul class="fx">
+        <li><span class="ar down" role="img" aria-label="falls">&#8595;</span><div><p class="eff">S&amp;P multinationals</p><p class="why">Apple, Nike and friends earn abroad, and those profits convert into fewer dollars back home.</p></div></li>
+        <li><span class="ar down" role="img" aria-label="falls">&#8595;</span><div><p class="eff">Gold &amp; oil prices</p><p class="why">Both are priced in dollars, so they get pricier for everyone else and demand cools.</p></div></li>
+        <li><span class="ar down" role="img" aria-label="falls">&#8595;</span><div><p class="eff">Import prices for Americans</p><p class="why">A stronger dollar buys more abroad, so foreign goods get cheaper here.</p></div></li>
+      </ul>
+      <p class="iv"><b>Use it in an interview</b>Casing a US brand that sells abroad? A strong dollar shrinks foreign sales once they&rsquo;re converted back, even if the same number of units sold.</p>
+    </div>
+  </details>
+
+  <details class="card" id="d-gold" open>
+    <summary><span class="drv">Gold</span><span class="tag gold">up = read the neighbors</span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="card-body">
+      <p class="when">When gold rises, check what moved with it</p>
+      <ul class="fx">
+        <li><span class="if" aria-hidden="true">IF</span><div><p class="eff">Stocks are falling too &rarr; fear bid</p><p class="why">The crisis hedge is working. Money is hiding.</p></div></li>
+        <li><span class="if" aria-hidden="true">IF</span><div><p class="eff">Yields are falling too &rarr; rate-cut bet</p><p class="why">Traders expect easier money, and gold (which pays no interest) looks better next to bonds.</p></div></li>
+        <li><span class="if" aria-hidden="true">IF</span><div><p class="eff">Inflation is climbing too &rarr; inflation hedge</p><p class="why">People are buying insurance for their buying power.</p></div></li>
+      </ul>
+      <p class="iv"><b>Use it in an interview</b>Asked &ldquo;what is the market telling you?&rdquo; Don&rsquo;t stop at one number. Say what gold did, what stocks and yields did beside it, then name the story.</p>
+    </div>
+  </details>
+</div>
+
+<aside class="callout" aria-label="Rule: read them together">
+  <p class="k">Read them together</p>
+  <p>Gold alone says little. <b>Its neighbors tell you which story is running:</b> fear, rate cuts or inflation. Same rule for every number on the strip: never read one line alone.</p>
+</aside>
+</section>
+
+<section class="sec" id="big-three" aria-labelledby="h-big">
+<details class="fold" data-mobile-closed open><summary><h2 id="h-big">The big three read together</h2><span class="chev" aria-hidden="true"></span></summary>
+
 <p class="lead">The Dow, S&amp;P 500 and Nasdaq are not three markets. They are three lenses on the same one, and the gap between them is the story.</p>
 <div class="ones">
   <div class="row"><span class="rule">Nasdaq up most, VIX low</span><span class="rest">A tech-led rally. Growth names are running and nobody is scared.</span></div>
-  <div class="row"><span class="rule">Dow up most</span><span class="rest">A defensive day: money rotating into big, boring, dividend-paying companies.</span></div>
+  <div class="row"><span class="rule">Dow up most</span><span class="rest">Usually money rotating into value, industrial or defensive names. The Dow is only 30 stocks weighted by share price, so a few high-priced names can swing it.</span></div>
   <div class="row"><span class="rule">All three up together</span><span class="rest">A broad rally, not a tech-only one. The strongest kind.</span></div>
   <div class="row"><span class="rule">All three down together</span><span class="rest">Something macro is moving: rates, oil, or a shock somewhere.</span></div>
 </div>
+</details>
+</section>
 
-<h2>Three scenes you will actually see</h2>
-<p class="lead">Real mornings come in patterns. Here are the three you will spot first.</p>
+<section class="sec" id="scenes" aria-labelledby="h-scenes">
+<h2 id="h-scenes">Three scenes you will actually see</h2>
+<p class="lead">Real mornings come in patterns. Learn these three, then test yourself in the quiz.</p>
 <div class="three">
-  <div class="card scene"><div class="head"><span class="drv">The inflation scare</span></div>
-    <div class="tape"><span class="up">Oil &#8593;</span><span class="up">Yields &#8593;</span><span class="down">Stocks &#8595;</span><span class="up">Gold &#8593;</span></div>
-    <p class="story">Costs are rising, the Fed looks less likely to cut, and the expensive tech names feel it hardest. You will know it by oil and yields climbing together.</p>
-  </div>
-  <div class="card scene"><div class="head"><span class="drv">The tech-led calm</span></div>
-    <div class="tape"><span class="up">S&amp;P &#8593;</span><span class="up">Nasdaq &#8593;&#8593;</span><span class="flat">Yields flat</span><span class="down">VIX low</span></div>
-    <p class="story">The growth trade is on. Nasdaq outruns the S&amp;P, the Dow lags, and nothing looks frightened anywhere.</p>
-  </div>
-  <div class="card scene"><div class="head"><span class="drv">The flight to safety</span></div>
-    <div class="tape"><span class="down">Stocks &#8595;</span><span class="up">VIX &#8593;</span><span class="down">Yields &#8595;</span><span class="up">Gold &#8593;</span><span class="up">Dollar &#8593;</span></div>
-    <p class="story">Worry about a war, a bank, or an election, and money hides in the usual places: bonds, gold, dollars. Falling yields with falling stocks is the tell.</p>
-  </div>
+  <article class="scene" id="scene-infl">
+    <h3>The inflation scare</h3>
+    <div class="chips">
+      <span class="chip up">Oil <span class="ar up" role="img" aria-label="rises">&#8593;</span></span>
+      <span class="chip up">Yields <span class="ar up" role="img" aria-label="rise">&#8593;</span></span>
+      <span class="chip down">Stocks <span class="ar down" role="img" aria-label="fall">&#8595;</span></span>
+      <span class="chip up">Gold <span class="ar up" role="img" aria-label="rises">&#8593;</span></span>
+    </div>
+    <p>Costs are rising, rate cuts look further away, and pricey tech feels it most. <b>The tell:</b> oil and yields climbing together.</p>
+  </article>
+  <article class="scene" id="scene-tech">
+    <h3>The tech-led calm</h3>
+    <div class="chips">
+      <span class="chip up">Nasdaq <span class="ar up" role="img" aria-label="rises most">&#8593;&#8593;</span></span>
+      <span class="chip up">S&amp;P <span class="ar up" role="img" aria-label="rises">&#8593;</span></span>
+      <span class="chip">Yields <span class="ar flat" role="img" aria-label="flat">&ndash;</span></span>
+      <span class="chip down">VIX <span class="ar down" role="img" aria-label="low and falling">&#8595;</span></span>
+    </div>
+    <p>The growth trade is on. Nasdaq outruns the S&amp;P, the Dow lags, and nothing looks scared. <b>The tell:</b> Nasdaq beating the S&amp;P with a quiet VIX.</p>
+  </article>
+  <article class="scene" id="scene-flight">
+    <h3>The flight to safety</h3>
+    <div class="chips">
+      <span class="chip down">Stocks <span class="ar down" role="img" aria-label="fall">&#8595;</span></span>
+      <span class="chip up">VIX <span class="ar up" role="img" aria-label="rises">&#8593;</span></span>
+      <span class="chip down">Yields <span class="ar down" role="img" aria-label="fall">&#8595;</span></span>
+      <span class="chip up">Gold <span class="ar up" role="img" aria-label="rises">&#8593;</span></span>
+      <span class="chip up">Dollar <span class="ar up" role="img" aria-label="rises">&#8593;</span></span>
+    </div>
+    <p>Worry about a war, a bank or an election, and money hides in bonds, gold and dollars. <b>The tell:</b> yields falling while stocks fall.</p>
+  </article>
 </div>
+</section>
 
-<h2>The one-line versions</h2>
+<section class="sec" id="cheat" aria-labelledby="h-cheat">
+<details class="fold" data-mobile-closed open><summary><h2 id="h-cheat">Cheat sheet: the one-line versions</h2><span class="chev" aria-hidden="true"></span></summary>
+
 <div class="ones">
-  <div class="row"><span class="rule">Yield up &rarr; bond prices down</span><span class="rest">The one true "always" in the strip.</span></div>
-  <div class="row"><span class="rule">Oil up &rarr; rate cuts pushed out</span><span class="rest">Inflation pressure makes the Fed's job harder.</span></div>
-  <div class="row"><span class="rule">VIX high = nervous market</span><span class="rest">It is the price of insurance, not a prediction.</span></div>
-  <div class="row"><span class="rule">Dollar up &rarr; S&amp;P earnings squeezed</span><span class="rest">Overseas profits are worth less back home.</span></div>
+  <div class="row"><span class="rule">Yield up &rarr; bond prices down</span><span class="rest">The one true &ldquo;always&rdquo; on the strip.</span></div>
+  <div class="row"><span class="rule">Oil up &rarr; rate cuts pushed out</span><span class="rest">Inflation pressure makes the Fed&rsquo;s job harder.</span></div>
+  <div class="row"><span class="rule">VIX high = nervous market</span><span class="rest">It&rsquo;s the cost of portfolio insurance, read from S&amp;P 500 option prices. Not a forecast.</span></div>
+  <div class="row"><span class="rule">Dollar up &rarr; S&amp;P earnings squeezed</span><span class="rest">Overseas profits convert into fewer dollars back home.</span></div>
+  <div class="row"><span class="rule">Mortgage rates track the 10-year</span><span class="rest">Closely, not exactly: lenders add their own margin on top.</span></div>
   <div class="row"><span class="rule">Never read one line alone</span><span class="rest">Every number borrows its meaning from what moved with it.</span></div>
 </div>
+</details>
+</section>
 
-<footer>Part of <a href="/">Evelyn's Case Practice Hub</a> &middot; Markets</footer>
+<section class="sec" id="quiz" aria-labelledby="h-quiz">
+<h2 id="h-quiz">Spot the scene</h2>
+<p class="lead">Eight quick mornings. Read the numbers, make the call, see why. Nothing is saved and there&rsquo;s no login.</p>
+<div class="quiz" id="quizBox">
+  <noscript><p>The quiz needs JavaScript.</p></noscript>
+</div>
+</section>
+
+</main>
+
+<footer class="wrap">Part of <a href="/" target="_top">CaseQuarters</a> &middot; Markets &middot; Tendencies, not laws: always check what moved alongside.</footer>
+
+<script>
+(function(){
+'use strict';
+var UP='rises', DOWN='falls';
+function arrow(dir, label){
+  if(dir===0) return '<span class="ar flat" role="img" aria-label="'+(label||'flat')+'">&ndash;</span>';
+  return '<span class="ar '+(dir>0?'up':'down')+'" role="img" aria-label="'+(label||(dir>0?UP:DOWN))+'">'+(dir>0?'&#8593;':'&#8595;')+'</span>';
+}
+
+/* ---------- Cards: collapse on phones ---------- */
+var mq = window.matchMedia('(max-width: 759px)');
+var cards = [].slice.call(document.querySelectorAll('details.card'));
+var folds = [].slice.call(document.querySelectorAll('details.fold'));
+function layoutCards(){
+  cards.forEach(function(c,i){ c.open = mq.matches ? (i===0) : true; });
+  folds.forEach(function(f){ f.open = !(mq.matches && f.hasAttribute('data-mobile-closed')); });
+}
+layoutCards();
+if(mq.addEventListener) mq.addEventListener('change', layoutCards); else if(mq.addListener) mq.addListener(layoutCards);
+cards.concat(folds).forEach(function(c){ c.querySelector('summary').addEventListener('click', function(e){ if(!mq.matches) e.preventDefault(); }); });
+function openTarget(id){ var t=document.getElementById(id); if(!t) return; var f=t.querySelector('details.fold'); if(f) f.open=true; }
+[].forEach.call(document.querySelectorAll('nav.toc a'), function(a){ a.addEventListener('click', function(){ openTarget(a.getAttribute('href').slice(1)); }); });
+if(location.hash) openTarget(location.hash.slice(1));
+
+/* ---------- TOC: highlight the section in view ---------- */
+var tocLinks = [].slice.call(document.querySelectorAll('nav.toc a'));
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ tocLinks.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+en.target.id ? 'true':'false'); }); }
+    });
+  }, {rootMargin:'-30% 0px -60% 0px'});
+  [].forEach.call(document.querySelectorAll('section.sec'), function(s){ io.observe(s); });
+}
+
+/* ---------- The map ---------- */
+// effect nodes: id, label, stocks (+1: this rising is good for stocks, -1: bad, 0: no tag)
+var EFF=[['energy','Energy stocks',0],['air','Airlines & shipping',0],['infl','Inflation',-1],['cuts','Rate-cut odds',1],
+         ['bonds','Bond prices',0],['mort','Mortgage rates',0],['tech','Tech & growth',0],['usd','US dollar',0],
+         ['stocks','Stocks overall',0],['haven','Safe havens',0],['opt','Option prices',0],
+         ['multi','Multinationals',0],['cmdty','Gold & oil prices',0],['imp','Import prices',0]];
+var EIDX={}; EFF.forEach(function(e,i){ EIDX[e[0]]=i; });
+// fx: effect id -> [sign, why when driver rises, why when driver falls]
+var DRV=[
+ {id:'oil', name:'Oil', says:'oil', fx:{
+   energy:[1,'Exxon, Chevron and friends earn more per barrel.','Exxon, Chevron and friends earn less per barrel.'],
+   air:[-1,'Fuel is their biggest cost, so margins get squeezed.','Fuel is their biggest cost, so margins get room to breathe.'],
+   infl:[1,'Fuel feeds into the price of nearly everything moved or made.','Cheaper fuel eases the price of nearly everything moved or made.'],
+   cuts:[-1,'The Fed fights inflation, so pricier oil pushes cuts further out.','Cooler inflation gives the Fed room to cut sooner.']}},
+ {id:'y10', name:'10-yr yield', says:'the 10-year yield', fx:{
+   bonds:[-1,'The see-saw: yield up, existing bonds are worth less. Always.','The see-saw: yield down, existing bonds are worth more. Always.'],
+   mort:[1,'Home loans track the 10-year closely.','Home loans track the 10-year closely, so borrowing gets cheaper.'],
+   tech:[-1,'Their profits sit far in the future, and higher yields shrink what that future is worth today.','Lower yields make far-off profits worth more today.'],
+   usd:[1,'Higher US yields pull foreign money toward US bonds.','Lower US yields make US bonds less of a magnet.']}},
+ {id:'gold', name:'Gold', says:'gold', ask:true, fx:{
+   stocks:['Stocks are falling too','Fear bid: the crisis hedge is working.','Stocks are rising','Fear is fading, so the hedge gets sold.'],
+   cuts:['Rate-cut odds are rising too (yields falling)','Rate-cut bet: traders expect easier money.','Rate-cut odds are falling (yields rising)','Bonds pay more, and gold pays nothing, so it loses appeal.'],
+   infl:['Inflation is climbing too','Inflation hedge: insurance for buying power.','Inflation is cooling','Less need for buying-power insurance.']}},
+ {id:'vix', name:'VIX', says:'the VIX', fx:{
+   stocks:[-1,'Fear climbs when stocks drop. The VIX reads the market more than it moves it.','Calm usually comes with rising stocks.'],
+   haven:[1,'Bonds, gold and the dollar catch money leaving risky trades.','Money leaves the hiding places for riskier trades.'],
+   opt:[1,'The VIX is calculated from S&P 500 option prices: the cost of portfolio insurance.','Protection gets cheaper when nobody is scared.']}},
+ {id:'usd', name:'Dollar', says:'the dollar', fx:{
+   multi:[-1,'Apple, Nike and friends earn abroad, and those profits convert into fewer dollars.','Overseas profits convert into more dollars back home.'],
+   cmdty:[-1,'Both are priced in dollars, so they get pricier for everyone else and demand cools.','Both get cheaper for everyone else, so demand picks up.'],
+   imp:[-1,'A stronger dollar buys more abroad, so foreign goods get cheaper for Americans.','A weaker dollar buys less abroad, so foreign goods cost Americans more.']}}
+];
+var svg=document.getElementById('mapSvg'), panel=document.getElementById('whyPanel');
+var NS='http://www.w3.org/2000/svg';
+function s(tag, attrs, txt){ var e=document.createElementNS(NS, tag); for(var k in attrs) e.setAttribute(k, attrs[k]); if(txt!=null) e.textContent=txt; return e; }
+var DX=2, DW=118, DH=50, EX=214, EW=164, EH=26, ESTEP=31.4, EY0=4;
+function ey(i){ return EY0 + i*ESTEP; }
+function dy(i){ return 18 + i*((452-36-DH)/4); }
+var edgeEls=[], dnodes=[], enodes=[];
+var gEdges=s('g',{'aria-hidden':'true'}), gE=s('g',{'aria-hidden':'true'}), gD=s('g',{});
+svg.appendChild(gEdges); svg.appendChild(gE); svg.appendChild(gD);
+EFF.forEach(function(e,i){
+  var g=s('g',{'class':'enode'});
+  g.appendChild(s('rect',{x:EX,y:ey(i),width:EW,height:EH,rx:7}));
+  g.appendChild(s('text',{'class':'ename',x:EX+10,y:ey(i)+18},e[1]));
+  var m=s('text',{'class':'emark',x:EX+EW-10,y:ey(i)+19,'text-anchor':'end'},'');
+  g.appendChild(m); g._mark=m;
+  gE.appendChild(g); enodes.push(g);
+});
+DRV.forEach(function(d,di){
+  var y=dy(di);
+  Object.keys(d.fx).forEach(function(eid){
+    var ye=ey(EIDX[eid])+EH/2, yd=y+DH/2, x1=DX+DW, x2=EX;
+    var p=s('path',{'class':'edge',d:'M'+x1+','+yd+' C'+(x1+52)+','+yd+' '+(x2-52)+','+ye+' '+x2+','+ye});
+    p._d=d.id; p._e=eid; gEdges.appendChild(p); edgeEls.push(p);
+  });
+  var g=s('g',{'class':'dnode',tabindex:'0',role:'button'});
+  g.appendChild(s('rect',{x:DX,y:y,width:DW,height:DH,rx:10}));
+  g.appendChild(s('text',{'class':'dname',x:DX+12,y:y+21,'aria-hidden':'true'},d.name));
+  var st=s('text',{'class':'dstate',x:DX+12,y:y+40,'aria-hidden':'true'},'tap to move');
+  g.appendChild(st); g._state=st; g._d=d;
+  g.addEventListener('click', function(){ tapDriver(d.id); });
+  g.addEventListener('keydown', function(ev){ if(ev.key==='Enter'||ev.key===' '||ev.key==='Spacebar'){ ev.preventDefault(); tapDriver(d.id); } });
+  gD.appendChild(g); dnodes.push(g);
+});
+var state={id:'oil', dir:1};
+function tapDriver(id){
+  if(state.id===id){ state.dir = -state.dir; } else { state.id=id; state.dir=1; }
+  render();
+}
+document.getElementById('mapFlip').addEventListener('click', function(){ if(state.id){ state.dir=-state.dir; render(); } });
+document.getElementById('mapReset').addEventListener('click', function(){ state.id=null; render(); });
+function stockTag(effectStocks, effDir){
+  var v=effectStocks*effDir; if(!v) return '';
+  return '<span class="st">'+(v>0?'good for stocks':'bad for stocks')+'</span>';
+}
+function render(){
+  var d=null; DRV.forEach(function(x){ if(x.id===state.id) d=x; });
+  svg.classList.toggle('has-on', !!d);
+  document.getElementById('mapFlip').disabled = !d;
+  dnodes.forEach(function(g){
+    var on = !!d && g._d.id===d.id, cls='dnode';
+    if(on) cls += ' on ' + (d.ask ? 'ask' : (state.dir>0?'up':'down'));
+    g.setAttribute('class', cls);
+    g._state.textContent = on ? (state.dir>0 ? '↑ rising' : '↓ falling') : 'tap to move';
+    var nm=g._d.name;
+    g.setAttribute('aria-pressed', on ? 'true':'false');
+    g.setAttribute('aria-label', on ? (nm+', '+(state.dir>0?'rising':'falling')+'. Press to flip.') : (nm+'. Press to make it rise.'));
+  });
+  enodes.forEach(function(g){ g.setAttribute('class','enode'); g._mark.textContent=''; });
+  edgeEls.forEach(function(p){ p.setAttribute('class','edge'); });
+  if(!d){
+    panel.innerHTML='<p class="wp-head">Pick a driver</p><p class="wp-sub">Tap Oil, the 10-year yield, Gold, the VIX or the Dollar on the map. The things it moves light up here, with the one-line why.</p>';
+    return;
+  }
+  var html;
+  if(d.ask){
+    html='<p class="wp-head">'+arrow(state.dir)+' When gold '+(state.dir>0?'rises':'falls')+': read the neighbors</p>'+
+         '<p class="wp-sub">Gold doesn&rsquo;t push these. It asks you to look at them: whichever one moved with it tells you the story.</p><ul class="fx">';
+  } else {
+    html='<p class="wp-head">'+arrow(state.dir)+' When '+d.says+' '+(state.dir>0?'rises':'falls')+'</p><ul class="fx">';
+  }
+  Object.keys(d.fx).forEach(function(eid){
+    var f=d.fx[eid], g=enodes[EIDX[eid]], e=EFF[EIDX[eid]];
+    if(d.ask){
+      g.setAttribute('class','enode on ask'); g._mark.textContent='?';
+      var cond = state.dir>0 ? f[0] : f[2], what = state.dir>0 ? f[1] : f[3];
+      html+='<li><span class="if" aria-hidden="true">IF</span><div><p class="eff"><span class="sr">If </span>'+cond+'</p><p class="why">'+what+'</p></div></li>';
+    } else {
+      var ed = f[0]*state.dir, cls = ed>0?'up':'down';
+      g.setAttribute('class','enode on '+cls); g._mark.textContent = ed>0 ? '↑' : '↓';
+      html+='<li>'+arrow(ed)+'<div><p class="eff">'+e[1].replace('&','&amp;')+stockTag(e[2], ed)+'</p><p class="why">'+(state.dir>0?f[1]:f[2])+'</p></div></li>';
+    }
+  });
+  edgeEls.forEach(function(p){
+    if(p._d!==d.id) return;
+    var cls = d.ask ? 'ask' : ((d.fx[p._e][0]*state.dir)>0 ? 'up':'down');
+    p.setAttribute('class','edge on '+cls);
+  });
+  html+='</ul>';
+  panel.innerHTML=html;
+}
+render();
+
+/* ---------- Spot the scene quiz ---------- */
+var SCENES={infl:'Inflation scare', tech:'Tech-led calm', flight:'Flight to safety'};
+var SKEYS=['infl','tech','flight'];
+// tape chip: [label, dir (1, -1, 0), value text]
+var QS=[
+ {type:'scene', tape:[['Oil',1,'+2.4%'],['10-yr yield',1,'4.62%'],['Stocks',-1,'-1.1%'],['Gold',1,'+0.8%']], a:'infl',
+  ex:'Oil and yields climbing together is the tell. Pricier fuel feeds inflation, the Fed looks less likely to cut, and stocks feel it.'},
+ {type:'scene', tape:[['Nasdaq',1,'+1.4%'],['S&amp;P 500',1,'+0.6%'],['Dow',0,'0.0%'],['VIX',-1,'13.1']], a:'tech',
+  ex:'Nasdaq outrunning the S&amp;P while the VIX sits low: the growth trade is on and nobody looks scared. The Dow lagging fits, since it holds fewer tech names.'},
+ {type:'scene', tape:[['Stocks',-1,'-1.8%'],['VIX',1,'28'],['10-yr yield',-1,'4.21%'],['Gold',1,'+1.5%'],['Dollar',1,'+0.6%']], a:'flight',
+  ex:'Yields falling while stocks fall is the tell. Money is hiding in bonds, gold and dollars.'},
+ {type:'multi', prompt:'Oil just jumped 6%. Name two sectors that usually fall.', opts:['Airlines','Energy producers','Trucking &amp; shipping','Big banks'], a:[0,2],
+  ex:'Fuel is the biggest cost for airlines and a top cost for trucking and shipping, so their margins get squeezed first. Energy producers usually rise: they earn more per barrel.'},
+ {type:'scene', tape:[['Inflation report',0,'hotter than expected'],['10-yr yield',1,'+0.12 pts'],['Nasdaq',-1,'-2.1%'],['Oil',1,'+1.2%']], a:'infl',
+  ex:'A hot inflation report pushes yields up, and the stocks whose profits sit furthest in the future (Nasdaq) drop the most.'},
+ {type:'multi', prompt:'The 10-year yield just jumped. Name two things that usually fall.', opts:['Existing bond prices','Mortgage rates','Tech &amp; growth stocks','The dollar'], a:[0,2],
+  ex:'Bond prices fall when yields rise: the see-saw, always. Growth stocks fall because their far-off profits are worth less today. Mortgage rates and the dollar usually rise.'},
+ {type:'scene', tape:[['Dow',-1,'-2.3%'],['VIX',1,'31'],['10-yr yield',-1,'4.05%'],['Gold',1,'+1.9%'],['Headline',0,'bank trouble overseas']], a:'flight',
+  ex:'A scary headline, a spiking VIX, and yields falling with stocks: money is running for cover in bonds and gold.'},
+ {type:'single', prompt:'The dollar is surging. Which client feels it first?', opts:['A US software company with 60% of sales abroad','A local grocery chain in Ohio','A US retailer that imports most of what it sells','A regional power utility'], a:[0],
+  ex:'Foreign sales convert back into fewer dollars, so reported revenue drops even if nothing else changed. The importer actually gets a break: foreign goods cost it less.'}
+];
+var box=document.getElementById('quizBox');
+var order, qi, score, picked, answered;
+function start(shuffle){
+  order = QS.map(function(_,i){ return i; });
+  if(shuffle){ for(var i=order.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=order[i]; order[i]=order[j]; order[j]=t; } }
+  qi=0; score=0; show(shuffle);
+}
+function chipHtml(c){
+  var cls = c[1]>0?'up':(c[1]<0?'down':'');
+  var numeric = c[1]===0 && /^[+-]?\d/.test(c[2]||'');
+  var ar = c[1]!==0 ? ' '+arrow(c[1]) : (numeric ? ' '+arrow(0) : '');
+  return '<span class="chip '+cls+'">'+c[0]+ar+(c[2]?' <span class="v">'+c[2]+'</span>':'')+'</span>';
+}
+function show(focus){
+  var q=QS[order[qi]]; picked=[]; answered=false;
+  var opts = q.type==='scene' ? SKEYS.map(function(k){ return SCENES[k]; }) : q.opts;
+  var prompt = q.type==='scene' ? 'Which scene is this morning?' : q.prompt;
+  var h='<div class="q-meta"><span>Question '+(qi+1)+' of '+QS.length+'</span><span>Score '+score+'</span></div>';
+  h+='<p class="q-prompt" tabindex="-1" id="qPrompt">'+prompt+'</p>';
+  if(q.tape) h+='<div class="chips q-chips" role="group" aria-label="This morning&rsquo;s numbers">'+q.tape.map(chipHtml).join('')+'</div>';
+  if(q.type==='multi') h+='<p class="wp-sub">Pick two, then check.</p>';
+  h+='<div class="q-opts" role="group" aria-label="Answers">'+opts.map(function(o,i){ return '<button type="button" class="opt" data-i="'+i+'"'+(q.type==='multi'?' aria-pressed="false"':'')+'><span>'+o+'</span><span class="mk"></span></button>'; }).join('')+'</div>';
+  h+='<div class="q-actions">'+(q.type==='multi'?'<button type="button" class="btn primary" id="qCheck" disabled>Check answer</button>':'')+'</div>';
+  h+='<div id="qFb" aria-live="polite"></div>';
+  box.innerHTML=h;
+  [].forEach.call(box.querySelectorAll('.opt'), function(b){ b.addEventListener('click', function(){ choose(+b.getAttribute('data-i')); }); });
+  var c=document.getElementById('qCheck'); if(c) c.addEventListener('click', check);
+  if(focus) document.getElementById('qPrompt').focus();
+}
+function choose(i){
+  if(answered) return;
+  var q=QS[order[qi]];
+  if(q.type==='multi'){
+    var k=picked.indexOf(i);
+    if(k>-1) picked.splice(k,1); else { if(picked.length>=2) picked.shift(); picked.push(i); }
+    [].forEach.call(box.querySelectorAll('.opt'), function(b){ b.setAttribute('aria-pressed', picked.indexOf(+b.getAttribute('data-i'))>-1 ? 'true':'false'); });
+    document.getElementById('qCheck').disabled = picked.length!==2;
+    return;
+  }
+  picked=[i]; check();
+}
+function check(){
+  answered=true;
+  var q=QS[order[qi]];
+  var correct = q.type==='scene' ? [SKEYS.indexOf(q.a)] : q.a;
+  var ok = picked.length===correct.length && picked.every(function(p){ return correct.indexOf(p)>-1; });
+  if(ok) score++;
+  [].forEach.call(box.querySelectorAll('.opt'), function(b){
+    var i=+b.getAttribute('data-i'); b.disabled=true;
+    var mk=b.querySelector('.mk');
+    if(correct.indexOf(i)>-1){ b.classList.add('right'); mk.textContent='✓ answer'; }
+    else if(picked.indexOf(i)>-1){ b.classList.add('wrong'); mk.textContent='✗ your pick'; }
+  });
+  var c=document.getElementById('qCheck'); if(c) c.parentNode.removeChild(c);
+  var ansName = q.type==='scene' ? SCENES[q.a] : correct.map(function(i){ return q.opts[i]; }).join(' and ');
+  var last = qi===QS.length-1;
+  document.getElementById('qFb').innerHTML='<div class="q-fb"><p class="res">'+(ok?'Right: ':'Not quite. It&rsquo;s ')+ansName+'.</p><p>'+q.ex+'</p></div>'+
+    '<div class="q-actions"><button type="button" class="btn primary" id="qNext">'+(last?'See your score':'Next question &rarr;')+'</button></div>';
+  document.getElementById('qNext').addEventListener('click', function(){ if(last) end(); else { qi++; show(true); } });
+}
+function end(){
+  var msg = score>=7 ? 'You read the tape like a pro. Try the interview lines on the driver cards next.' :
+            score>=5 ? 'Solid. Skim the three scenes once more and try again.' :
+                       'Good start. Tap through the map above, then give it another go.';
+  box.innerHTML='<div class="q-end"><p class="q-meta"><span>Done</span></p><p class="score" tabindex="-1" id="qScore">'+score+' of '+QS.length+'</p><p class="wp-sub">'+msg+'</p><div class="q-actions"><button type="button" class="btn primary" id="qAgain">Play again (new order)</button></div></div>';
+  document.getElementById('qAgain').addEventListener('click', function(){ start(true); });
+  document.getElementById('qScore').focus();
+}
+start(false);
+
+/* ---------- Today's strip: which scene does it look like? ---------- */
+function pct(s){ var n=parseFloat(String(s==null?'':s).replace('%','').replace('−','-')); return isNaN(n)?null:n; }
+if(window.fetch) fetch('/markets/reads.json', {cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('no data'); return r.json(); }).then(function(j){
+  var t={}; (j.tape||[]).forEach(function(c){ t[c.name]=c; });
+  var sp=pct((t['S&P 500']||{}).chg), dow=pct((t['Dow 30']||{}).chg), nas=pct((t['Nasdaq']||{}).chg),
+      y=pct((t['10-Yr']||{}).chg), vix=pct((t['VIX']||{}).chg), gold=pct((t['Gold']||{}).chg);
+  if(sp===null || nas===null || y===null || vix===null) return;
+  if(gold===null) gold=0;
+  var yFlat=Math.abs(y)<0.8, lead=nas-sp;
+  var S={
+    infl:[[y>0 && !yFlat,2,'yields are up'],[sp<0,2,'stocks are down'],[gold>0.1,1,'gold is up'],[lead<0,1,'Nasdaq is lagging']],
+    tech:[[sp>0,2,'stocks are up'],[lead>0.2,2,'Nasdaq beat the S&amp;P by '+lead.toFixed(1)+' pts'],[vix<0,1,'the VIX fell'],[yFlat,1,'yields are about flat']],
+    flight:[[sp<0,2,'stocks are down'],[vix>0,2,'the VIX rose'],[y<0 && !yFlat,1,'yields are down'],[gold>0.1,1,'gold is up']]
+  };
+  var best=null, bestScore=-1, reasons={};
+  SKEYS.forEach(function(k){ var sc=0; reasons[k]=[]; S[k].forEach(function(c){ if(c[0]){ sc+=c[1]; reasons[k].push(c[2]); } }); if(sc>bestScore){ bestScore=sc; best=k; } });
+  function dirOf(v){ return v===null?0:(Math.abs(v)<0.1?0:(v>0?1:-1)); }
+  var chips=[['S&amp;P',sp],['Dow',dow],['Nasdaq',nas],['10-yr',y],['VIX',vix],['Gold',gold]].map(function(c){
+    var v=c[1]; return chipHtml([c[0], dirOf(v), (v===null?'':(v>0?'+':'')+v.toFixed(2)+'%')]);
+  }).join('');
+  var when=''; try{ var d=new Date(j.updated); if(!isNaN(d)) when=d.toLocaleString(undefined,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}); }catch(e){}
+  var out='<div class="chips" role="group" aria-label="Today&rsquo;s moves">'+chips+'</div>';
+  if(bestScore>=3){
+    out+='<p>Closest scene: <b>'+SCENES[best]+'</b> ('+bestScore+' of 6 signs match: '+reasons[best].join(', ')+'). Oil and the dollar aren&rsquo;t on the hub&rsquo;s strip, so they&rsquo;re left out. A lean, not a verdict.</p>';
+    var sc=document.getElementById('scene-'+best);
+    if(sc){ sc.classList.add('today-hit'); sc.insertAdjacentHTML('afterbegin','<span class="badge-today">Looks like today</span>'); }
+  } else {
+    out+='<p>No clean match today. It&rsquo;s a mixed tape, which happens a lot. Try reading it with the three scenes below.</p>';
+  }
+  if(when) out+='<p style="font-size:14px;color:var(--muted)">Strip updated '+when+'.</p>';
+  var m=document.getElementById('todayMatch'); m.innerHTML=out; m.hidden=false;
+})['catch'](function(){ /* no data (opened from disk or offline): the link still works */ });
+})();
+</script>
 </body></html>
