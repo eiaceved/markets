@@ -1,91 +1,91 @@
 {
-  "label": "Sunday, December 13, 2026 \u00b7 the quiet tape",
-  "updated": "2026-12-13T15:20:00+00:00",
-  "items": [
-    {
-      "source": "Global View",
-      "title": "The week the AI funding scare met a Fed hike",
-      "url": "https://global-view.com/week-in-review-ai-funding-scare-fed-hike-oil/",
-      "take": "An AI funding scare, a Fed hike to 4.00-4.25% and a sharp oil drop all hit in one week, leaving the S&P 500 down 3.2% at 7,066.17. That is about 29 points above the 10% correction line, the level to watch Monday."
-    },
-    {
-      "source": "Financial Markets recap",
-      "title": "Oil had the week's last word",
-      "url": "https://www.financialmarkets.com/article/traders-quants-saturday-recap-2f47",
-      "take": "Brent fell nearly 8% on the week to $86 after a House vote calling for an end to U.S. fighting with Iran and a new Israeli prime minister. Bonds forgave the Fed even as stocks billed the borrowers: the 10-year yield fell for the week."
-    },
-    {
-      "source": "Bitbase",
-      "title": "Fed speakers kept the pressure on",
-      "url": "https://www.bitbase.com/news/12-12-6-4-24-8-72",
-      "take": "Governor Waller backed the quarter-point hike and the hawkish dot plot, while Chicago Fed's Goolsbee worried the Fed waited too long to raise rates. The message into the weekend: more tightening is the base case."
-    },
-    {
-      "source": "KBL weekend wrap",
-      "title": "Bitcoin closed its roughest stretch near $47K",
-      "url": "https://kbldestinations.substack.com/p/weekend-market-update-12-12-26",
-      "take": "Bitcoin swung between $40K and $50K on the week and sits near $46,900, down about 46% year to date. Spot ETF inflows of roughly $809M early in the week followed November's record $6.2B outflows."
-    },
-    {
-      "source": "Au79 weekly",
-      "title": "The last big macro week of 2026 is ahead",
-      "url": "https://martyau79.substack.com/p/12dec2026-au79-weekly-market-intelligence",
-      "take": "G20 Sherpa meetings wrapped in Miami over the weekend, and the Dec 14-18 gauntlet brings November retail sales and Micron earnings before the Dec 26-27 FOMC meeting in January. Markets reopen Monday morning."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7066.17,
-      "chg": "+0.28%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 48993.88,
-      "chg": "-0.31%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 23587.96,
-      "chg": "+1.09%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.88,
-      "chg": "-0.93%"
-    },
-    {
-      "name": "VIX",
-      "value": 23.25,
-      "chg": "-11.36%"
-    },
-    {
-      "name": "Gold",
-      "value": 3743.7,
-      "chg": "-0.06%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 47941.0,
-      "chg": "-0.25%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Sunday, December 13, 2026 · the quiet tape",
+ "updated": "2026-12-13T17:43:35+00:00",
+ "items": [
+  {
+   "source": "Global View",
+   "title": "The week the AI funding scare met a Fed hike",
+   "url": "https://global-view.com/week-in-review-ai-funding-scare-fed-hike-oil/",
+   "take": "An AI funding scare, a Fed hike to 4.00-4.25% and a sharp oil drop all hit in one week, leaving the S&P 500 down 3.2% at 7,066.17. That is about 29 points above the 10% correction line, the level to watch Monday."
   },
-  "audio": "audio/read-daily/2026-12-13.mp3",
-  "audio_seconds": 48
+  {
+   "source": "Financial Markets recap",
+   "title": "Oil had the week's last word",
+   "url": "https://www.financialmarkets.com/article/traders-quants-saturday-recap-2f47",
+   "take": "Brent fell nearly 8% on the week to $86 after a House vote calling for an end to U.S. fighting with Iran and a new Israeli prime minister. Bonds forgave the Fed even as stocks billed the borrowers: the 10-year yield fell for the week."
+  },
+  {
+   "source": "Bitbase",
+   "title": "Fed speakers kept the pressure on",
+   "url": "https://www.bitbase.com/news/12-12-6-4-24-8-72",
+   "take": "Governor Waller backed the quarter-point hike and the hawkish dot plot, while Chicago Fed's Goolsbee worried the Fed waited too long to raise rates. The message into the weekend: more tightening is the base case."
+  },
+  {
+   "source": "KBL weekend wrap",
+   "title": "Bitcoin closed its roughest stretch near $47K",
+   "url": "https://kbldestinations.substack.com/p/weekend-market-update-12-12-26",
+   "take": "Bitcoin swung between $40K and $50K on the week and sits near $46,900, down about 46% year to date. Spot ETF inflows of roughly $809M early in the week followed November's record $6.2B outflows."
+  },
+  {
+   "source": "Au79 weekly",
+   "title": "The last big macro week of 2026 is ahead",
+   "url": "https://martyau79.substack.com/p/12dec2026-au79-weekly-market-intelligence",
+   "take": "G20 Sherpa meetings wrapped in Miami over the weekend, and the Dec 14-18 gauntlet brings November retail sales and Micron earnings before the Dec 26-27 FOMC meeting in January. Markets reopen Monday morning."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7066.17,
+   "chg": "+0.28%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 48993.88,
+   "chg": "-0.31%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 23587.96,
+   "chg": "+1.09%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.88,
+   "chg": "-0.93%"
+  },
+  {
+   "name": "VIX",
+   "value": 23.25,
+   "chg": "-11.36%"
+  },
+  {
+   "name": "Gold",
+   "value": 3743.7,
+   "chg": "-0.06%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 47866.0,
+   "chg": "-0.00%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-13.mp3",
+ "audio_seconds": 48
 }
