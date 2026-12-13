@@ -3,22 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Success stories · coming soon</title>
+<title>Success stories</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f3ee;--fg:#15242e;--fg-2:#5a666e;--line:#dcd8ce;--accent-ink:#8c6d1f}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1418;--fg:#e8e4da;--fg-2:#a9b2b8;--line:#24313a;--accent-ink:#d4b05a}}
+:root{--bg:#f5f3ee;--card:#fffdf8;--fg:#15242e;--fg-2:#5a666e;--line:#dcd8ce;--accent-ink:#8c6d1f;--chip:#f1e7cc}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1418;--card:#141c21;--fg:#e8e4da;--fg-2:#a9b2b8;--line:#24313a;--accent-ink:#d4b05a;--chip:#2a2414}}
 body{background:var(--bg);color:var(--fg);font:15px/1.6 "Source Sans 3",ui-sans-serif,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:720px;margin:0 auto;padding:48px 22px}
 h1{font-family:"Archivo",sans-serif;font-size:30px;margin:0 0 10px}
+h2{font-family:"Archivo",sans-serif;font-size:20px;line-height:1.25;margin:0 0 2px}
 p{color:var(--fg-2)}
 b{color:var(--fg)}
 a{color:var(--accent-ink);text-decoration:none}
+a:hover{text-decoration:underline}
+.lede{font-size:16.5px;margin:0 0 26px}
+.story{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:0 0 14px}
+.tag{display:inline-block;font:600 11px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);background:var(--chip);border-radius:99px;padding:6px 10px;margin:0 0 12px}
+.who{font-size:13.5px;margin:0 0 12px}
+.story p:last-child{margin-bottom:0}
+.related{border-top:1px solid var(--line);padding-top:10px;margin-top:12px;font-size:14.5px}
+.next{border:1.5px dashed var(--line);border-radius:12px;padding:16px 20px;margin:22px 0 18px}
+.next p{margin:0}
 </style>
 </head>
 <body>
 <h1>Success stories</h1>
-<p><b>Coming soon.</b> A wall for the wins: internships landed, offers signed, first big-client meetings, boards passed. The first stories will go up as the community posts them on the manifest board and they come true.</p>
-<p><a href="/">Back to the hub</a></p>
+<p class="lede">A wall for the wins: internships landed, offers signed, first big-client meetings, boards passed. Stories go up as the community shares them.</p>
+
+<article class="story">
+  <span class="tag">Internship offer · Summer 2027</span>
+  <h2>PwC Deals, CMAAS internship</h2>
+  <p class="who">Evelyn · Los Angeles · accounting student who came over from audit</p>
+  <p>When I started casing, I didn't know what EBITDA was. I built the first cases on this hub to learn it one step at a time, and practiced them out loud before my interviews. The offer was for CMAAS (Capital Markets &amp; Accounting Advisory Services), the team that helps companies through IPOs, mergers and tricky accounting questions.</p>
+  <p class="related">Curious about this team? These two cases cover similar work: <a href="/#fernway-ipo-mock-case" target="_top">Fernway IPO</a> and <a href="/#brightleaf-acquisition-case" target="_top">BrightLeaf Acquisition</a>.</p>
+</article>
+
+<div class="next">
+  <p><b>Your story next.</b> Landed an internship, signed an offer, passed a board? <a href="mailto:eiaceved@usc.edu?subject=My%20success%20story" target="_top">Send me a note</a> or post it on the <a href="/#manifest-board" target="_top">manifest board</a>, and I'll add it here.</p>
+</div>
+
+<p><a href="/" target="_top">Back to the hub</a></p>
 </body>
 </html>
