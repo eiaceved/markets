@@ -1,6 +1,6 @@
 {
  "label": "Sunday, December 13, 2026 · the quiet tape",
- "updated": "2026-12-14T00:41:29+00:00",
+ "updated": "2026-12-14T14:40:34+00:00",
  "items": [
   {
    "source": "Global View",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7066.17,
-   "chg": "+0.28%"
+   "value": 7114.42,
+   "chg": "+0.68%"
   },
   {
    "name": "Dow 30",
-   "value": 48993.88,
-   "chg": "-0.31%"
+   "value": 49009.39,
+   "chg": "+0.03%"
   },
   {
    "name": "Nasdaq",
-   "value": 23587.96,
-   "chg": "+1.09%"
+   "value": 23860.01,
+   "chg": "+1.15%"
   },
   {
    "name": "10-Yr",
-   "value": 4.88,
-   "chg": "-0.93%"
+   "value": 4.87,
+   "chg": "-0.25%"
   },
   {
    "name": "VIX",
-   "value": 23.25,
-   "chg": "-11.36%"
+   "value": 23.24,
+   "chg": "-0.04%"
   },
   {
    "name": "Gold",
-   "value": 3759.6,
-   "chg": "+0.42%"
+   "value": 3716.8,
+   "chg": "-0.72%"
   },
   {
    "name": "Bitcoin",
-   "value": 47676.0,
-   "chg": "-0.13%"
+   "value": 46916.0,
+   "chg": "-2.08%"
   }
  ],
  "podcasts": {
