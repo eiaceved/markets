@@ -1,91 +1,91 @@
 {
-  "label": "Monday, December 14, 2026 \u00b7 the last macro week opens",
-  "updated": "2026-12-14T15:12:00+00:00",
-  "items": [
-    {
-      "source": "The Vanderbilt Report",
-      "title": "Futures point higher after a second weekly loss",
-      "url": "https://vanderbiltreport.com/stock-market-outlook-oracle-earnings-ai-debt-december-14-2026/",
-      "take": "S&P futures rose early Monday after the S&P and Dow logged second straight weekly losses, and Tokyo's Nikkei jumped 1.9% on a strong Bank of Japan tankan survey. Gold is soft and the dollar is steady near 162 yen."
-    },
-    {
-      "source": "AP via Local 10",
-      "title": "The year's last big data week",
-      "url": "https://www.local10.com/business/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street/",
-      "take": "November producer prices land Tuesday and retail sales Wednesday, with ECB, Bank of England and Bank of Japan decisions later in the week. Oracle reports after Monday's close, Micron and Nike later in the week."
-    },
-    {
-      "source": "The Vanderbilt Report",
-      "title": "Oracle earnings are tonight's test of AI debt worries",
-      "url": "https://vanderbiltreport.com/stock-market-outlook-oracle-earnings-ai-debt-december-14-2026/",
-      "take": "Oracle's fiscal second-quarter results after the bell are the first big read on whether AI infrastructure borrowing is still paying for itself. Its debt load has become the market's shorthand for the AI financing question."
-    },
-    {
-      "source": "The Company Chronicle",
-      "title": "Anthropic slips 3.5% ahead of a share unlock",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-14-2026",
-      "take": "Anthropic fell 3.5% in early trading ahead of an employee share unlock, the kind of supply event that has pressure-tested recent AI names. In Germany, Puma warned 2026 operating results will miss guidance."
-    },
-    {
-      "source": "NordFX via TalkMarkets",
-      "title": "Bitcoin starts the week near $46,900",
-      "url": "https://talkmarkets.com/article/forex-and-cryptocurrency-forecast-for-december-1418-2026",
-      "take": "Bitcoin sits around $46,900 Monday morning after a week that swung it from $45K to $50K and back, up about 5% on the week. Brent starts the week near $84-85 after Friday's plunge."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7110.7,
-      "chg": "+0.63%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 49097.57,
-      "chg": "+0.21%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 23842.37,
-      "chg": "+1.08%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.89,
-      "chg": "+0.25%"
-    },
-    {
-      "name": "VIX",
-      "value": 22.49,
-      "chg": "-3.27%"
-    },
-    {
-      "name": "Gold",
-      "value": 3704.4,
-      "chg": "-1.05%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 46935.0,
-      "chg": "-2.21%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Monday, December 14, 2026 · the last macro week opens",
+ "updated": "2026-12-14T17:42:57+00:00",
+ "items": [
+  {
+   "source": "The Vanderbilt Report",
+   "title": "Futures point higher after a second weekly loss",
+   "url": "https://vanderbiltreport.com/stock-market-outlook-oracle-earnings-ai-debt-december-14-2026/",
+   "take": "S&P futures rose early Monday after the S&P and Dow logged second straight weekly losses, and Tokyo's Nikkei jumped 1.9% on a strong Bank of Japan tankan survey. Gold is soft and the dollar is steady near 162 yen."
   },
-  "audio": "audio/read-daily/2026-12-14.mp3",
-  "audio_seconds": 46
+  {
+   "source": "AP via Local 10",
+   "title": "The year's last big data week",
+   "url": "https://www.local10.com/business/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street/",
+   "take": "November producer prices land Tuesday and retail sales Wednesday, with ECB, Bank of England and Bank of Japan decisions later in the week. Oracle reports after Monday's close, Micron and Nike later in the week."
+  },
+  {
+   "source": "The Vanderbilt Report",
+   "title": "Oracle earnings are tonight's test of AI debt worries",
+   "url": "https://vanderbiltreport.com/stock-market-outlook-oracle-earnings-ai-debt-december-14-2026/",
+   "take": "Oracle's fiscal second-quarter results after the bell are the first big read on whether AI infrastructure borrowing is still paying for itself. Its debt load has become the market's shorthand for the AI financing question."
+  },
+  {
+   "source": "The Company Chronicle",
+   "title": "Anthropic slips 3.5% ahead of a share unlock",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-14-2026",
+   "take": "Anthropic fell 3.5% in early trading ahead of an employee share unlock, the kind of supply event that has pressure-tested recent AI names. In Germany, Puma warned 2026 operating results will miss guidance."
+  },
+  {
+   "source": "NordFX via TalkMarkets",
+   "title": "Bitcoin starts the week near $46,900",
+   "url": "https://talkmarkets.com/article/forex-and-cryptocurrency-forecast-for-december-1418-2026",
+   "take": "Bitcoin sits around $46,900 Monday morning after a week that swung it from $45K to $50K and back, up about 5% on the week. Brent starts the week near $84-85 after Friday's plunge."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7023.64,
+   "chg": "-0.60%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 48666.91,
+   "chg": "-0.67%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 23472.97,
+   "chg": "-0.49%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.85,
+   "chg": "-0.66%"
+  },
+  {
+   "name": "VIX",
+   "value": 24.61,
+   "chg": "+5.85%"
+  },
+  {
+   "name": "Gold",
+   "value": 3682.1,
+   "chg": "-1.65%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 46794.0,
+   "chg": "-2.24%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-14.mp3",
+ "audio_seconds": 46
 }
