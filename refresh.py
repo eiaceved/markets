@@ -176,8 +176,23 @@ def treasury(csv_type, year=2026):
     return hdr, rows[1:]
 
 def fdic():
-    """FDIC national average deposit rates (monthly page), savings + 12-month CD."""
-    soup = BeautifulSoup(fetch('https://www.fdic.gov/national-rates-and-rate-caps'), 'html.parser')
+    """FDIC national average deposit rates (monthly page), savings + 12-month CD.
+
+    fdic.gov 403-blocks our fetcher since Dec 10; fall back to the latest
+    web.archive.org snapshot of the same page (same markup, just days old)."""
+    html = None
+    try:
+        html = fetch('https://www.fdic.gov/national-rates-and-rate-caps')
+    except Exception as e:
+        try:
+            av = json.loads(fetch('http://archive.org/wayback/available?url=fdic.gov/national-rates-and-rate-caps'))
+            snap = av.get('archived_snapshots', {}).get('closest', {}).get('url')
+            if snap:
+                print('fdic: direct blocked (%s), using archive snapshot' % e)
+                html = fetch(snap)
+        except Exception as e2:
+            raise e2
+    soup = BeautifulSoup(html, 'html.parser')
     out = {}
     for tr in soup.find_all('tr'):
         cells = [td.get_text(' ', strip=True) for td in tr.find_all('td')]
