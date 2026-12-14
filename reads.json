@@ -1,6 +1,6 @@
 {
  "label": "Sunday, December 13, 2026 · the quiet tape",
- "updated": "2026-12-13T20:37:36+00:00",
+ "updated": "2026-12-14T00:41:29+00:00",
  "items": [
   {
    "source": "Global View",
@@ -61,13 +61,13 @@
   },
   {
    "name": "Gold",
-   "value": 3743.7,
-   "chg": "+0.00%"
+   "value": 3759.6,
+   "chg": "+0.42%"
   },
   {
    "name": "Bitcoin",
-   "value": 47943.0,
-   "chg": "+0.33%"
+   "value": 47676.0,
+   "chg": "-0.13%"
   }
  ],
  "podcasts": {
