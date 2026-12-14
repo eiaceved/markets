@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:20:30+00:00",
+  "updated": "2026-12-14T15:12:30+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -59,14 +59,14 @@
   ],
   "latest": [
     {
+      "show": "Goldman Sachs The Markets",
+      "title": "AI positioning: neo-clouds favored, paired with a long-duration bond hedge (recorded Dec 2)",
+      "url": "https://www.goldmansachs.com/insights/the-markets"
+    },
+    {
       "show": "Bloomberg Surveillance",
       "title": "AI Worries Continue, Tesla and SpaceX Call Off Merger Talks (Fri Dec 11)",
       "url": "https://www.bloomberg.com/podcasts/series/bloomberg-surveillance"
-    },
-    {
-      "show": "WSJ What's News",
-      "title": "What's News in Markets: Nvidia's Rut, Musk's Failed Mega Merger, Amazon vs. Mamdani (Sat Dec 12)",
-      "url": "https://podcasts.apple.com/us/podcast/whats-news-in-markets-nvidias-rut-musks-failed-mega/id152016440?i=1000807125918"
     }
   ],
   "wsj": {
