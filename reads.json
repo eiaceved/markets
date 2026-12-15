@@ -1,91 +1,91 @@
 {
-  "label": "Tuesday, December 15, 2026 \u00b7 a relief print and a relief beat",
-  "updated": "2026-12-15T15:16:00+00:00",
-  "items": [
-    {
-      "source": "CNBC",
-      "title": "Wholesale prices cooled in November",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "take": "Producer prices fell 0.1% in November, a 5.7% annual rate versus the 5.9% expected, and October was revised down to 0.1% from 0.3%. But the core ex food, energy and trade rose 0.4%, and more than 80% of the easing came from a 15.6% tumble in gasoline."
-    },
-    {
-      "source": "Investing.com via Yahoo Finance",
-      "title": "Oracle's beat hands the AI trade a reprieve",
-      "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
-      "take": "Oracle beat on fiscal Q2 (adjusted EPS $2.04 versus $1.89 expected, revenue up 38% to $22.1 billion) and guided Q3 growth of 36-40%, with cloud revenue up 80%. Shares rose only about 1.4% premarket, a muted response for the market's AI-debt bellwether."
-    },
-    {
-      "source": "Bloomberg",
-      "title": "Monday's damage was real: S&P fell into a correction",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
-      "take": "Both the S&P 500 and Nasdaq fell more than 1% Monday and the S&P closed below 7,000, marking the start of a correction from the June peak. Goldman's economists cut their 2027 growth forecast to 2.0% and raised 12-month recession odds to 20% from 15%."
-    },
-    {
-      "source": "ZeroHedge",
-      "title": "Nvidia halts China chip shipments",
-      "url": "https://alto.gab.com/feed/zerohedge/item/515740",
-      "take": "Nvidia reportedly halted shipments of four export-compliant chips to China, and separately offered Amazon a one-year payment window for AI chips. Its accounts receivable more than doubled this year and days sales outstanding rose to 64 days from 51, the kind of detail the AI-financing bears seize on."
-    },
-    {
-      "source": "The Company Chronicle",
-      "title": "Asia slides and Bitcoin breaks lower",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-15-2026",
-      "take": "Korea's Kospi slid hard back around 5,000 as Samsung and SK Hynix fell, and China's November data missed with retail sales up just 0.5% and industrial output 4.6%. Bitcoin dropped below $44,000 overnight before steadying near $44,700, down more than 20% since December began."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 6956.1,
-      "chg": "-0.41%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 48123.83,
-      "chg": "-0.77%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 23302.24,
-      "chg": "-0.03%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.87,
-      "chg": "+0.12%"
-    },
-    {
-      "name": "VIX",
-      "value": 24.44,
-      "chg": "-0.69%"
-    },
-    {
-      "name": "Gold",
-      "value": 3712.4,
-      "chg": "+0.62%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 44726.0,
-      "chg": "-4.49%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Tuesday, December 15, 2026 · a relief print and a relief beat",
+ "updated": "2026-12-15T17:38:42+00:00",
+ "items": [
+  {
+   "source": "CNBC",
+   "title": "Wholesale prices cooled in November",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "take": "Producer prices fell 0.1% in November, a 5.7% annual rate versus the 5.9% expected, and October was revised down to 0.1% from 0.3%. But the core ex food, energy and trade rose 0.4%, and more than 80% of the easing came from a 15.6% tumble in gasoline."
   },
-  "audio": "audio/read-daily/2026-12-15.mp3",
-  "audio_seconds": 55
+  {
+   "source": "Investing.com via Yahoo Finance",
+   "title": "Oracle's beat hands the AI trade a reprieve",
+   "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
+   "take": "Oracle beat on fiscal Q2 (adjusted EPS $2.04 versus $1.89 expected, revenue up 38% to $22.1 billion) and guided Q3 growth of 36-40%, with cloud revenue up 80%. Shares rose only about 1.4% premarket, a muted response for the market's AI-debt bellwether."
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Monday's damage was real: S&P fell into a correction",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+   "take": "Both the S&P 500 and Nasdaq fell more than 1% Monday and the S&P closed below 7,000, marking the start of a correction from the June peak. Goldman's economists cut their 2027 growth forecast to 2.0% and raised 12-month recession odds to 20% from 15%."
+  },
+  {
+   "source": "ZeroHedge",
+   "title": "Nvidia halts China chip shipments",
+   "url": "https://alto.gab.com/feed/zerohedge/item/515740",
+   "take": "Nvidia reportedly halted shipments of four export-compliant chips to China, and separately offered Amazon a one-year payment window for AI chips. Its accounts receivable more than doubled this year and days sales outstanding rose to 64 days from 51, the kind of detail the AI-financing bears seize on."
+  },
+  {
+   "source": "The Company Chronicle",
+   "title": "Asia slides and Bitcoin breaks lower",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-15-2026",
+   "take": "Korea's Kospi slid hard back around 5,000 as Samsung and SK Hynix fell, and China's November data missed with retail sales up just 0.5% and industrial output 4.6%. Bitcoin dropped below $44,000 overnight before steadying near $44,700, down more than 20% since December began."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 6934.62,
+   "chg": "-0.72%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 47854.01,
+   "chg": "-1.33%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 23295.97,
+   "chg": "-0.05%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.84,
+   "chg": "-0.37%"
+  },
+  {
+   "name": "VIX",
+   "value": 25.22,
+   "chg": "+2.48%"
+  },
+  {
+   "name": "Gold",
+   "value": 3724.2,
+   "chg": "+0.94%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 44828.0,
+   "chg": "-4.12%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-15.mp3",
+ "audio_seconds": 55
 }
