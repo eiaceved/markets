@@ -1,6 +1,6 @@
 {
  "label": "Monday, December 14, 2026 · the last macro week opens",
- "updated": "2026-12-15T00:33:07+00:00",
+ "updated": "2026-12-15T14:48:04+00:00",
  "items": [
   {
    "source": "The Vanderbilt Report",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 6984.58,
-   "chg": "-1.15%"
+   "value": 7002.73,
+   "chg": "+0.26%"
   },
   {
    "name": "Dow 30",
-   "value": 48499.55,
-   "chg": "-1.01%"
+   "value": 48447.62,
+   "chg": "-0.11%"
   },
   {
    "name": "Nasdaq",
-   "value": 23308.75,
-   "chg": "-1.18%"
+   "value": 23472.03,
+   "chg": "+0.70%"
   },
   {
    "name": "10-Yr",
-   "value": 4.86,
-   "chg": "-0.49%"
+   "value": 4.87,
+   "chg": "+0.21%"
   },
   {
    "name": "VIX",
-   "value": 24.61,
-   "chg": "+5.85%"
+   "value": 23.97,
+   "chg": "-2.60%"
   },
   {
    "name": "Gold",
-   "value": 3698.4,
-   "chg": "+0.24%"
+   "value": 3713.0,
+   "chg": "+0.63%"
   },
   {
    "name": "Bitcoin",
-   "value": 45733.0,
-   "chg": "-4.36%"
+   "value": 45058.0,
+   "chg": "-3.52%"
   }
  ],
  "podcasts": {
