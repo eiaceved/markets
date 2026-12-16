@@ -1,91 +1,91 @@
 {
-  "label": "Wednesday, December 16, 2026 \u00b7 the bounce attempt",
-  "updated": "2026-12-16T15:12:00+00:00",
-  "items": [
-    {
-      "source": "Reuters via Yahoo Finance",
-      "title": "AI trade rebounds, retail sales flat",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
-      "take": "Chip and AI-linked stocks lifted futures Wednesday after Tuesday's selloff, with Nasdaq 100 futures up about 1% and Dow futures flat. November retail sales came in unchanged, in line with expectations, as cheaper gasoline offset gains elsewhere."
-    },
-    {
-      "source": "Saxo Bank",
-      "title": "Tuesday's damage: the Dow erased its year",
-      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026",
-      "take": "Tuesday took the S&P down 1.3%, the Dow 1.6% (its fifth straight decline, erasing its gains for 2026), and Nvidia 3.6% to its lowest since May 2025, half off its October record close. Oracle still surged 9.9% and Cloudflare jumped 10.3% on an $8.6 billion AI computing deal."
-    },
-    {
-      "source": "Reuters",
-      "title": "Goldman moves up its final-hike call",
-      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
-      "take": "New York Fed President John Williams said Tuesday some further tightening would probably be appropriate and inflation is 'much too high', and Goldman moved up its call for the final hike of the cycle to January. Futures price roughly 80% odds of a January increase."
-    },
-    {
-      "source": "The Company Chronicle",
-      "title": "Bitcoin slides again toward $43,200",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026",
-      "take": "Bitcoin sat near $43,900 at dawn and is around $43,200 on the tape, down about 3% overnight, while gold also fell about 2%. The 10-year yield ended Tuesday at 4.84%; Micron, AMD and Intel all rose over 4% in the early AI rebound."
-    },
-    {
-      "source": "TalkMarkets",
-      "title": "The week's central-bank slate is the pivot",
-      "url": "https://talkmarkets.com/article/daily-market-outlook-wednesday-dec-16",
-      "take": "Attention now turns to Thursday's Bank of England and ECB decisions and Friday's Bank of Japan, after last week's Fed hike to 4.00-4.25%. Technicians are watching whether the S&P defends 6,950-7,000 against the 6,900 put-support level."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 6920.65,
-      "chg": "+0.39%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 47656.99,
-      "chg": "-0.12%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 23325.38,
-      "chg": "+0.95%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.86,
-      "chg": "+0.33%"
-    },
-    {
-      "name": "VIX",
-      "value": 25.15,
-      "chg": "-0.98%"
-    },
-    {
-      "name": "Gold",
-      "value": 3665.5,
-      "chg": "-1.94%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 43213.0,
-      "chg": "-3.76%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Wednesday, December 16, 2026 · the bounce attempt",
+ "updated": "2026-12-16T17:39:33+00:00",
+ "items": [
+  {
+   "source": "Reuters via Yahoo Finance",
+   "title": "AI trade rebounds, retail sales flat",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+   "take": "Chip and AI-linked stocks lifted futures Wednesday after Tuesday's selloff, with Nasdaq 100 futures up about 1% and Dow futures flat. November retail sales came in unchanged, in line with expectations, as cheaper gasoline offset gains elsewhere."
   },
-  "audio": "audio/read-daily/2026-12-16.mp3",
-  "audio_seconds": 54
+  {
+   "source": "Saxo Bank",
+   "title": "Tuesday's damage: the Dow erased its year",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026",
+   "take": "Tuesday took the S&P down 1.3%, the Dow 1.6% (its fifth straight decline, erasing its gains for 2026), and Nvidia 3.6% to its lowest since May 2025, half off its October record close. Oracle still surged 9.9% and Cloudflare jumped 10.3% on an $8.6 billion AI computing deal."
+  },
+  {
+   "source": "Reuters",
+   "title": "Goldman moves up its final-hike call",
+   "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+   "take": "New York Fed President John Williams said Tuesday some further tightening would probably be appropriate and inflation is 'much too high', and Goldman moved up its call for the final hike of the cycle to January. Futures price roughly 80% odds of a January increase."
+  },
+  {
+   "source": "The Company Chronicle",
+   "title": "Bitcoin slides again toward $43,200",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026",
+   "take": "Bitcoin sat near $43,900 at dawn and is around $43,200 on the tape, down about 3% overnight, while gold also fell about 2%. The 10-year yield ended Tuesday at 4.84%; Micron, AMD and Intel all rose over 4% in the early AI rebound."
+  },
+  {
+   "source": "TalkMarkets",
+   "title": "The week's central-bank slate is the pivot",
+   "url": "https://talkmarkets.com/article/daily-market-outlook-wednesday-dec-16",
+   "take": "Attention now turns to Thursday's Bank of England and ECB decisions and Friday's Bank of Japan, after last week's Fed hike to 4.00-4.25%. Technicians are watching whether the S&P defends 6,950-7,000 against the 6,900 put-support level."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 6935.55,
+   "chg": "+0.61%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 47849.05,
+   "chg": "+0.28%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 23250.52,
+   "chg": "+0.62%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.89,
+   "chg": "+1.12%"
+  },
+  {
+   "name": "VIX",
+   "value": 24.35,
+   "chg": "-1.06%"
+  },
+  {
+   "name": "Gold",
+   "value": 3643.8,
+   "chg": "-2.52%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 42842.0,
+   "chg": "-4.48%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-16.mp3",
+ "audio_seconds": 54
 }
