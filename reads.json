@@ -1,91 +1,91 @@
 {
- "label": "Tuesday, December 15, 2026 · a relief print and a relief beat",
- "updated": "2026-12-16T14:49:11+00:00",
- "items": [
-  {
-   "source": "CNBC",
-   "title": "Wholesale prices cooled in November",
-   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "take": "Producer prices fell 0.1% in November, a 5.7% annual rate versus the 5.9% expected, and October was revised down to 0.1% from 0.3%. But the core ex food, energy and trade rose 0.4%, and more than 80% of the easing came from a 15.6% tumble in gasoline."
+  "label": "Wednesday, December 16, 2026 \u00b7 the bounce attempt",
+  "updated": "2026-12-16T15:12:00+00:00",
+  "items": [
+    {
+      "source": "Reuters via Yahoo Finance",
+      "title": "AI trade rebounds, retail sales flat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+      "take": "Chip and AI-linked stocks lifted futures Wednesday after Tuesday's selloff, with Nasdaq 100 futures up about 1% and Dow futures flat. November retail sales came in unchanged, in line with expectations, as cheaper gasoline offset gains elsewhere."
+    },
+    {
+      "source": "Saxo Bank",
+      "title": "Tuesday's damage: the Dow erased its year",
+      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026",
+      "take": "Tuesday took the S&P down 1.3%, the Dow 1.6% (its fifth straight decline, erasing its gains for 2026), and Nvidia 3.6% to its lowest since May 2025, half off its October record close. Oracle still surged 9.9% and Cloudflare jumped 10.3% on an $8.6 billion AI computing deal."
+    },
+    {
+      "source": "Reuters",
+      "title": "Goldman moves up its final-hike call",
+      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+      "take": "New York Fed President John Williams said Tuesday some further tightening would probably be appropriate and inflation is 'much too high', and Goldman moved up its call for the final hike of the cycle to January. Futures price roughly 80% odds of a January increase."
+    },
+    {
+      "source": "The Company Chronicle",
+      "title": "Bitcoin slides again toward $43,200",
+      "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026",
+      "take": "Bitcoin sat near $43,900 at dawn and is around $43,200 on the tape, down about 3% overnight, while gold also fell about 2%. The 10-year yield ended Tuesday at 4.84%; Micron, AMD and Intel all rose over 4% in the early AI rebound."
+    },
+    {
+      "source": "TalkMarkets",
+      "title": "The week's central-bank slate is the pivot",
+      "url": "https://talkmarkets.com/article/daily-market-outlook-wednesday-dec-16",
+      "take": "Attention now turns to Thursday's Bank of England and ECB decisions and Friday's Bank of Japan, after last week's Fed hike to 4.00-4.25%. Technicians are watching whether the S&P defends 6,950-7,000 against the 6,900 put-support level."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 6920.65,
+      "chg": "+0.39%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 47656.99,
+      "chg": "-0.12%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 23325.38,
+      "chg": "+0.95%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 4.86,
+      "chg": "+0.33%"
+    },
+    {
+      "name": "VIX",
+      "value": 25.15,
+      "chg": "-0.98%"
+    },
+    {
+      "name": "Gold",
+      "value": 3665.5,
+      "chg": "-1.94%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 43213.0,
+      "chg": "-3.76%"
+    }
+  ],
+  "podcasts": {
+    "wsj": {
+      "latest": {
+        "title": "Nvidia Moves On From Jensen Huang",
+        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+      }
+    },
+    "tom": {
+      "latest": {
+        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+        "url": "https://rss.art19.com/thoughts-on-the-market"
+      }
+    }
   },
-  {
-   "source": "Investing.com via Yahoo Finance",
-   "title": "Oracle's beat hands the AI trade a reprieve",
-   "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
-   "take": "Oracle beat on fiscal Q2 (adjusted EPS $2.04 versus $1.89 expected, revenue up 38% to $22.1 billion) and guided Q3 growth of 36-40%, with cloud revenue up 80%. Shares rose only about 1.4% premarket, a muted response for the market's AI-debt bellwether."
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Monday's damage was real: S&P fell into a correction",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
-   "take": "Both the S&P 500 and Nasdaq fell more than 1% Monday and the S&P closed below 7,000, marking the start of a correction from the June peak. Goldman's economists cut their 2027 growth forecast to 2.0% and raised 12-month recession odds to 20% from 15%."
-  },
-  {
-   "source": "ZeroHedge",
-   "title": "Nvidia halts China chip shipments",
-   "url": "https://alto.gab.com/feed/zerohedge/item/515740",
-   "take": "Nvidia reportedly halted shipments of four export-compliant chips to China, and separately offered Amazon a one-year payment window for AI chips. Its accounts receivable more than doubled this year and days sales outstanding rose to 64 days from 51, the kind of detail the AI-financing bears seize on."
-  },
-  {
-   "source": "The Company Chronicle",
-   "title": "Asia slides and Bitcoin breaks lower",
-   "url": "https://thecompanychronicle.com/story/before-the-bell-december-15-2026",
-   "take": "Korea's Kospi slid hard back around 5,000 as Samsung and SK Hynix fell, and China's November data missed with retail sales up just 0.5% and industrial output 4.6%. Bitcoin dropped below $44,000 overnight before steadying near $44,700, down more than 20% since December began."
-  }
- ],
- "tape": [
-  {
-   "name": "S&P 500",
-   "value": 6909.77,
-   "chg": "+0.24%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 47573.84,
-   "chg": "-0.29%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 23271.66,
-   "chg": "+0.72%"
-  },
-  {
-   "name": "10-Yr",
-   "value": 4.87,
-   "chg": "+0.66%"
-  },
-  {
-   "name": "VIX",
-   "value": 24.48,
-   "chg": "-3.62%"
-  },
-  {
-   "name": "Gold",
-   "value": 3657.8,
-   "chg": "-2.15%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": 43521.0,
-   "chg": "-3.34%"
-  }
- ],
- "podcasts": {
-  "wsj": {
-   "latest": {
-    "title": "Nvidia Moves On From Jensen Huang",
-    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-   }
-  },
-  "tom": {
-   "latest": {
-    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-    "url": "https://rss.art19.com/thoughts-on-the-market"
-   }
-  }
- },
- "audio": "audio/read-daily/2026-12-15.mp3",
- "audio_seconds": 55
+  "audio": "audio/read-daily/2026-12-16.mp3",
+  "audio_seconds": 54
 }
