@@ -1,6 +1,6 @@
 {
  "label": "Tuesday, December 15, 2026 · a relief print and a relief beat",
- "updated": "2026-12-15T20:36:33+00:00",
+ "updated": "2026-12-16T00:43:58+00:00",
  "items": [
   {
    "source": "CNBC",
@@ -36,18 +36,18 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 6931.95,
-   "chg": "-0.75%"
+   "value": 6893.46,
+   "chg": "-1.30%"
   },
   {
    "name": "Dow 30",
-   "value": 47915.74,
-   "chg": "-1.20%"
+   "value": 47713.51,
+   "chg": "-1.62%"
   },
   {
    "name": "Nasdaq",
-   "value": 23253.62,
-   "chg": "-0.24%"
+   "value": 23106.43,
+   "chg": "-0.87%"
   },
   {
    "name": "10-Yr",
@@ -56,18 +56,18 @@
   },
   {
    "name": "VIX",
-   "value": 24.3,
-   "chg": "-1.26%"
+   "value": 25.4,
+   "chg": "+3.21%"
   },
   {
    "name": "Gold",
-   "value": 3732.4,
-   "chg": "+1.16%"
+   "value": 3717.4,
+   "chg": "-0.55%"
   },
   {
    "name": "Bitcoin",
-   "value": 45380.0,
-   "chg": "-2.48%"
+   "value": 44520.0,
+   "chg": "-2.58%"
   }
  ],
  "podcasts": {
