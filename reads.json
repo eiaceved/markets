@@ -1,91 +1,91 @@
 {
-  "label": "Thursday, December 17, 2026 \u00b7 the verdict day",
-  "updated": "2026-12-17T15:10:30+00:00",
-  "items": [
-    {
-      "source": "Yahoo Finance",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "take": "Wednesday was Wall Street's best day in weeks: the S&P 500 gained 1.2% to 6,974 and the Dow climbed 287 points to snap a five-day losing streak, putting the Dow back in the green for the year. Thursday opens with another tech-led leg, the S&P up more than 2% in early trading."
-    },
-    {
-      "source": "CNBC",
-      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-      "take": "Nvidia is up about 5% and added roughly $150 billion of market value before the bell, with reports that Anthropic is in talks to buy about $17 billion of its chips. Commerce Secretary Howard Lutnick is testifying to the Senate Banking Committee on export controls with his job on the line, and traders so far are reading the hearing as political spectacle, not a policy turning point."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
-      "take": "Micron reports quarterly results after Thursday's close, up about 3% premarket after an 8% jump Wednesday on an expanded Apple deal. Its guidance is the market's real test of whether AI memory demand is still climbing."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "ECB raises rates 25 basis points to 2.75% as Bank of England decision looms",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "take": "The European Central Bank hiked a quarter point to 2.75% on Thursday, just over a week after the Fed raised rates and projected two more hikes in 2027. The Bank of England delivers its final decision of the year today, and the ECB said it will not pre-commit to a particular rate path."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "US Stock Market Today: S&P 500 Futures Climb On Tech Rally And Firm Yields",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html",
-      "take": "The tug of war is between a strong bounce and borrowing costs: the 10-year Treasury yield is at 4.97% and pressing toward 5%, the level traders say would test whether the chip rally has legs beyond one session. Weekly jobless claims fell to 181,000, another sign of the low-hire, low-fire labor market."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7130.55,
-      "chg": "+2.24%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 48542.45,
-      "chg": "+1.31%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24152.98,
-      "chg": "+3.00%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.97,
-      "chg": "+1.63%"
-    },
-    {
-      "name": "VIX",
-      "value": 21.41,
-      "chg": "-9.93%"
-    },
-    {
-      "name": "Gold",
-      "value": 3687.3,
-      "chg": "+1.33%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 45688.0,
-      "chg": "+5.76%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Thursday, December 17, 2026 · the verdict day",
+ "updated": "2026-12-17T17:58:36+00:00",
+ "items": [
+  {
+   "source": "Yahoo Finance",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "take": "Wednesday was Wall Street's best day in weeks: the S&P 500 gained 1.2% to 6,974 and the Dow climbed 287 points to snap a five-day losing streak, putting the Dow back in the green for the year. Thursday opens with another tech-led leg, the S&P up more than 2% in early trading."
   },
-  "audio": "audio/read-daily/2026-12-17.mp3",
-  "audio_seconds": 83
+  {
+   "source": "CNBC",
+   "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+   "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+   "take": "Nvidia is up about 5% and added roughly $150 billion of market value before the bell, with reports that Anthropic is in talks to buy about $17 billion of its chips. Commerce Secretary Howard Lutnick is testifying to the Senate Banking Committee on export controls with his job on the line, and traders so far are reading the hearing as political spectacle, not a policy turning point."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+   "take": "Micron reports quarterly results after Thursday's close, up about 3% premarket after an 8% jump Wednesday on an expanded Apple deal. Its guidance is the market's real test of whether AI memory demand is still climbing."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "ECB raises rates 25 basis points to 2.75% as Bank of England decision looms",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "take": "The European Central Bank hiked a quarter point to 2.75% on Thursday, just over a week after the Fed raised rates and projected two more hikes in 2027. The Bank of England delivers its final decision of the year today, and the ECB said it will not pre-commit to a particular rate path."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "US Stock Market Today: S&P 500 Futures Climb On Tech Rally And Firm Yields",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html",
+   "take": "The tug of war is between a strong bounce and borrowing costs: the 10-year Treasury yield is at 4.97% and pressing toward 5%, the level traders say would test whether the chip rally has legs beyond one session. Weekly jobless claims fell to 181,000, another sign of the low-hire, low-fire labor market."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7174.22,
+   "chg": "+2.87%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 48881.79,
+   "chg": "+2.01%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24329.45,
+   "chg": "+3.76%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.98,
+   "chg": "+1.72%"
+  },
+  {
+   "name": "VIX",
+   "value": 20.61,
+   "chg": "-13.29%"
+  },
+  {
+   "name": "Gold",
+   "value": 3727.8,
+   "chg": "+2.45%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 46209.0,
+   "chg": "+8.22%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-17.mp3",
+ "audio_seconds": 83
 }
