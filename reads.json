@@ -1,91 +1,91 @@
 {
- "label": "Wednesday, December 16, 2026 · the bounce attempt",
- "updated": "2026-12-17T14:50:10+00:00",
- "items": [
-  {
-   "source": "Reuters via Yahoo Finance",
-   "title": "AI trade rebounds, retail sales flat",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
-   "take": "Chip and AI-linked stocks lifted futures Wednesday after Tuesday's selloff, with Nasdaq 100 futures up about 1% and Dow futures flat. November retail sales came in unchanged, in line with expectations, as cheaper gasoline offset gains elsewhere."
+  "label": "Thursday, December 17, 2026 \u00b7 the verdict day",
+  "updated": "2026-12-17T15:10:30+00:00",
+  "items": [
+    {
+      "source": "Yahoo Finance",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "take": "Wednesday was Wall Street's best day in weeks: the S&P 500 gained 1.2% to 6,974 and the Dow climbed 287 points to snap a five-day losing streak, putting the Dow back in the green for the year. Thursday opens with another tech-led leg, the S&P up more than 2% in early trading."
+    },
+    {
+      "source": "CNBC",
+      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+      "take": "Nvidia is up about 5% and added roughly $150 billion of market value before the bell, with reports that Anthropic is in talks to buy about $17 billion of its chips. Commerce Secretary Howard Lutnick is testifying to the Senate Banking Committee on export controls with his job on the line, and traders so far are reading the hearing as political spectacle, not a policy turning point."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+      "take": "Micron reports quarterly results after Thursday's close, up about 3% premarket after an 8% jump Wednesday on an expanded Apple deal. Its guidance is the market's real test of whether AI memory demand is still climbing."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "ECB raises rates 25 basis points to 2.75% as Bank of England decision looms",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "take": "The European Central Bank hiked a quarter point to 2.75% on Thursday, just over a week after the Fed raised rates and projected two more hikes in 2027. The Bank of England delivers its final decision of the year today, and the ECB said it will not pre-commit to a particular rate path."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "US Stock Market Today: S&P 500 Futures Climb On Tech Rally And Firm Yields",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html",
+      "take": "The tug of war is between a strong bounce and borrowing costs: the 10-year Treasury yield is at 4.97% and pressing toward 5%, the level traders say would test whether the chip rally has legs beyond one session. Weekly jobless claims fell to 181,000, another sign of the low-hire, low-fire labor market."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 7130.55,
+      "chg": "+2.24%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 48542.45,
+      "chg": "+1.31%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 24152.98,
+      "chg": "+3.00%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 4.97,
+      "chg": "+1.63%"
+    },
+    {
+      "name": "VIX",
+      "value": 21.41,
+      "chg": "-9.93%"
+    },
+    {
+      "name": "Gold",
+      "value": 3687.3,
+      "chg": "+1.33%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 45688.0,
+      "chg": "+5.76%"
+    }
+  ],
+  "podcasts": {
+    "wsj": {
+      "latest": {
+        "title": "Nvidia Moves On From Jensen Huang",
+        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+      }
+    },
+    "tom": {
+      "latest": {
+        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+        "url": "https://rss.art19.com/thoughts-on-the-market"
+      }
+    }
   },
-  {
-   "source": "Saxo Bank",
-   "title": "Tuesday's damage: the Dow erased its year",
-   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026",
-   "take": "Tuesday took the S&P down 1.3%, the Dow 1.6% (its fifth straight decline, erasing its gains for 2026), and Nvidia 3.6% to its lowest since May 2025, half off its October record close. Oracle still surged 9.9% and Cloudflare jumped 10.3% on an $8.6 billion AI computing deal."
-  },
-  {
-   "source": "Reuters",
-   "title": "Goldman moves up its final-hike call",
-   "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
-   "take": "New York Fed President John Williams said Tuesday some further tightening would probably be appropriate and inflation is 'much too high', and Goldman moved up its call for the final hike of the cycle to January. Futures price roughly 80% odds of a January increase."
-  },
-  {
-   "source": "The Company Chronicle",
-   "title": "Bitcoin slides again toward $43,200",
-   "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026",
-   "take": "Bitcoin sat near $43,900 at dawn and is around $43,200 on the tape, down about 3% overnight, while gold also fell about 2%. The 10-year yield ended Tuesday at 4.84%; Micron, AMD and Intel all rose over 4% in the early AI rebound."
-  },
-  {
-   "source": "TalkMarkets",
-   "title": "The week's central-bank slate is the pivot",
-   "url": "https://talkmarkets.com/article/daily-market-outlook-wednesday-dec-16",
-   "take": "Attention now turns to Thursday's Bank of England and ECB decisions and Friday's Bank of Japan, after last week's Fed hike to 4.00-4.25%. Technicians are watching whether the S&P defends 6,950-7,000 against the 6,900 put-support level."
-  }
- ],
- "tape": [
-  {
-   "name": "S&P 500",
-   "value": 7108.69,
-   "chg": "+1.93%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 48386.7,
-   "chg": "+0.98%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 24079.52,
-   "chg": "+2.69%"
-  },
-  {
-   "name": "10-Yr",
-   "value": 4.96,
-   "chg": "+1.23%"
-  },
-  {
-   "name": "VIX",
-   "value": 21.72,
-   "chg": "-8.62%"
-  },
-  {
-   "name": "Gold",
-   "value": 3692.8,
-   "chg": "+1.48%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": 45277.0,
-   "chg": "+4.40%"
-  }
- ],
- "podcasts": {
-  "wsj": {
-   "latest": {
-    "title": "Nvidia Moves On From Jensen Huang",
-    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-   }
-  },
-  "tom": {
-   "latest": {
-    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-    "url": "https://rss.art19.com/thoughts-on-the-market"
-   }
-  }
- },
- "audio": "audio/read-daily/2026-12-16.mp3",
- "audio_seconds": 54
+  "audio": "audio/read-daily/2026-12-17.mp3",
+  "audio_seconds": 83
 }
