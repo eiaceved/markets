@@ -1,6 +1,6 @@
 {
  "label": "Thursday, December 17, 2026 · the verdict day",
- "updated": "2026-12-17T17:58:36+00:00",
+ "updated": "2026-12-17T20:55:32+00:00",
  "items": [
   {
    "source": "Yahoo Finance",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7174.22,
-   "chg": "+2.87%"
+   "value": 7181.31,
+   "chg": "+2.97%"
   },
   {
    "name": "Dow 30",
-   "value": 48881.79,
+   "value": 48879.52,
    "chg": "+2.01%"
   },
   {
    "name": "Nasdaq",
-   "value": 24329.45,
-   "chg": "+3.76%"
+   "value": 24374.69,
+   "chg": "+3.95%"
   },
   {
    "name": "10-Yr",
-   "value": 4.98,
-   "chg": "+1.72%"
+   "value": 4.97,
+   "chg": "+1.55%"
   },
   {
    "name": "VIX",
-   "value": 20.61,
-   "chg": "-13.29%"
+   "value": 20.25,
+   "chg": "-14.81%"
   },
   {
    "name": "Gold",
-   "value": 3727.8,
-   "chg": "+2.45%"
+   "value": 3729.1,
+   "chg": "+2.48%"
   },
   {
    "name": "Bitcoin",
-   "value": 46209.0,
-   "chg": "+8.22%"
+   "value": 46073.0,
+   "chg": "+5.18%"
   }
  ],
  "podcasts": {
