@@ -1,6 +1,6 @@
 {
  "label": "Wednesday, December 16, 2026 · the bounce attempt",
- "updated": "2026-12-17T00:50:12+00:00",
+ "updated": "2026-12-17T14:50:10+00:00",
  "items": [
   {
    "source": "Reuters via Yahoo Finance",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 6893.46,
-   "chg": "-1.30%"
+   "value": 7108.69,
+   "chg": "+1.93%"
   },
   {
    "name": "Dow 30",
-   "value": 47916.42,
-   "chg": "-1.20%"
+   "value": 48386.7,
+   "chg": "+0.98%"
   },
   {
    "name": "Nasdaq",
-   "value": 23448.5,
-   "chg": "+1.48%"
+   "value": 24079.52,
+   "chg": "+2.69%"
   },
   {
    "name": "10-Yr",
-   "value": 4.89,
-   "chg": "+1.16%"
-  },
-  {
-   "name": "VIX",
-   "value": 23.77,
-   "chg": "-3.41%"
-  },
-  {
-   "name": "Gold",
-   "value": 3683.6,
+   "value": 4.96,
    "chg": "+1.23%"
   },
   {
+   "name": "VIX",
+   "value": 21.72,
+   "chg": "-8.62%"
+  },
+  {
+   "name": "Gold",
+   "value": 3692.8,
+   "chg": "+1.48%"
+  },
+  {
    "name": "Bitcoin",
-   "value": 44414.0,
-   "chg": "-0.14%"
+   "value": 45277.0,
+   "chg": "+4.40%"
   }
  ],
  "podcasts": {
