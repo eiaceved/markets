@@ -1,6 +1,6 @@
 {
  "label": "Friday, December 18, 2026 · the morning after",
- "updated": "2026-12-19T00:47:17+00:00",
+ "updated": "2026-12-19T14:48:57+00:00",
  "items": [
   {
    "source": "Reuters (via Investing.com)",
@@ -61,13 +61,13 @@
   },
   {
    "name": "Gold",
-   "value": 3675.1,
-   "chg": "-1.59%"
+   "value": 3677.9,
+   "chg": "-1.52%"
   },
   {
    "name": "Bitcoin",
-   "value": 46191.0,
-   "chg": "+2.24%"
+   "value": 47357.0,
+   "chg": "+4.67%"
   }
  ],
  "podcasts": {
