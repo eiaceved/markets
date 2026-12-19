@@ -1,91 +1,91 @@
 {
-  "label": "Saturday, December 19, 2026 \u00b7 the weekend edition",
-  "updated": "2026-12-19T15:08:12+00:00",
-  "items": [
-    {
-      "source": "Reuters",
-      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-      "take": "Friday made it three straight rally days: the S&P 500 rose 1.46% to 7,301.33, the Dow added 600 points to 49,574.63, and the Nasdaq's 1.92% capped a 7.7% three-day run, its best since April 2025. Every one of the S&P's 11 sectors finished green, energy led at +2.4%, and the week closed with the S&P +3.3% and the Nasdaq +5.5%."
-    },
-    {
-      "source": "Reuters",
-      "title": "Equities climb in broad rally but Micron warning weighs on semis",
-      "url": "https://au.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-4844229",
-      "take": "Micron fell 6.2% despite beating its first quarter by a mile, flagging US export controls, weak China demand and stricter data-center rules in its outlook. The warning sank the memory-chip names, but Apple (+2.9%) and Microsoft (+2.5%) kept the tech index green while financials did the heavy lifting."
-    },
-    {
-      "source": "Yahoo News (WSJ)",
-      "title": "AI-Fueled Cyberattacks Put US Banking System on High Alert",
-      "url": "https://www.yahoo.com/news/us/articles/ai-fueled-cyberattacks-put-us-012240802.html",
-      "take": "The Journal reports a wave of AI-powered cyberattacks against the biggest US banks, with executives privately calling the threat level \"DEFCON 1\" and Group-IB counting intrusions at 54 financial firms since August. JPMorgan says security spending is \"essentially unconstrained,\" and cybersecurity stocks soared Friday on the prospect of a spending boom."
-    },
-    {
-      "source": "Investing.com",
-      "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what's moving markets",
-      "url": "https://www.investing.com/news/economy-news/micron-guidance-underwhelms-bank-of-japan-lifts-rates--whats-moving-markets-5094483",
-      "take": "The Bank of Japan delivered its expected 25-basis-point hike to 1.5%, its third of 2026 and the highest Japanese borrowing costs since 1995. The yen briefly firmed to 160.75 per dollar before easing back to 161.68, and traders now watch whether the year's last tightening cycle carries into 2027."
-    },
-    {
-      "source": "Closing Look (Substack)",
-      "title": "Friday, December 18, 2026: Anthropic tops $2 trillion",
-      "url": "https://closinglook.substack.com/p/friday-december-18-2026",
-      "take": "Anthropic soared 12.78% to a record $155.07 close, a $2.07 trillion market cap that puts it ahead of Meta and Broadcom one session before it joins the Nasdaq-100 on Monday. The VIX plunged 14.7% to 17.39, underscoring how quickly the fear trade unwound this week."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7301.33,
-      "chg": "+1.46%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 49574.63,
-      "chg": "+1.23%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24888.18,
-      "chg": "+1.92%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 4.98,
-      "chg": "+0.16%"
-    },
-    {
-      "name": "VIX",
-      "value": 17.39,
-      "chg": "-14.67%"
-    },
-    {
-      "name": "Gold",
-      "value": 3677.9,
-      "chg": "-1.52%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 47318.0,
-      "chg": "+5.66%"
-    }
-  ],
-  "podcasts": {
-    "wsj": {
-      "latest": {
-        "title": "Nvidia Moves On From Jensen Huang",
-        "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-        "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-      }
-    },
-    "tom": {
-      "latest": {
-        "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-        "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-        "url": "https://rss.art19.com/thoughts-on-the-market"
-      }
-    }
+ "label": "Saturday, December 19, 2026 · the weekend edition",
+ "updated": "2026-12-19T18:31:43+00:00",
+ "items": [
+  {
+   "source": "Reuters",
+   "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+   "take": "Friday made it three straight rally days: the S&P 500 rose 1.46% to 7,301.33, the Dow added 600 points to 49,574.63, and the Nasdaq's 1.92% capped a 7.7% three-day run, its best since April 2025. Every one of the S&P's 11 sectors finished green, energy led at +2.4%, and the week closed with the S&P +3.3% and the Nasdaq +5.5%."
   },
-  "audio": "audio/read-daily/2026-12-19.mp3",
-  "audio_seconds": 79
+  {
+   "source": "Reuters",
+   "title": "Equities climb in broad rally but Micron warning weighs on semis",
+   "url": "https://au.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-4844229",
+   "take": "Micron fell 6.2% despite beating its first quarter by a mile, flagging US export controls, weak China demand and stricter data-center rules in its outlook. The warning sank the memory-chip names, but Apple (+2.9%) and Microsoft (+2.5%) kept the tech index green while financials did the heavy lifting."
+  },
+  {
+   "source": "Yahoo News (WSJ)",
+   "title": "AI-Fueled Cyberattacks Put US Banking System on High Alert",
+   "url": "https://www.yahoo.com/news/us/articles/ai-fueled-cyberattacks-put-us-012240802.html",
+   "take": "The Journal reports a wave of AI-powered cyberattacks against the biggest US banks, with executives privately calling the threat level \"DEFCON 1\" and Group-IB counting intrusions at 54 financial firms since August. JPMorgan says security spending is \"essentially unconstrained,\" and cybersecurity stocks soared Friday on the prospect of a spending boom."
+  },
+  {
+   "source": "Investing.com",
+   "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what's moving markets",
+   "url": "https://www.investing.com/news/economy-news/micron-guidance-underwhelms-bank-of-japan-lifts-rates--whats-moving-markets-5094483",
+   "take": "The Bank of Japan delivered its expected 25-basis-point hike to 1.5%, its third of 2026 and the highest Japanese borrowing costs since 1995. The yen briefly firmed to 160.75 per dollar before easing back to 161.68, and traders now watch whether the year's last tightening cycle carries into 2027."
+  },
+  {
+   "source": "Closing Look (Substack)",
+   "title": "Friday, December 18, 2026: Anthropic tops $2 trillion",
+   "url": "https://closinglook.substack.com/p/friday-december-18-2026",
+   "take": "Anthropic soared 12.78% to a record $155.07 close, a $2.07 trillion market cap that puts it ahead of Meta and Broadcom one session before it joins the Nasdaq-100 on Monday. The VIX plunged 14.7% to 17.39, underscoring how quickly the fear trade unwound this week."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7301.33,
+   "chg": "+1.46%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 49574.63,
+   "chg": "+1.23%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24888.18,
+   "chg": "+1.92%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 4.98,
+   "chg": "+0.16%"
+  },
+  {
+   "name": "VIX",
+   "value": 17.39,
+   "chg": "-14.67%"
+  },
+  {
+   "name": "Gold",
+   "value": 3677.9,
+   "chg": "-1.52%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 46715.0,
+   "chg": "+1.92%"
+  }
+ ],
+ "podcasts": {
+  "wsj": {
+   "latest": {
+    "title": "Nvidia Moves On From Jensen Huang",
+    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
+    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
+   }
+  },
+  "tom": {
+   "latest": {
+    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
+    "url": "https://rss.art19.com/thoughts-on-the-market"
+   }
+  }
+ },
+ "audio": "audio/read-daily/2026-12-19.mp3",
+ "audio_seconds": 79
 }
