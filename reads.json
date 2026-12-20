@@ -1,36 +1,36 @@
 {
- "label": "Saturday, December 19, 2026 · the weekend edition",
- "updated": "2026-12-20T14:40:10+00:00",
+ "label": "Sunday, December 20, 2026 · the weekend edition",
+ "updated": "2026-12-20T15:15:36+00:00",
  "items": [
   {
    "source": "Reuters",
-   "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-   "take": "Friday made it three straight rally days: the S&P 500 rose 1.46% to 7,301.33, the Dow added 600 points to 49,574.63, and the Nasdaq's 1.92% capped a 7.7% three-day run, its best since April 2025. Every one of the S&P's 11 sectors finished green, energy led at +2.4%, and the week closed with the S&P +3.3% and the Nasdaq +5.5%."
+   "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+   "take": "The S&P 500 closed its best weekly rebound of 2026, up 3.3% to 7,301.33 after losing 3.2% the week before, with fewer than 10 trading sessions left in the year. Wednesday's November core PCE, expected at 3.3% year over year, is the week's big test of whether the Santa rally survives the Fed's inflation fight."
   },
   {
-   "source": "Reuters",
-   "title": "Equities climb in broad rally but Micron warning weighs on semis",
-   "url": "https://au.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-4844229",
-   "take": "Micron fell 6.2% despite beating its first quarter by a mile, flagging US export controls, weak China demand and stricter data-center rules in its outlook. The warning sank the memory-chip names, but Apple (+2.9%) and Microsoft (+2.5%) kept the tech index green while financials did the heavy lifting."
+   "source": "FinancialMarkets (Sunday Look Ahead)",
+   "title": "Fed officials point higher; a big long-bond sale looms",
+   "url": "https://www.financialmarkets.com/article/financial-market-news-sunday-outlook-3c09",
+   "take": "Futures put the odds of a January Fed hike above 80% after NY Fed's Williams said stronger demand implies “somewhat higher interest rates” and Cleveland's Hammack sees “a few more hikes.” Tuesday's $13 billion 20-year bond sale is the first since yields jumped, and the 10-year sits near 4.99%, right at the 5% line bonds would cross to price a longer hiking cycle."
   },
   {
-   "source": "Yahoo News (WSJ)",
-   "title": "AI-Fueled Cyberattacks Put US Banking System on High Alert",
-   "url": "https://www.yahoo.com/news/us/articles/ai-fueled-cyberattacks-put-us-012240802.html",
-   "take": "The Journal reports a wave of AI-powered cyberattacks against the biggest US banks, with executives privately calling the threat level \"DEFCON 1\" and Group-IB counting intrusions at 54 financial firms since August. JPMorgan says security spending is \"essentially unconstrained,\" and cybersecurity stocks soared Friday on the prospect of a spending boom."
+   "source": "Reuters (via Yahoo Finance)",
+   "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+   "url": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html",
+   "take": "Brent settled at $90.01, up more than 6% for the week, and WTI at $81.25, up over 5%, after Iran hit at least eight tankers in a single day, the most since the February war began. The attacks are spreading beyond the Strait of Hormuz, and higher fuel costs feed the very inflation the Fed is trying to cool."
   },
   {
-   "source": "Investing.com",
-   "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what's moving markets",
-   "url": "https://www.investing.com/news/economy-news/micron-guidance-underwhelms-bank-of-japan-lifts-rates--whats-moving-markets-5094483",
-   "take": "The Bank of Japan delivered its expected 25-basis-point hike to 1.5%, its third of 2026 and the highest Japanese borrowing costs since 1995. The yen briefly firmed to 160.75 per dollar before easing back to 161.68, and traders now watch whether the year's last tightening cycle carries into 2027."
+   "source": "tl;dr Daily News (citing Yahoo Finance, Bloomberg, AMBCrypto)",
+   "title": "Crypto stocks collapse as AI fears and strong dollar drive 2026 selloff",
+   "url": "https://tldrdailynews.com/news/business/markets/crypto-stocks-collapse-as-ai-fears-and-strong-dollar-drive-2026-selloff-edyt7fv857",
+   "take": "Bitcoin sits near $46,000, down roughly 48% from its $87,647 start of the year, erasing all post-2024-election gains. Strategy Inc. fell more than 60%, sold bitcoin for the first time since 2022 and was dropped from the MSCI index, while a dollar index above 106 and doubts about AI monetization push capital toward assets with clearer cash flows."
   },
   {
-   "source": "Closing Look (Substack)",
-   "title": "Friday, December 18, 2026: Anthropic tops $2 trillion",
-   "url": "https://closinglook.substack.com/p/friday-december-18-2026",
-   "take": "Anthropic soared 12.78% to a record $155.07 close, a $2.07 trillion market cap that puts it ahead of Meta and Broadcom one session before it joins the Nasdaq-100 on Monday. The VIX plunged 14.7% to 17.39, underscoring how quickly the fear trade unwound this week."
+   "source": "The Economy (citing Bain & PwC)",
+   "title": "Global M&A heads for a near-record year, powered by AI and megadeals",
+   "url": "https://economy.com.pk/global-ma-2026-ai-megadeals-record-value-deal-count-falls/",
+   "take": "Bain pegs 2026 deal value up 16% through mid-November and projects $5.6 trillion for the year, a level that could top the 2021 peak, with deals above $5 billion now 48% of the total. AI infrastructure is the main engine: Alphabet, Amazon, Meta and Microsoft alone are expected to spend more than $700 billion on it in 2026."
   }
  ],
  "tape": [
@@ -66,26 +66,13 @@
   },
   {
    "name": "Bitcoin",
-   "value": 46280.0,
-   "chg": "-2.16%"
+   "value": 46192.0,
+   "chg": "-2.32%"
   }
  ],
  "podcasts": {
-  "wsj": {
-   "latest": {
-    "title": "Nvidia Moves On From Jensen Huang",
-    "pub": "Wed, 18 Nov 2026 11:06:00 +0000",
-    "url": "https://video-api.shdsvc.dowjones.io/api/podcasts/the%20wall%20street%20journal%20whats%20news/feed"
-   }
-  },
-  "tom": {
-   "latest": {
-    "title": "2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
-    "pub": "Tue, 17 Nov 2026 21:30:00 -0000",
-    "url": "https://rss.art19.com/thoughts-on-the-market"
-   }
-  }
+  "rotated": "Goldman Sachs The Markets: Why AI Capex Will Impact Markets Beyond Tech in 2027"
  },
- "audio": "audio/read-daily/2026-12-19.mp3",
- "audio_seconds": 79
+ "audio": "audio/read-daily/2026-12-20.mp3",
+ "audio_seconds": 82
 }

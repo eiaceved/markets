@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:10:00+00:00",
+  "updated": "2026-12-20T15:16:01+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -8,8 +8,8 @@
       "blurb": "WSJ's flagship news brief: the top business and market stories in about 10-15 minutes, twice a day. The easiest daily habit of the five.",
       "apple": "https://podcasts.apple.com/us/podcast/wsj-whats-news/id152016440",
       "latest": {
-        "title": "What's News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?",
-        "url": "https://podcasts.apple.com/us/podcast/whats-news-in-markets-nvidia-chief-faces-congress-ai/id152016440?i=1000805861729"
+        "title": "A Third of Everything Is Now Made in China",
+        "url": "https://podcasts.apple.com/us/podcast/a-third-of-everything-is-now-made-in-china/id152016440?i=1000808508207"
       }
     },
     {
@@ -20,8 +20,8 @@
       "apple": "https://podcasts.apple.com/us/podcast/bloomberg-surveillance/id296237493",
       "web": "https://www.bloomberg.com/podcasts/series/bloomberg-surveillance",
       "latest": {
-        "title": "Instant Reaction: Key Takeaways From Jensen Huang's Senate Testimony",
-        "url": "https://podcasts.apple.com/us/podcast/instant-reaction-key-takeaways-from-jensen-huangs-senate/id296237493?i=1000805549471"
+        "title": "Bloomberg Money: AI's Impact on Holiday Shopping; How Not To Get 'Shaken Out' Amid Volatility",
+        "url": "https://podcasts.apple.com/us/podcast/bloomberg-money-ais-impact-on-holiday-shopping-how/id296237493?i=1000808374535"
       }
     },
     {
@@ -59,14 +59,14 @@
   ],
   "latest": [
     {
-      "show": "Morgan Stanley",
-      "title": "The CEO Agenda for 2027 - Mo Assomull, Eli Gross, Andrew Sheets (Dec 17)",
-      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/ai-ma-strategy-build-buy-partner-mo-assomull-eli-gross"
+      "show": "Goldman Sachs",
+      "title": "The Markets: Why AI Capex Will Impact Markets Beyond Tech in 2027",
+      "url": "https://podcasts.apple.com/us/podcast/why-ai-capex-will-impact-markets-beyond-tech-in-2027/id1683802600?i=1000805708152"
     },
     {
       "show": "Bloomberg Surveillance",
-      "title": "Latest morning episode",
-      "url": "https://www.bloomberg.com/podcasts/series/bloomberg-surveillance"
+      "title": "Bloomberg Money: AI's Impact on Holiday Shopping; How Not To Get 'Shaken Out' Amid Volatility",
+      "url": "https://podcasts.apple.com/us/podcast/bloomberg-money-ais-impact-on-holiday-shopping-how/id296237493?i=1000808374535"
     }
   ],
   "wsj": {
