@@ -1,6 +1,6 @@
 {
  "label": "Sunday, December 20, 2026 · the weekend edition",
- "updated": "2026-12-21T01:00:00+00:00",
+ "updated": "2026-12-21T01:00:31+00:00",
  "items": [
   {
    "source": "Reuters",
@@ -61,8 +61,8 @@
   },
   {
    "name": "Gold",
-   "value": 3702.5,
-   "chg": "+0.67%"
+   "value": 3702.2,
+   "chg": "+0.66%"
   },
   {
    "name": "Bitcoin",
