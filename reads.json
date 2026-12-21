@@ -1,6 +1,6 @@
 {
  "label": "Sunday, December 20, 2026 · the weekend edition",
- "updated": "2026-12-20T20:58:17+00:00",
+ "updated": "2026-12-21T01:00:00+00:00",
  "items": [
   {
    "source": "Reuters",
@@ -61,13 +61,13 @@
   },
   {
    "name": "Gold",
-   "value": 3677.9,
-   "chg": "+0.00%"
+   "value": 3702.5,
+   "chg": "+0.67%"
   },
   {
    "name": "Bitcoin",
-   "value": 46631.0,
-   "chg": "-0.77%"
+   "value": 45976.0,
+   "chg": "-2.04%"
   }
  ],
  "podcasts": {
