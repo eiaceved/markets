@@ -1,78 +1,78 @@
 {
- "label": "Monday, December 21, 2026 · the holiday-week edition",
- "updated": "2026-12-22T14:54:42+00:00",
+ "label": "Tuesday, December 22, 2026 · the shortened-week edition",
+ "updated": "2026-12-22T15:19:26+00:00",
  "items": [
   {
-   "source": "Yahoo Finance",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq move higher to kick off shortened Christmas trading week",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
-   "take": "Futures and stocks climbed Monday to open a holiday-shortened week, and the 10-year Treasury yield rose above 5% for the first time in two weeks. Wednesday brings third-quarter GDP and the November PCE price index, while RBC's Lori Calvasina flagged that AI infrastructure spending is “a bubble that pops in 2027, leading to credit losses” as the key risk to the AI trade."
+   "source": "Bloomberg",
+   "title": "Stock Market Today: Dow, S&P Live Updates for Dec. 22",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+   "take": "Tech is under pressure at the open after Congress sent President Trump a bill tightening chip exports to China: Nasdaq-100 futures fell 1.4%, Nvidia dropped 5% and chip-equipment names Lam Research, KLA and Applied Materials slid 6% to 7% before the bell. Oil jumped 4% to its highest since early December, keeping the tanker-driven risk premium very much alive."
   },
   {
-   "source": "Investing.com (citing the Financial Times)",
-   "title": "Nscale data center suffers collapse at Anthropic project site - report",
-   "url": "https://www.investing.com/news/stock-market-news/nscale-data-center-suffers-collapse-at-anthropic-project-site--report-93CH-5097497",
-   "take": "Part of the steel frame at the West Virginia data center Nvidia-backed Nscale is building for Anthropic collapsed in early December, days before construction was paused over financing problems, the FT reports. Nscale has pushed its IPO to 2027, and Anthropic can terminate the contract if financing isn't secured by February, a sharp test of how fundable the AI build-out really is."
+   "source": "Zacks",
+   "title": "Stock Market News for Dec 22, 2026",
+   "url": "https://www.zacks.com/stock/news/3048655/stock-market-news-for-dec-22-2026",
+   "take": "Monday's fourth straight gain erased the S&P 500's December loss and completed its biggest four-day rally since April 2025, with the Dow closing at 49,799.83 (+0.5%) and the Nasdaq at 25,017.28. The VIX fell 2.2% to 17.00, its lowest close since November 3, though the Dow still sits about 9% below its record."
   },
   {
-   "source": "TipRanks",
-   "title": "Stock Market Today, Dec. 21: Holiday-shortened week kicks off with PCE data ahead",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead",
-   "take": "Nvidia rose 3.1% premarket and chip names firmed ahead of an expected House vote on a Senate-passed bill tightening US export controls on advanced AI chips sold to China. Markets close Friday for Christmas, so thin holiday volume can exaggerate every move this week."
+   "source": "TheStreet Pro",
+   "title": "Stock Market Today: December 22, 2026",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-22",
+   "take": "Anthropic slid 4.2% to $148.50 Monday in its first day in the Nasdaq-100 and was down another 3.1% premarket, the sell-the-news shadow of its post-lockup supply. The Street's read: SpaceX's path suggests the selling may not be done."
   },
   {
-   "source": "Yahoo Finance (Stocktwits)",
-   "title": "Wall Street's Santa Claus rally faces inflation test, Bitcoin trails stocks, Anthropic joins Nasdaq-100 - 3 charts to watch",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-santa-claus-rally-120107822.html",
-   "take": "Anthropic hit a new post-IPO record Friday and joins the Nasdaq-100 before Monday's open, with its lockup having expired December 15. Bitcoin closed the week just $14 above its lowest weekly close of 2026 near $46,000, trailing the equity rally as the 10-year sits at 4.98% and the two-year above 4.8%."
+   "source": "Investrade",
+   "title": "Morning Preview: December 22, 2026",
+   "url": "https://investrade.com/morning-preview-december-22-2026/",
+   "take": "Tuesday's calendar brings December consumer confidence at 10 a.m. ET, expected to slip to 101.5 from 103.3, after weekly ADP hiring showed the weakest four-week pace since November 2025. Then Wednesday is the big one: third-quarter GDP and the November PCE price index, with a quarter-point January hike still the market's base case."
   },
   {
-   "source": "Investing.com",
-   "title": "Dow Jones, Nasdaq, S&P 500 weekly preview: PCE data could shape year-end rally",
-   "url": "https://ca.investing.com/news/stock-market-news/dow-jones-nasdaq-sp-500-weekly-preview-pce-data-could-shape-yearend-rally-5023858",
-   "take": "Traders are betting on roughly two more Fed hikes in 2027 after this month's quarter-point move, and a hot PCE print Wednesday could push those bets higher and hit the rally's rate-sensitive leaders. Citi argues oil prices hold an important key to inflation expectations, which keeps the tanker-driven crude rally squarely in the inflation story."
+   "source": "StockAnalysis (citing Reuters)",
+   "title": "FTC, two states sue Roblox and CEO Baszucki, saying parents were misled on child safety",
+   "url": "https://stockanalysis.com/news/ftc-sues-roblox-ceo-child-safety/",
+   "take": "The FTC and the Utah and Pennsylvania attorneys general sued Roblox and CEO David Baszucki in federal court Monday, alleging the platform deceived parents about child safety; the company faces more than 200 related suits. Roblox had closed up 8.7% before the suit was reported, and the filing came five days after Google agreed to pay $1B to settle claims under the same children's privacy law."
   }
  ],
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7305.25,
-   "chg": "-0.60%"
+   "value": 7315.13,
+   "chg": "-0.46%"
   },
   {
    "name": "Dow 30",
-   "value": 49805.76,
-   "chg": "+0.01%"
+   "value": 49871.19,
+   "chg": "+0.14%"
   },
   {
    "name": "Nasdaq",
-   "value": 24700.66,
-   "chg": "-1.27%"
+   "value": 24758.21,
+   "chg": "-1.04%"
   },
   {
    "name": "10-Yr",
    "value": 5.01,
-   "chg": "+0.02%"
+   "chg": "-0.06%"
   },
   {
    "name": "VIX",
-   "value": 17.58,
-   "chg": "+1.09%"
+   "value": 17.87,
+   "chg": "+2.76%"
   },
   {
    "name": "Gold",
-   "value": 3622.4,
-   "chg": "-0.37%"
+   "value": 3630.5,
+   "chg": "-0.15%"
   },
   {
    "name": "Bitcoin",
-   "value": 45373.0,
-   "chg": "+1.24%"
+   "value": 45483.0,
+   "chg": "+0.57%"
   }
  ],
  "podcasts": {
-  "rotated": "WSJ What's News: A Third of Everything Is Now Made in China"
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
  },
- "audio": "audio/read-daily/2026-12-21.mp3",
- "audio_seconds": 65
+ "audio": "audio/read-daily/2026-12-22.mp3",
+ "audio_seconds": 67
 }

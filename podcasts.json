@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:18:33+00:00",
+  "updated": "2026-12-22T15:19:32+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -20,8 +20,8 @@
       "apple": "https://podcasts.apple.com/us/podcast/bloomberg-surveillance/id296237493",
       "web": "https://www.bloomberg.com/podcasts/series/bloomberg-surveillance",
       "latest": {
-        "title": "Bloomberg Money: AI's Impact on Holiday Shopping; How Not To Get 'Shaken Out' Amid Volatility",
-        "url": "https://podcasts.apple.com/us/podcast/bloomberg-money-ais-impact-on-holiday-shopping-how/id296237493?i=1000808374535"
+        "title": "Prospects of Year End Rally",
+        "url": "https://podcasts.apple.com/us/podcast/prospects-of-year-end-rally/id296237493?i=1000808872554"
       }
     },
     {
@@ -59,14 +59,14 @@
   ],
   "latest": [
     {
+      "show": "Bloomberg Surveillance",
+      "title": "Prospects of Year End Rally",
+      "url": "https://podcasts.apple.com/us/podcast/prospects-of-year-end-rally/id296237493?i=1000808872554"
+    },
+    {
       "show": "The Wall Street Journal",
       "title": "What's News: A Third of Everything Is Now Made in China",
       "url": "https://podcasts.apple.com/us/podcast/a-third-of-everything-is-now-made-in-china/id152016440?i=1000808508207"
-    },
-    {
-      "show": "Bloomberg Surveillance",
-      "title": "Bloomberg Money: AI's Impact on Holiday Shopping; How Not To Get 'Shaken Out' Amid Volatility",
-      "url": "https://podcasts.apple.com/us/podcast/bloomberg-money-ais-impact-on-holiday-shopping-how/id296237493?i=1000808374535"
     }
   ],
   "wsj": {
