@@ -1,6 +1,6 @@
 {
  "label": "Tuesday, December 22, 2026 · the shortened-week edition",
- "updated": "2026-12-23T00:50:47+00:00",
+ "updated": "2026-12-23T15:00:30+00:00",
  "items": [
   {
    "source": "Bloomberg",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7349.16,
-   "chg": "+0.66%"
+   "value": 7342.33,
+   "chg": "+0.33%"
   },
   {
    "name": "Dow 30",
-   "value": 49799.8,
-   "chg": "+0.45%"
+   "value": 49978.24,
+   "chg": "+0.40%"
   },
   {
    "name": "Nasdaq",
-   "value": 24745.98,
-   "chg": "-1.08%"
+   "value": 24867.33,
+   "chg": "+0.49%"
   },
   {
    "name": "10-Yr",
-   "value": 5.01,
-   "chg": "+0.02%"
+   "value": 5.03,
+   "chg": "+0.30%"
   },
   {
    "name": "VIX",
-   "value": 17.35,
-   "chg": "-0.23%"
+   "value": 16.78,
+   "chg": "-3.29%"
   },
   {
    "name": "Gold",
-   "value": 3617.2,
-   "chg": "+0.27%"
+   "value": 3600.7,
+   "chg": "-0.18%"
   },
   {
    "name": "Bitcoin",
-   "value": 47530.0,
-   "chg": "+5.58%"
+   "value": 46486.0,
+   "chg": "+2.29%"
   }
  ],
  "podcasts": {
