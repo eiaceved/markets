@@ -1,78 +1,78 @@
 {
-  "label": "Wednesday, December 23, 2026 · the inflation-print edition",
-  "updated": "2026-12-23T15:11:07+00:00",
-  "items": [
-    {
-      "source": "Yahoo Finance",
-      "title": "November PCE comes in hotter than expected; stocks hold their nerve",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-      "take": "The Fed's preferred inflation gauge came in hot this morning: headline PCE ran 3.8% in November and core PCE 3.4%, both above forecasts, with core at its highest level in three years. Stocks barely flinched at the open, with the Dow up and the S&P 500 near flat, because a quarter-point Fed hike in January is already all but priced in."
-    },
-    {
-      "source": "Bloomberg / NYT",
-      "title": "Nvidia steadies after S&P Global downgrade on a SpaceX chip report",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-      "take": "Nvidia sank 4.6% Tuesday after S&P Global cut its rating one notch to AA-, and the semiconductor index had its worst day in almost two weeks. It is steadying this morning, up premarket, after the New York Times reported SpaceX is on track to buy about $250 billion of Nvidia chips next year."
-    },
-    {
-      "source": "AP",
-      "title": "Consumer confidence slumps 10 points, erasing November's bump",
-      "url": "https://apnews.com/article/consumer-confidence-inflation-jobs-layoffs-e581fc0c4543d232c2475d5ab2a6a493",
-      "take": "The Conference Board's index fell 10.2 points to 92.2 in December, nearly wiping out November's post-election gain, with the expectations index back below 80. The Board cites equity losses, higher rates from the Fed, persistent inflation and weakening job growth."
-    },
-    {
-      "source": "Seoul Economic Daily / Commerce Dept.",
-      "title": "Final Q3 GDP: 4.3%, the strongest growth in three years",
-      "url": "https://en.sedaily.com/world/2026/12/23/us-november-pce-rises-38-percent-topping-forecasts",
-      "take": "The Commerce Department's third estimate put third-quarter growth at 4.3% annualized, up from 2.2% previously and the strongest reading in three years. The tension for markets: an economy running hot enough to justify Fed hikes while consumers say they feel worse."
-    },
-    {
-      "source": "Babypips / Reuters",
-      "title": "Oil rips on Gulf tanker attacks, then cools before the data",
-      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
-      "take": "WTI jumped 3.3% to $84.34 and Brent 3.6% to $93.90 Tuesday after Houthi-claimed attacks on Saudi energy facilities and tanker strikes near Hormuz. Crude is giving some of that back this morning as traders wait on the inflation print."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7334.2,
-      "chg": "+0.22%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 49892.95,
-      "chg": "+0.22%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24854.95,
-      "chg": "+0.44%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.03,
-      "chg": "+0.34%"
-    },
-    {
-      "name": "VIX",
-      "value": 16.75,
-      "chg": "-3.46%"
-    },
-    {
-      "name": "Gold",
-      "value": 3596.7,
-      "chg": "-0.29%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 46614.0,
-      "chg": "+2.45%"
-    }
-  ],
-  "podcasts": {
-    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ "label": "Wednesday, December 23, 2026 · the inflation-print edition",
+ "updated": "2026-12-23T17:51:46+00:00",
+ "items": [
+  {
+   "source": "Yahoo Finance",
+   "title": "November PCE comes in hotter than expected; stocks hold their nerve",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "take": "The Fed's preferred inflation gauge came in hot this morning: headline PCE ran 3.8% in November and core PCE 3.4%, both above forecasts, with core at its highest level in three years. Stocks barely flinched at the open, with the Dow up and the S&P 500 near flat, because a quarter-point Fed hike in January is already all but priced in."
   },
-  "audio": "audio/read-daily/2026-12-23.mp3",
-  "audio_seconds": 82
+  {
+   "source": "Bloomberg / NYT",
+   "title": "Nvidia steadies after S&P Global downgrade on a SpaceX chip report",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+   "take": "Nvidia sank 4.6% Tuesday after S&P Global cut its rating one notch to AA-, and the semiconductor index had its worst day in almost two weeks. It is steadying this morning, up premarket, after the New York Times reported SpaceX is on track to buy about $250 billion of Nvidia chips next year."
+  },
+  {
+   "source": "AP",
+   "title": "Consumer confidence slumps 10 points, erasing November's bump",
+   "url": "https://apnews.com/article/consumer-confidence-inflation-jobs-layoffs-e581fc0c4543d232c2475d5ab2a6a493",
+   "take": "The Conference Board's index fell 10.2 points to 92.2 in December, nearly wiping out November's post-election gain, with the expectations index back below 80. The Board cites equity losses, higher rates from the Fed, persistent inflation and weakening job growth."
+  },
+  {
+   "source": "Seoul Economic Daily / Commerce Dept.",
+   "title": "Final Q3 GDP: 4.3%, the strongest growth in three years",
+   "url": "https://en.sedaily.com/world/2026/12/23/us-november-pce-rises-38-percent-topping-forecasts",
+   "take": "The Commerce Department's third estimate put third-quarter growth at 4.3% annualized, up from 2.2% previously and the strongest reading in three years. The tension for markets: an economy running hot enough to justify Fed hikes while consumers say they feel worse."
+  },
+  {
+   "source": "Babypips / Reuters",
+   "title": "Oil rips on Gulf tanker attacks, then cools before the data",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+   "take": "WTI jumped 3.3% to $84.34 and Brent 3.6% to $93.90 Tuesday after Houthi-claimed attacks on Saudi energy facilities and tanker strikes near Hormuz. Crude is giving some of that back this morning as traders wait on the inflation print."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7349.27,
+   "chg": "+0.43%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 49945.17,
+   "chg": "+0.33%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24913.08,
+   "chg": "+0.68%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.03,
+   "chg": "+0.30%"
+  },
+  {
+   "name": "VIX",
+   "value": 16.26,
+   "chg": "-6.28%"
+  },
+  {
+   "name": "Gold",
+   "value": 3620.5,
+   "chg": "+0.37%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 47024.0,
+   "chg": "+4.21%"
+  }
+ ],
+ "podcasts": {
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ },
+ "audio": "audio/read-daily/2026-12-23.mp3",
+ "audio_seconds": 82
 }
