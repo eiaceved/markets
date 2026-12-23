@@ -1,6 +1,6 @@
 {
  "label": "Wednesday, December 23, 2026 · the inflation-print edition",
- "updated": "2026-12-23T17:51:46+00:00",
+ "updated": "2026-12-23T20:34:20+00:00",
  "items": [
   {
    "source": "Yahoo Finance",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7349.27,
-   "chg": "+0.43%"
+   "value": 7362.56,
+   "chg": "+0.61%"
   },
   {
    "name": "Dow 30",
-   "value": 49945.17,
-   "chg": "+0.33%"
+   "value": 50019.01,
+   "chg": "+0.48%"
   },
   {
    "name": "Nasdaq",
-   "value": 24913.08,
-   "chg": "+0.68%"
+   "value": 24967.89,
+   "chg": "+0.90%"
   },
   {
    "name": "10-Yr",
    "value": 5.03,
-   "chg": "+0.30%"
+   "chg": "+0.34%"
   },
   {
    "name": "VIX",
-   "value": 16.26,
-   "chg": "-6.28%"
+   "value": 15.83,
+   "chg": "-8.76%"
   },
   {
    "name": "Gold",
-   "value": 3620.5,
-   "chg": "+0.37%"
+   "value": 3631.4,
+   "chg": "+0.67%"
   },
   {
    "name": "Bitcoin",
-   "value": 47024.0,
-   "chg": "+4.21%"
+   "value": 47179.0,
+   "chg": "+1.58%"
   }
  ],
  "podcasts": {
