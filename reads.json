@@ -1,73 +1,73 @@
 {
- "label": "Wednesday, December 23, 2026 · the inflation-print edition",
- "updated": "2026-12-24T14:44:05+00:00",
+ "label": "Thursday, December 24, 2026 · the Christmas Eve edition",
+ "updated": "2026-12-24T15:16:43+00:00",
  "items": [
   {
    "source": "Yahoo Finance",
-   "title": "November PCE comes in hotter than expected; stocks hold their nerve",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "take": "The Fed's preferred inflation gauge came in hot this morning: headline PCE ran 3.8% in November and core PCE 3.4%, both above forecasts, with core at its highest level in three years. Stocks barely flinched at the open, with the Dow up and the S&P 500 near flat, because a quarter-point Fed hike in January is already all but priced in."
+   "title": "Dow opens above 50,000 as the Santa Claus rally window opens",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+   "take": "Wall Street is open for a half day today, with stocks closing at 10am Pacific ahead of Christmas. The Dow starts the session above 50,000 for the first time in this rebound, and the seasonal Santa Claus rally window opened today: the final five trading days of December plus the first two of January."
   },
   {
-   "source": "Bloomberg / NYT",
-   "title": "Nvidia steadies after S&P Global downgrade on a SpaceX chip report",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-   "take": "Nvidia sank 4.6% Tuesday after S&P Global cut its rating one notch to AA-, and the semiconductor index had its worst day in almost two weeks. It is steadying this morning, up premarket, after the New York Times reported SpaceX is on track to buy about $250 billion of Nvidia chips next year."
+   "source": "Reuters",
+   "title": "US-China trade truce extension lifts a shortened session",
+   "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+   "take": "An extension of the trade truce between Washington and Beijing through July 2027 lifted sentiment at the Christmas Eve open, with the Dow up 128 points and all three indexes higher. Rare earth miners slipped as easier Chinese supply weakens the scarcity case for domestic producers."
   },
   {
-   "source": "AP",
-   "title": "Consumer confidence slumps 10 points, erasing November's bump",
-   "url": "https://apnews.com/article/consumer-confidence-inflation-jobs-layoffs-e581fc0c4543d232c2475d5ab2a6a493",
-   "take": "The Conference Board's index fell 10.2 points to 92.2 in December, nearly wiping out November's post-election gain, with the expectations index back below 80. The Board cites equity losses, higher rates from the Fed, persistent inflation and weakening job growth."
+   "source": "Ndaq market close",
+   "title": "Nvidia rebounds 4% and Anthropic jumps 11% in a broad rally",
+   "url": "https://ndaq.com/market-close-wednesday-december-23-2026/",
+   "take": "Wednesday's rally was broad, not just chips: Nvidia rose 4.4% to $140.81 recovering most of Tuesday's drop, Anthropic jumped nearly 11%, and every one of the S&P 500's eleven sectors finished higher. The president's reservations about signing the chip-export bill and the SpaceX chip report also helped."
   },
   {
-   "source": "Seoul Economic Daily / Commerce Dept.",
-   "title": "Final Q3 GDP: 4.3%, the strongest growth in three years",
-   "url": "https://en.sedaily.com/world/2026/12/23/us-november-pce-rises-38-percent-topping-forecasts",
-   "take": "The Commerce Department's third estimate put third-quarter growth at 4.3% annualized, up from 2.2% previously and the strongest reading in three years. The tension for markets: an economy running hot enough to justify Fed hikes while consumers say they feel worse."
+   "source": "Global Signal",
+   "title": "Core inflation hit a three-year high. Stocks rallied anyway.",
+   "url": "https://globalsignalorg.substack.com/p/core-inflation-hit-a-three-year-high",
+   "take": "Core PCE came in at 3.4% for November, the highest since 2023, yet the S&P 500 still posted its best close since December 3. The read: a quarter-point January hike is already priced in, and traders chose to trade the truce and the tape rather than the data."
   },
   {
-   "source": "Babypips / Reuters",
-   "title": "Oil rips on Gulf tanker attacks, then cools before the data",
-   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
-   "take": "WTI jumped 3.3% to $84.34 and Brent 3.6% to $93.90 Tuesday after Houthi-claimed attacks on Saudi energy facilities and tanker strikes near Hormuz. Crude is giving some of that back this morning as traders wait on the inflation print."
+   "source": "24/7 Wall Street",
+   "title": "Small caps chase the S&P into the last five sessions",
+   "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
+   "take": "Small caps are on pace to beat the S&P 500 for the first year since 2020, but a 14-point June lead is down to about half a point with five sessions left. Light holiday volume can exaggerate moves, so the final stretch stays open until the bell."
   }
  ],
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7420.75,
-   "chg": "+0.57%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 50392.97,
-   "chg": "+0.57%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 25205.32,
+   "value": 7430.07,
    "chg": "+0.70%"
   },
   {
+   "name": "Dow 30",
+   "value": 50467.41,
+   "chg": "+0.72%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 25235.09,
+   "chg": "+0.82%"
+  },
+  {
    "name": "10-Yr",
-   "value": 5.02,
-   "chg": "+0.16%"
+   "value": 5.03,
+   "chg": "+0.34%"
   },
   {
    "name": "VIX",
-   "value": 15.4,
-   "chg": "-1.79%"
+   "value": 15.25,
+   "chg": "-2.74%"
   },
   {
    "name": "Gold",
-   "value": 3646.3,
-   "chg": "+0.77%"
+   "value": 3660.7,
+   "chg": "+1.16%"
   },
   {
    "name": "Bitcoin",
-   "value": 48386.0,
-   "chg": "+4.16%"
+   "value": 49794.0,
+   "chg": "+7.31%"
   }
  ],
  "podcasts": {

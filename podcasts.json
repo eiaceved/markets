@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:25:00+00:00",
+  "updated": "2026-12-24T15:26:00+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -60,8 +60,8 @@
   "latest": [
     {
       "show": "WSJ What's News",
-      "title": "Commerce Delayed Blacklisting Dozens of Flagged Firms (A.M. Edition, Dec. 23)",
-      "url": "https://podcasts.apple.com/us/podcast/commerce-delayed-blacklisting-dozens-of-flagged-firms/id152016440?i=1000809055438"
+      "title": "SpaceX Acknowledges Throttling Ukrainian Drones (P.M. Edition, Dec. 23)",
+      "url": "https://podcasts.apple.com/us/podcast/spacex-acknowledges-throttling-ukrainian-drones/id152016440?i=1000809137287"
     },
     {
       "show": "Bloomberg Surveillance",
@@ -69,9 +69,9 @@
       "url": "https://podcasts.apple.com/us/podcast/prospects-of-year-end-rally/id296237493?i=1000808872554"
     },
     {
-      "show": "Morgan Stanley Thoughts on the Market",
-      "title": "AI Debt Supply Set to Peak in 2027 (Dec. 22)",
-      "url": "https://podcasts.apple.com/us/podcast/ai-debt-supply-set-to-peak-in-2027/id1466686717?i=1000808932477"
+      "show": "JPMorgan Making Sense",
+      "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world (Dec. 17)",
+      "url": "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892"
     }
   ],
   "wsj": {
