@@ -1,6 +1,6 @@
 {
  "label": "Thursday, December 24, 2026 · the Christmas Eve edition",
- "updated": "2026-12-24T17:58:20+00:00",
+ "updated": "2026-12-24T20:53:05+00:00",
  "items": [
   {
    "source": "Yahoo Finance",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7425.81,
-   "chg": "+0.64%"
+   "value": 7430.93,
+   "chg": "+0.71%"
   },
   {
    "name": "Dow 30",
-   "value": 50509.5,
-   "chg": "+0.80%"
+   "value": 50539.15,
+   "chg": "+0.86%"
   },
   {
    "name": "Nasdaq",
-   "value": 25173.89,
-   "chg": "+0.58%"
+   "value": 25187.15,
+   "chg": "+0.63%"
   },
   {
    "name": "10-Yr",
    "value": 5.03,
-   "chg": "+0.04%"
+   "chg": "+0.00%"
   },
   {
    "name": "VIX",
-   "value": 15.07,
-   "chg": "-3.89%"
+   "value": 14.82,
+   "chg": "-5.48%"
   },
   {
    "name": "Gold",
-   "value": 3645.2,
-   "chg": "+0.74%"
+   "value": 3646.7,
+   "chg": "+0.78%"
   },
   {
    "name": "Bitcoin",
-   "value": 49536.0,
-   "chg": "+5.80%"
+   "value": 48357.0,
+   "chg": "+2.75%"
   }
  ],
  "podcasts": {
