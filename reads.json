@@ -1,78 +1,78 @@
 {
- "label": "Thursday, December 24, 2026 · the Christmas Eve edition",
- "updated": "2026-12-24T15:16:43+00:00",
- "items": [
-  {
-   "source": "Yahoo Finance",
-   "title": "Dow opens above 50,000 as the Santa Claus rally window opens",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
-   "take": "Wall Street is open for a half day today, with stocks closing at 10am Pacific ahead of Christmas. The Dow starts the session above 50,000 for the first time in this rebound, and the seasonal Santa Claus rally window opened today: the final five trading days of December plus the first two of January."
+  "label": "Thursday, December 24, 2026 · the Christmas Eve edition",
+  "updated": "2026-12-24T15:16:43+00:00",
+  "items": [
+    {
+      "source": "Yahoo Finance",
+      "title": "Dow opens above 50,000 as the Santa Claus rally window opens",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+      "take": "Wall Street is open for a half day today, with stocks closing at 10am Pacific ahead of Christmas. The Dow starts the session above 50,000 for the first time in this rebound, and the seasonal Santa Claus rally window opened today: the final five trading days of December plus the first two of January."
+    },
+    {
+      "source": "Reuters",
+      "title": "US-China trade truce extension lifts a shortened session",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+      "take": "An extension of the trade truce between Washington and Beijing through July 2027 lifted sentiment at the Christmas Eve open, with the Dow up 128 points and all three indexes higher. Rare earth miners slipped as easier Chinese supply weakens the scarcity case for domestic producers."
+    },
+    {
+      "source": "Ndaq market close",
+      "title": "Nvidia rebounds 4% and Anthropic jumps 11% in a broad rally",
+      "url": "https://ndaq.com/market-close-wednesday-december-23-2026/",
+      "take": "Wednesday's rally was broad, not just chips: Nvidia rose 4.4% to $140.81 recovering most of Tuesday's drop, Anthropic jumped nearly 11%, and every one of the S&P 500's eleven sectors finished higher. The president's reservations about signing the chip-export bill and the SpaceX chip report also helped."
+    },
+    {
+      "source": "Global Signal",
+      "title": "Core inflation hit a three-year high. Stocks rallied anyway.",
+      "url": "https://globalsignalorg.substack.com/p/core-inflation-hit-a-three-year-high",
+      "take": "Core PCE came in at 3.4% for November, the highest since 2023, yet the S&P 500 still posted its best close since December 3. The read: a quarter-point January hike is already priced in, and traders chose to trade the truce and the tape rather than the data."
+    },
+    {
+      "source": "24/7 Wall Street",
+      "title": "Small caps chase the S&P into the last five sessions",
+      "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
+      "take": "Small caps are on pace to beat the S&P 500 for the first year since 2020, but a 14-point June lead is down to about half a point with five sessions left. Light holiday volume can exaggerate moves, so the final stretch stays open until the bell."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 7430.07,
+      "chg": "+0.70%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 50467.41,
+      "chg": "+0.72%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 25235.09,
+      "chg": "+0.82%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 5.03,
+      "chg": "+0.34%"
+    },
+    {
+      "name": "VIX",
+      "value": 15.25,
+      "chg": "-2.74%"
+    },
+    {
+      "name": "Gold",
+      "value": 3660.7,
+      "chg": "+1.16%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 49794.0,
+      "chg": "+7.31%"
+    }
+  ],
+  "podcasts": {
+    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
   },
-  {
-   "source": "Reuters",
-   "title": "US-China trade truce extension lifts a shortened session",
-   "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
-   "take": "An extension of the trade truce between Washington and Beijing through July 2027 lifted sentiment at the Christmas Eve open, with the Dow up 128 points and all three indexes higher. Rare earth miners slipped as easier Chinese supply weakens the scarcity case for domestic producers."
-  },
-  {
-   "source": "Ndaq market close",
-   "title": "Nvidia rebounds 4% and Anthropic jumps 11% in a broad rally",
-   "url": "https://ndaq.com/market-close-wednesday-december-23-2026/",
-   "take": "Wednesday's rally was broad, not just chips: Nvidia rose 4.4% to $140.81 recovering most of Tuesday's drop, Anthropic jumped nearly 11%, and every one of the S&P 500's eleven sectors finished higher. The president's reservations about signing the chip-export bill and the SpaceX chip report also helped."
-  },
-  {
-   "source": "Global Signal",
-   "title": "Core inflation hit a three-year high. Stocks rallied anyway.",
-   "url": "https://globalsignalorg.substack.com/p/core-inflation-hit-a-three-year-high",
-   "take": "Core PCE came in at 3.4% for November, the highest since 2023, yet the S&P 500 still posted its best close since December 3. The read: a quarter-point January hike is already priced in, and traders chose to trade the truce and the tape rather than the data."
-  },
-  {
-   "source": "24/7 Wall Street",
-   "title": "Small caps chase the S&P into the last five sessions",
-   "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/",
-   "take": "Small caps are on pace to beat the S&P 500 for the first year since 2020, but a 14-point June lead is down to about half a point with five sessions left. Light holiday volume can exaggerate moves, so the final stretch stays open until the bell."
-  }
- ],
- "tape": [
-  {
-   "name": "S&P 500",
-   "value": 7430.07,
-   "chg": "+0.70%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 50467.41,
-   "chg": "+0.72%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 25235.09,
-   "chg": "+0.82%"
-  },
-  {
-   "name": "10-Yr",
-   "value": 5.03,
-   "chg": "+0.34%"
-  },
-  {
-   "name": "VIX",
-   "value": 15.25,
-   "chg": "-2.74%"
-  },
-  {
-   "name": "Gold",
-   "value": 3660.7,
-   "chg": "+1.16%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": 49794.0,
-   "chg": "+7.31%"
-  }
- ],
- "podcasts": {
-  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
- },
- "audio": "audio/read-daily/2026-12-23.mp3",
- "audio_seconds": 82
+  "audio": "audio/read-daily/2026-12-24.mp3",
+  "audio_seconds": 74
 }
