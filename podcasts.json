@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:26:00+00:00",
+  "updated": "2026-12-25T15:20:00+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -60,18 +60,18 @@
   "latest": [
     {
       "show": "WSJ What's News",
-      "title": "SpaceX Acknowledges Throttling Ukrainian Drones (P.M. Edition, Dec. 23)",
-      "url": "https://podcasts.apple.com/us/podcast/spacex-acknowledges-throttling-ukrainian-drones/id152016440?i=1000809137287"
+      "title": "Trump Is Weighing Strikes on Cuba (Edition for Dec. 24)",
+      "url": "https://podcasts.apple.com/us/podcast/trump-is-weighing-strikes-on-cuba/id152016440?i=1000809263130"
+    },
+    {
+      "show": "Morgan Stanley Thoughts on the Market",
+      "title": "Special Encore: 2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle (Dec. 24)",
+      "url": "https://podcasts.apple.com/us/podcast/special-encore-2027-global-outlook-the-case-for/id1466686717?i=1000809248253"
     },
     {
       "show": "Bloomberg Surveillance",
       "title": "Prospects of Year End Rally (Dec. 22)",
       "url": "https://podcasts.apple.com/us/podcast/prospects-of-year-end-rally/id296237493?i=1000808872554"
-    },
-    {
-      "show": "JPMorgan Making Sense",
-      "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world (Dec. 17)",
-      "url": "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892"
     }
   ],
   "wsj": {
