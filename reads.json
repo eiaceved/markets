@@ -1,78 +1,78 @@
 {
-  "label": "Friday, December 25, 2026 · the Christmas Day edition",
-  "updated": "2026-12-25T15:09:44+00:00",
-  "items": [
-    {
-      "source": "CNBC",
-      "title": "Wall Street ends Christmas Eve higher on trade optimism",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "take": "The shortened Christmas Eve session handed Wall Street one more gift: the Dow gained 432.69 points, or 0.86%, to close at 50,539.15, with the S&P 500 at 7,430.93 and the Nasdaq at 25,187.15. China confirmed the trade truce extension into July, and megacaps carried the tape."
-    },
-    {
-      "source": "Archyworldys (Reuters)",
-      "title": "Breadth carried the half-day: all 30 Dow stocks higher",
-      "url": "https://www.archyworldys.com/stocks-close-higher-shortened-christmas-eve-session/",
-      "take": "It was one of the most inclusive sessions of the year: every one of the Dow's 30 stocks and all 11 S&P 500 sectors finished green, and about nine of every ten S&P names closed higher. The holiday week ends with the Dow up 1.95% and the S&P 500 up 1.78%."
-    },
-    {
-      "source": "InvestingLive",
-      "title": "S&P back within 5% of its all-time high",
-      "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
-      "take": "Nine days after the correction scare, the S&P 500 is back within 5% of its record high. Generac led after Piper Sandler flagged a Department of Energy rule less restrictive than feared, and there was life in beaten-down casino stocks."
-    },
-    {
-      "source": "FinanceFeeds",
-      "title": "Trump says he'll sign the chip export bill",
-      "url": "https://financefeeds.com/dow-jones-today-market-closed-christmas/",
-      "take": "President Trump told reporters at Mar-a-Lago on Christmas Eve that he will sign the chip export bill, and chip stocks dipped to the day's lows on the news before winning back part of the loss. Markets are closed today and reopen Monday at 9:30 a.m. Eastern."
-    },
-    {
-      "source": "FinanceFeeds",
-      "title": "Santa rally math: an average 1.3% into early January",
-      "url": "https://financefeeds.com/dow-jones-today-market-closed-christmas/",
-      "take": "The seven-session Santa Claus window runs December 24 through January 5, and the Almanac average is a 1.3% S&P 500 gain, with 17 of those windows historically ending in a loss. The tendency, not a promise, plus light holiday volume, keeps the last four trading days of 2026 open until the bell."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7430.93,
-      "chg": "+0.71%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50539.15,
-      "chg": "+0.86%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 25187.15,
-      "chg": "+0.63%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.03,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "VIX",
-      "value": 14.82,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "Gold",
-      "value": 3646.7,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 49376.0,
-      "chg": "-0.03%"
-    }
-  ],
-  "podcasts": {
-    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ "label": "Friday, December 25, 2026 · the Christmas Day edition",
+ "updated": "2026-12-25T15:33:18+00:00",
+ "items": [
+  {
+   "source": "CNBC",
+   "title": "Wall Street ends Christmas Eve higher on trade optimism",
+   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "take": "The shortened Christmas Eve session handed Wall Street one more gift: the Dow gained 432.69 points, or 0.86%, to close at 50,539.15, with the S&P 500 at 7,430.93 and the Nasdaq at 25,187.15. China confirmed the trade truce extension into July, and megacaps carried the tape."
   },
-  "audio": "audio/read-daily/2026-12-25.mp3",
-  "audio_seconds": 74
+  {
+   "source": "Archyworldys (Reuters)",
+   "title": "Breadth carried the half-day: all 30 Dow stocks higher",
+   "url": "https://www.archyworldys.com/stocks-close-higher-shortened-christmas-eve-session/",
+   "take": "It was one of the most inclusive sessions of the year: every one of the Dow's 30 stocks and all 11 S&P 500 sectors finished green, and about nine of every ten S&P names closed higher. The holiday week ends with the Dow up 1.95% and the S&P 500 up 1.78%."
+  },
+  {
+   "source": "InvestingLive",
+   "title": "S&P back within 5% of its all-time high",
+   "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+   "take": "Nine days after the correction scare, the S&P 500 is back within 5% of its record high. Generac led after Piper Sandler flagged a Department of Energy rule less restrictive than feared, and there was life in beaten-down casino stocks."
+  },
+  {
+   "source": "FinanceFeeds",
+   "title": "Trump says he'll sign the chip export bill",
+   "url": "https://financefeeds.com/dow-jones-today-market-closed-christmas/",
+   "take": "President Trump told reporters at Mar-a-Lago on Christmas Eve that he will sign the chip export bill, and chip stocks dipped to the day's lows on the news before winning back part of the loss. Markets are closed today and reopen Monday at 9:30 a.m. Eastern."
+  },
+  {
+   "source": "FinanceFeeds",
+   "title": "Santa rally math: an average 1.3% into early January",
+   "url": "https://financefeeds.com/dow-jones-today-market-closed-christmas/",
+   "take": "The seven-session Santa Claus window runs December 24 through January 5, and the Almanac average is a 1.3% S&P 500 gain, with 17 of those windows historically ending in a loss. The tendency, not a promise, plus light holiday volume, keeps the last four trading days of 2026 open until the bell."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7430.93,
+   "chg": "+0.71%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50539.15,
+   "chg": "+0.86%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 25187.15,
+   "chg": "+0.63%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.03,
+   "chg": "+0.00%"
+  },
+  {
+   "name": "VIX",
+   "value": 14.82,
+   "chg": "+0.00%"
+  },
+  {
+   "name": "Gold",
+   "value": 3646.7,
+   "chg": "+0.00%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 49259.0,
+   "chg": "-0.31%"
+  }
+ ],
+ "podcasts": {
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ },
+ "audio": "audio/read-daily/2026-12-25.mp3",
+ "audio_seconds": 74
 }
