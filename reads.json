@@ -1,6 +1,6 @@
 {
  "label": "Thursday, December 24, 2026 · the Christmas Eve edition",
- "updated": "2026-12-24T20:53:05+00:00",
+ "updated": "2026-12-25T00:43:39+00:00",
  "items": [
   {
    "source": "Yahoo Finance",
@@ -62,12 +62,12 @@
   {
    "name": "Gold",
    "value": 3646.7,
-   "chg": "+0.78%"
+   "chg": "+0.00%"
   },
   {
    "name": "Bitcoin",
-   "value": 48357.0,
-   "chg": "+2.75%"
+   "value": 49241.0,
+   "chg": "+4.60%"
   }
  ],
  "podcasts": {
