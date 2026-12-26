@@ -1,78 +1,78 @@
 {
-  "label": "Saturday, December 26, 2026 · the weekend edition",
-  "updated": "2026-12-26T15:11:29+00:00",
-  "items": [
-    {
-      "source": "Reuters",
-      "title": "Trump to sign chip export controls; Beijing threatens retaliation",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "take": "President Trump told NBC News he plans to read the chip export bill and sign it into law soon, ending a week of hedging. The Export Controls Modernization Act passed Congress without a single dissenting vote, and Beijing answered on Christmas Day that it contradicts the Trump-Xi understandings and is weighing rare earth export curbs in response."
-    },
-    {
-      "source": "ABC News",
-      "title": "What the chip bill actually does: Blackwell barred, H200 covered",
-      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
-      "take": "The bill creates two tiers: restricted chips, including Nvidia's advanced Blackwell, which Commerce must deny licenses for in countries of concern, and covered chips like the older H200. Under the Constitution, Trump has ten days excluding Sundays to act, so a signature is likely early in the new year."
-    },
-    {
-      "source": "ChartMill",
-      "title": "The week ahead: Fed minutes Wednesday, China PMI Thursday",
-      "url": "https://www.chartmill.com/news/XRX/Chartmill-60244-santa-rally-trade-truce-trump-chip-export-bill",
-      "take": "Trading resumes Monday with four sessions left in 2026 and the Santa Claus window running through January 5. The main event is Wednesday at 2 p.m. Eastern, when the Fed publishes its December meeting minutes, followed by China's PMI figures Thursday, with New Year's Eve a full trading day."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Strategist warns the S&P 500 could fall 15% to its March low",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-could-fall-15-080000232.html",
-      "take": "While the market closes out 2026 with a holiday rally, Sanctuary Wealth's Mary Ann Bartels is looking back at March, warning the S&P 500 could test that month's low, which would mean a drop of about 15% from here. A useful reminder that the recovery has not removed the bear case."
-    },
-    {
-      "source": "Financial Frontier",
-      "title": "Tokyo slipped on the chip bill; Tokyo core CPI at 3.1%",
-      "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-25",
-      "take": "Japan and Shanghai traded through Christmas and both slipped: the Nikkei fell 0.61% to 60,245 as AI and semiconductor names like Advantest led sellers, with turnover the lowest of 2026. Tokyo's core CPI rose 3.1% from a year earlier in December, the fastest since mid-2025."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7430.93,
-      "chg": "+0.71%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50539.15,
-      "chg": "+0.86%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 25187.15,
-      "chg": "+0.63%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.03,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "VIX",
-      "value": 14.82,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "Gold",
-      "value": 3646.7,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 49304.0,
-      "chg": "-0.00%"
-    }
-  ],
-  "podcasts": {
-    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ "label": "Saturday, December 26, 2026 · the weekend edition",
+ "updated": "2026-12-26T17:54:41+00:00",
+ "items": [
+  {
+   "source": "Reuters",
+   "title": "Trump to sign chip export controls; Beijing threatens retaliation",
+   "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+   "take": "President Trump told NBC News he plans to read the chip export bill and sign it into law soon, ending a week of hedging. The Export Controls Modernization Act passed Congress without a single dissenting vote, and Beijing answered on Christmas Day that it contradicts the Trump-Xi understandings and is weighing rare earth export curbs in response."
   },
-  "audio": "audio/read-daily/2026-12-26.mp3",
-  "audio_seconds": 71
+  {
+   "source": "ABC News",
+   "title": "What the chip bill actually does: Blackwell barred, H200 covered",
+   "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+   "take": "The bill creates two tiers: restricted chips, including Nvidia's advanced Blackwell, which Commerce must deny licenses for in countries of concern, and covered chips like the older H200. Under the Constitution, Trump has ten days excluding Sundays to act, so a signature is likely early in the new year."
+  },
+  {
+   "source": "ChartMill",
+   "title": "The week ahead: Fed minutes Wednesday, China PMI Thursday",
+   "url": "https://www.chartmill.com/news/XRX/Chartmill-60244-santa-rally-trade-truce-trump-chip-export-bill",
+   "take": "Trading resumes Monday with four sessions left in 2026 and the Santa Claus window running through January 5. The main event is Wednesday at 2 p.m. Eastern, when the Fed publishes its December meeting minutes, followed by China's PMI figures Thursday, with New Year's Eve a full trading day."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Strategist warns the S&P 500 could fall 15% to its March low",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-could-fall-15-080000232.html",
+   "take": "While the market closes out 2026 with a holiday rally, Sanctuary Wealth's Mary Ann Bartels is looking back at March, warning the S&P 500 could test that month's low, which would mean a drop of about 15% from here. A useful reminder that the recovery has not removed the bear case."
+  },
+  {
+   "source": "Financial Frontier",
+   "title": "Tokyo slipped on the chip bill; Tokyo core CPI at 3.1%",
+   "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-25",
+   "take": "Japan and Shanghai traded through Christmas and both slipped: the Nikkei fell 0.61% to 60,245 as AI and semiconductor names like Advantest led sellers, with turnover the lowest of 2026. Tokyo's core CPI rose 3.1% from a year earlier in December, the fastest since mid-2025."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7430.93,
+   "chg": "+0.71%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50539.15,
+   "chg": "+0.86%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 25187.15,
+   "chg": "+0.63%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.03,
+   "chg": "+0.00%"
+  },
+  {
+   "name": "VIX",
+   "value": 14.82,
+   "chg": "+0.00%"
+  },
+  {
+   "name": "Gold",
+   "value": 3646.7,
+   "chg": "+0.00%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 49333.0,
+   "chg": "-0.09%"
+  }
+ ],
+ "podcasts": {
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ },
+ "audio": "audio/read-daily/2026-12-26.mp3",
+ "audio_seconds": 71
 }
