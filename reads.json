@@ -1,78 +1,78 @@
 {
- "label": "Friday, December 25, 2026 · the Christmas Day edition",
- "updated": "2026-12-26T14:54:59+00:00",
- "items": [
-  {
-   "source": "CNBC",
-   "title": "Wall Street ends Christmas Eve higher on trade optimism",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "take": "The shortened Christmas Eve session handed Wall Street one more gift: the Dow gained 432.69 points, or 0.86%, to close at 50,539.15, with the S&P 500 at 7,430.93 and the Nasdaq at 25,187.15. China confirmed the trade truce extension into July, and megacaps carried the tape."
+  "label": "Saturday, December 26, 2026 · the weekend edition",
+  "updated": "2026-12-26T15:11:29+00:00",
+  "items": [
+    {
+      "source": "Reuters",
+      "title": "Trump to sign chip export controls; Beijing threatens retaliation",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "take": "President Trump told NBC News he plans to read the chip export bill and sign it into law soon, ending a week of hedging. The Export Controls Modernization Act passed Congress without a single dissenting vote, and Beijing answered on Christmas Day that it contradicts the Trump-Xi understandings and is weighing rare earth export curbs in response."
+    },
+    {
+      "source": "ABC News",
+      "title": "What the chip bill actually does: Blackwell barred, H200 covered",
+      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+      "take": "The bill creates two tiers: restricted chips, including Nvidia's advanced Blackwell, which Commerce must deny licenses for in countries of concern, and covered chips like the older H200. Under the Constitution, Trump has ten days excluding Sundays to act, so a signature is likely early in the new year."
+    },
+    {
+      "source": "ChartMill",
+      "title": "The week ahead: Fed minutes Wednesday, China PMI Thursday",
+      "url": "https://www.chartmill.com/news/XRX/Chartmill-60244-santa-rally-trade-truce-trump-chip-export-bill",
+      "take": "Trading resumes Monday with four sessions left in 2026 and the Santa Claus window running through January 5. The main event is Wednesday at 2 p.m. Eastern, when the Fed publishes its December meeting minutes, followed by China's PMI figures Thursday, with New Year's Eve a full trading day."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "Strategist warns the S&P 500 could fall 15% to its March low",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-could-fall-15-080000232.html",
+      "take": "While the market closes out 2026 with a holiday rally, Sanctuary Wealth's Mary Ann Bartels is looking back at March, warning the S&P 500 could test that month's low, which would mean a drop of about 15% from here. A useful reminder that the recovery has not removed the bear case."
+    },
+    {
+      "source": "Financial Frontier",
+      "title": "Tokyo slipped on the chip bill; Tokyo core CPI at 3.1%",
+      "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-25",
+      "take": "Japan and Shanghai traded through Christmas and both slipped: the Nikkei fell 0.61% to 60,245 as AI and semiconductor names like Advantest led sellers, with turnover the lowest of 2026. Tokyo's core CPI rose 3.1% from a year earlier in December, the fastest since mid-2025."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 7430.93,
+      "chg": "+0.71%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 50539.15,
+      "chg": "+0.86%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 25187.15,
+      "chg": "+0.63%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 5.03,
+      "chg": "+0.00%"
+    },
+    {
+      "name": "VIX",
+      "value": 14.82,
+      "chg": "+0.00%"
+    },
+    {
+      "name": "Gold",
+      "value": 3646.7,
+      "chg": "+0.00%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 49304.0,
+      "chg": "-0.00%"
+    }
+  ],
+  "podcasts": {
+    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
   },
-  {
-   "source": "Archyworldys (Reuters)",
-   "title": "Breadth carried the half-day: all 30 Dow stocks higher",
-   "url": "https://www.archyworldys.com/stocks-close-higher-shortened-christmas-eve-session/",
-   "take": "It was one of the most inclusive sessions of the year: every one of the Dow's 30 stocks and all 11 S&P 500 sectors finished green, and about nine of every ten S&P names closed higher. The holiday week ends with the Dow up 1.95% and the S&P 500 up 1.78%."
-  },
-  {
-   "source": "InvestingLive",
-   "title": "S&P back within 5% of its all-time high",
-   "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
-   "take": "Nine days after the correction scare, the S&P 500 is back within 5% of its record high. Generac led after Piper Sandler flagged a Department of Energy rule less restrictive than feared, and there was life in beaten-down casino stocks."
-  },
-  {
-   "source": "FinanceFeeds",
-   "title": "Trump says he'll sign the chip export bill",
-   "url": "https://financefeeds.com/dow-jones-today-market-closed-christmas/",
-   "take": "President Trump told reporters at Mar-a-Lago on Christmas Eve that he will sign the chip export bill, and chip stocks dipped to the day's lows on the news before winning back part of the loss. Markets are closed today and reopen Monday at 9:30 a.m. Eastern."
-  },
-  {
-   "source": "FinanceFeeds",
-   "title": "Santa rally math: an average 1.3% into early January",
-   "url": "https://financefeeds.com/dow-jones-today-market-closed-christmas/",
-   "take": "The seven-session Santa Claus window runs December 24 through January 5, and the Almanac average is a 1.3% S&P 500 gain, with 17 of those windows historically ending in a loss. The tendency, not a promise, plus light holiday volume, keeps the last four trading days of 2026 open until the bell."
-  }
- ],
- "tape": [
-  {
-   "name": "S&P 500",
-   "value": 7430.93,
-   "chg": "+0.71%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 50539.15,
-   "chg": "+0.86%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 25187.15,
-   "chg": "+0.63%"
-  },
-  {
-   "name": "10-Yr",
-   "value": 5.03,
-   "chg": "+0.00%"
-  },
-  {
-   "name": "VIX",
-   "value": 14.82,
-   "chg": "+0.00%"
-  },
-  {
-   "name": "Gold",
-   "value": 3646.7,
-   "chg": "+0.00%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": 49355.0,
-   "chg": "-0.28%"
-  }
- ],
- "podcasts": {
-  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
- },
- "audio": "audio/read-daily/2026-12-25.mp3",
- "audio_seconds": 74
+  "audio": "audio/read-daily/2026-12-26.mp3",
+  "audio_seconds": 71
 }
