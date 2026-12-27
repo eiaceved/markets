@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:18:00+00:00",
+  "updated": "2026-12-27T15:10:00+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -59,19 +59,14 @@
   ],
   "latest": [
     {
-      "show": "Bloomberg Surveillance",
-      "title": "Bloomberg Surveillance TV: December 24th, 2026 (Cameron Dawson, Dan Skelly, Sarah Hunt)",
-      "url": "https://podcasts.apple.com/us/podcast/bloomberg-surveillance-tv-december-24th-2026/id296237493?i=1000809262353"
-    },
-    {
       "show": "WSJ What's News",
-      "title": "Trump Is Weighing Strikes on Cuba (Edition for Dec. 24)",
-      "url": "https://podcasts.apple.com/us/podcast/trump-is-weighing-strikes-on-cuba/id152016440?i=1000809263130"
+      "title": "The Stock Market Winners and Losers of 2026 (Take On the Week)",
+      "url": "https://podcasts.apple.com/us/podcast/the-stock-market-winners-and-losers-of-2026/id152016440?i=1000809605697"
     },
     {
-      "show": "Morgan Stanley Thoughts on the Market",
-      "title": "Special Encore: 2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle (Dec. 24)",
-      "url": "https://podcasts.apple.com/us/podcast/special-encore-2027-global-outlook-the-case-for/id1466686717?i=1000809248253"
+      "show": "Bloomberg Surveillance",
+      "title": "Bloomberg Surveillance TV: December 24th, 2026",
+      "url": "https://podcasts.apple.com/us/podcast/bloomberg-surveillance-tv-december-24th-2026/id296237493?i=1000809262353"
     }
   ],
   "wsj": {

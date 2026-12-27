@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
  "label": "Saturday, December 26, 2026 · the weekend edition",
  "updated": "2026-12-27T15:11:44+00:00",
  "items": [
@@ -75,4 +76,82 @@
  },
  "audio": "audio/read-daily/2026-12-26.mp3",
  "audio_seconds": 71
+=======
+  "label": "Sunday, December 27, 2026 · the weekend edition",
+  "updated": "2026-12-27T15:10:00+00:00",
+  "items": [
+    {
+      "source": "Yahoo Finance (24/7 Wall St.)",
+      "title": "Trump won't veto the chip bill; China warns of economic 'chaos'",
+      "url": "https://finance.yahoo.com/technology/ai/articles/trump-won-t-veto-congress-150655889.html",
+      "take": "President Trump's own words, to NBC: \"it's a bill that can cause lots of problems but I'm going to sign it.\" Beijing's answer centers on rare earths: the IEA says China controls 91% of global magnet rare earth refining, and full restrictions could put $6.5 trillion of annual economic activity outside China at risk."
+    },
+    {
+      "source": "Chip Dispatch",
+      "title": "What's at stake for Nvidia: $11.05 billion in China revenue",
+      "url": "https://chipdispatch.com/articles/chip-export-law-heads-to-trump-s-signature-as-china-threatens-chaos",
+      "take": "The House passed the Export Controls Modernization Act 331-0, making a veto override near-certain, and the signing clock runs to about January 1. Nvidia booked $11.05 billion in China revenue last quarter out of $115.84 billion total, and its guidance already assumes no China data center compute revenue."
+    },
+    {
+      "source": "ChartMill",
+      "title": "The date nobody's watching: China's rare earth pause ends Jan 10",
+      "url": "https://www.chartmill.com/news/XRX/Chartmill-60244-santa-rally-trade-truce-trump-chip-export-bill",
+      "take": "China's pause on its widest rare earth controls was set to end January 10, and the truce statement didn't say whether it extends, so the retaliation risk has a date attached. American rare earth miners like MP Materials have been in demand all week on exactly that expectation."
+    },
+    {
+      "source": "Financialmarkets.com",
+      "title": "The week ahead: Fed minutes Wednesday, auctions Monday",
+      "url": "https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-dec-27-2026",
+      "take": "Trading resumes Monday with the goods trade balance at 8:30 a.m. Eastern and heavy Treasury supply: $69 billion in 2-year notes and $70 billion in 5-year notes, with yields near 5% making demand worth watching. The Fed's December minutes land Wednesday at 2 p.m., China's PMI Thursday, and Thursday December 31 is a full session before the January 1 holiday."
+    },
+    {
+      "source": "The Vito Report",
+      "title": "The week that was: every sector up, VIX near 15",
+      "url": "https://thevitoreport.substack.com/p/last-week-in-review-12262026",
+      "take": "The holiday week put all eleven S&P 500 sectors in the green, led by energy and communication services, with the S&P up 1.78%, the Dow 1.95% and the Nasdaq 1.20%. With the VIX near 15 and breadth broad, the tape enters the final four days of 2026 from a position of strength."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 7430.93,
+      "chg": "+0.71%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 50539.15,
+      "chg": "+0.86%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 25187.15,
+      "chg": "+0.63%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 5.03,
+      "chg": "+0.00%"
+    },
+    {
+      "name": "VIX",
+      "value": 14.82,
+      "chg": "+0.00%"
+    },
+    {
+      "name": "Gold",
+      "value": 3651.5,
+      "chg": "+0.13%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 49765.0,
+      "chg": "+0.92%"
+    }
+  ],
+  "podcasts": {
+    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+  },
+  "audio": "audio/read-daily/2026-12-27.mp3",
+  "audio_seconds": 83
+>>>>>>> 24f5406 (Read Daily: 2026-12-27)
 }
