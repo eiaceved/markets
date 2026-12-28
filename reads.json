@@ -1,6 +1,6 @@
 {
  "label": "Sunday, December 27, 2026 · the weekend edition",
- "updated": "2026-12-27T20:50:01+00:00",
+ "updated": "2026-12-28T00:39:50+00:00",
  "items": [
   {
    "source": "Yahoo Finance (24/7 Wall St.)",
@@ -61,13 +61,13 @@
   },
   {
    "name": "Gold",
-   "value": 3651.5,
-   "chg": "+0.13%"
+   "value": 3635.0,
+   "chg": "-0.32%"
   },
   {
    "name": "Bitcoin",
-   "value": 49922.0,
-   "chg": "+1.06%"
+   "value": 49159.0,
+   "chg": "-0.42%"
   }
  ],
  "podcasts": {
