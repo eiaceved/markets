@@ -1,78 +1,78 @@
 {
- "label": "Sunday, December 27, 2026 · the weekend edition",
- "updated": "2026-12-28T14:59:51+00:00",
- "items": [
-  {
-   "source": "Yahoo Finance (24/7 Wall St.)",
-   "title": "Trump won't veto the chip bill; China warns of economic 'chaos'",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-won-t-veto-congress-150655889.html",
-   "take": "President Trump's own words, to NBC: \"it's a bill that can cause lots of problems but I'm going to sign it.\" Beijing's answer centers on rare earths: the IEA says China controls 91% of global magnet rare earth refining, and full restrictions could put $6.5 trillion of annual economic activity outside China at risk."
+  "label": "Monday, December 28, 2026 · the reopening edition",
+  "updated": "2026-12-28T15:07:22+00:00",
+  "items": [
+    {
+      "source": "Reuters",
+      "title": "Wall Street set for a lower open on the chip bill and Cuba strikes",
+      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "take": "Futures point lower Monday as the chip-curbs bill revives AI-trade worries and Washington's strikes on military targets in Havana raise geopolitical tension. Rare-earth miners advanced before the bell: MP Materials up 4%, Critical Metals 13.6%, USA Rare Earth 8.5%."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "Trump won't sign the chip bill; it becomes law without him",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+      "take": "On Truth Social Trump called the Export Controls Modernization Act \"bad and dangerous\" but said he'll let it become law without his signature, which happens automatically in 10 days. Rare earth stocks jumped 5% to 12% overnight while Nvidia, Micron and Broadcom slipped."
+    },
+    {
+      "source": "Fortune",
+      "title": "Asian chip stocks slide; Beijing may call the bill a truce breach",
+      "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+      "take": "Chip stocks slid across Asia as the bill moved toward law. The tension: the US-China truce, extended through July 10, includes a pledge from Beijing not to expand rare earth controls, and it could view the bill as a breach of exactly that."
+    },
+    {
+      "source": "Seeking Alpha",
+      "title": "The Santa rally reclaimed the 200-day; the week decides if it sticks",
+      "url": "https://seekingalpha.com/article/4980480-santa-rally-reclaims-200-day",
+      "take": "The S&P 500 is back above its 200-day average around 7,391 after the rally, but a full session above it with strong breadth is what would confirm. The positioning advice: trim winners and rebalance Monday, keep some cash until the breakout proves itself."
+    },
+    {
+      "source": "HeyTheo",
+      "title": "The year so far: S&P up 8.6%, and a huge spread underneath",
+      "url": "https://askheytheo.substack.com/p/the-santa-claus-rally-has-lost-3",
+      "take": "With four sessions left the S&P is up about 8.6% for 2026, but the spread is enormous: Moderna is up more than 700% this year while FIS is down about 63%, so the AI trade mattered far more than owning the index. One warning from history: the Santa rally has lost three years in a row."
+    }
+  ],
+  "tape": [
+    {
+      "name": "S&P 500",
+      "value": 7392.39,
+      "chg": "-0.52%"
+    },
+    {
+      "name": "Dow 30",
+      "value": 50359.91,
+      "chg": "-0.35%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 24975.76,
+      "chg": "-0.84%"
+    },
+    {
+      "name": "10-Yr",
+      "value": 5.03,
+      "chg": "+0.00%"
+    },
+    {
+      "name": "VIX",
+      "value": 16.77,
+      "chg": "+13.16%"
+    },
+    {
+      "name": "Gold",
+      "value": 3599.3,
+      "chg": "-1.30%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": 48596.0,
+      "chg": "-2.38%"
+    }
+  ],
+  "podcasts": {
+    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
   },
-  {
-   "source": "Chip Dispatch",
-   "title": "What's at stake for Nvidia: $11.05 billion in China revenue",
-   "url": "https://chipdispatch.com/articles/chip-export-law-heads-to-trump-s-signature-as-china-threatens-chaos",
-   "take": "The House passed the Export Controls Modernization Act 331-0, making a veto override near-certain, and the signing clock runs to about January 1. Nvidia booked $11.05 billion in China revenue last quarter out of $115.84 billion total, and its guidance already assumes no China data center compute revenue."
-  },
-  {
-   "source": "ChartMill",
-   "title": "The date nobody's watching: China's rare earth pause ends Jan 10",
-   "url": "https://www.chartmill.com/news/XRX/Chartmill-60244-santa-rally-trade-truce-trump-chip-export-bill",
-   "take": "China's pause on its widest rare earth controls was set to end January 10, and the truce statement didn't say whether it extends, so the retaliation risk has a date attached. American rare earth miners like MP Materials have been in demand all week on exactly that expectation."
-  },
-  {
-   "source": "Financialmarkets.com",
-   "title": "The week ahead: Fed minutes Wednesday, auctions Monday",
-   "url": "https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-dec-27-2026",
-   "take": "Trading resumes Monday with the goods trade balance at 8:30 a.m. Eastern and heavy Treasury supply: $69 billion in 2-year notes and $70 billion in 5-year notes, with yields near 5% making demand worth watching. The Fed's December minutes land Wednesday at 2 p.m., China's PMI Thursday, and Thursday December 31 is a full session before the January 1 holiday."
-  },
-  {
-   "source": "The Vito Report",
-   "title": "The week that was: every sector up, VIX near 15",
-   "url": "https://thevitoreport.substack.com/p/last-week-in-review-12262026",
-   "take": "The holiday week put all eleven S&P 500 sectors in the green, led by energy and communication services, with the S&P up 1.78%, the Dow 1.95% and the Nasdaq 1.20%. With the VIX near 15 and breadth broad, the tape enters the final four days of 2026 from a position of strength."
-  }
- ],
- "tape": [
-  {
-   "name": "S&P 500",
-   "value": 7391.65,
-   "chg": "-0.53%"
-  },
-  {
-   "name": "Dow 30",
-   "value": 50366.79,
-   "chg": "-0.34%"
-  },
-  {
-   "name": "Nasdaq",
-   "value": 24967.65,
-   "chg": "-0.87%"
-  },
-  {
-   "name": "10-Yr",
-   "value": 5.02,
-   "chg": "-0.24%"
-  },
-  {
-   "name": "VIX",
-   "value": 17.02,
-   "chg": "+14.84%"
-  },
-  {
-   "name": "Gold",
-   "value": 3598.1,
-   "chg": "-1.33%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": 48429.0,
-   "chg": "-2.78%"
-  }
- ],
- "podcasts": {
-  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
- },
- "audio": "audio/read-daily/2026-12-27.mp3",
- "audio_seconds": 83
+  "audio": "audio/read-daily/2026-12-28.mp3",
+  "audio_seconds": 83
 }
