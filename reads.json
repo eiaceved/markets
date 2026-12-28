@@ -1,78 +1,78 @@
 {
-  "label": "Monday, December 28, 2026 · the reopening edition",
-  "updated": "2026-12-28T15:07:22+00:00",
-  "items": [
-    {
-      "source": "Reuters",
-      "title": "Wall Street set for a lower open on the chip bill and Cuba strikes",
-      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "take": "Futures point lower Monday as the chip-curbs bill revives AI-trade worries and Washington's strikes on military targets in Havana raise geopolitical tension. Rare-earth miners advanced before the bell: MP Materials up 4%, Critical Metals 13.6%, USA Rare Earth 8.5%."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "Trump won't sign the chip bill; it becomes law without him",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
-      "take": "On Truth Social Trump called the Export Controls Modernization Act \"bad and dangerous\" but said he'll let it become law without his signature, which happens automatically in 10 days. Rare earth stocks jumped 5% to 12% overnight while Nvidia, Micron and Broadcom slipped."
-    },
-    {
-      "source": "Fortune",
-      "title": "Asian chip stocks slide; Beijing may call the bill a truce breach",
-      "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
-      "take": "Chip stocks slid across Asia as the bill moved toward law. The tension: the US-China truce, extended through July 10, includes a pledge from Beijing not to expand rare earth controls, and it could view the bill as a breach of exactly that."
-    },
-    {
-      "source": "Seeking Alpha",
-      "title": "The Santa rally reclaimed the 200-day; the week decides if it sticks",
-      "url": "https://seekingalpha.com/article/4980480-santa-rally-reclaims-200-day",
-      "take": "The S&P 500 is back above its 200-day average around 7,391 after the rally, but a full session above it with strong breadth is what would confirm. The positioning advice: trim winners and rebalance Monday, keep some cash until the breakout proves itself."
-    },
-    {
-      "source": "HeyTheo",
-      "title": "The year so far: S&P up 8.6%, and a huge spread underneath",
-      "url": "https://askheytheo.substack.com/p/the-santa-claus-rally-has-lost-3",
-      "take": "With four sessions left the S&P is up about 8.6% for 2026, but the spread is enormous: Moderna is up more than 700% this year while FIS is down about 63%, so the AI trade mattered far more than owning the index. One warning from history: the Santa rally has lost three years in a row."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7392.39,
-      "chg": "-0.52%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50359.91,
-      "chg": "-0.35%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24975.76,
-      "chg": "-0.84%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.03,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "VIX",
-      "value": 16.77,
-      "chg": "+13.16%"
-    },
-    {
-      "name": "Gold",
-      "value": 3599.3,
-      "chg": "-1.30%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 48596.0,
-      "chg": "-2.38%"
-    }
-  ],
-  "podcasts": {
-    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ "label": "Monday, December 28, 2026 · the reopening edition",
+ "updated": "2026-12-28T18:22:28+00:00",
+ "items": [
+  {
+   "source": "Reuters",
+   "title": "Wall Street set for a lower open on the chip bill and Cuba strikes",
+   "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+   "take": "Futures point lower Monday as the chip-curbs bill revives AI-trade worries and Washington's strikes on military targets in Havana raise geopolitical tension. Rare-earth miners advanced before the bell: MP Materials up 4%, Critical Metals 13.6%, USA Rare Earth 8.5%."
   },
-  "audio": "audio/read-daily/2026-12-28.mp3",
-  "audio_seconds": 83
+  {
+   "source": "Yahoo Finance",
+   "title": "Trump won't sign the chip bill; it becomes law without him",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+   "take": "On Truth Social Trump called the Export Controls Modernization Act \"bad and dangerous\" but said he'll let it become law without his signature, which happens automatically in 10 days. Rare earth stocks jumped 5% to 12% overnight while Nvidia, Micron and Broadcom slipped."
+  },
+  {
+   "source": "Fortune",
+   "title": "Asian chip stocks slide; Beijing may call the bill a truce breach",
+   "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+   "take": "Chip stocks slid across Asia as the bill moved toward law. The tension: the US-China truce, extended through July 10, includes a pledge from Beijing not to expand rare earth controls, and it could view the bill as a breach of exactly that."
+  },
+  {
+   "source": "Seeking Alpha",
+   "title": "The Santa rally reclaimed the 200-day; the week decides if it sticks",
+   "url": "https://seekingalpha.com/article/4980480-santa-rally-reclaims-200-day",
+   "take": "The S&P 500 is back above its 200-day average around 7,391 after the rally, but a full session above it with strong breadth is what would confirm. The positioning advice: trim winners and rebalance Monday, keep some cash until the breakout proves itself."
+  },
+  {
+   "source": "HeyTheo",
+   "title": "The year so far: S&P up 8.6%, and a huge spread underneath",
+   "url": "https://askheytheo.substack.com/p/the-santa-claus-rally-has-lost-3",
+   "take": "With four sessions left the S&P is up about 8.6% for 2026, but the spread is enormous: Moderna is up more than 700% this year while FIS is down about 63%, so the AI trade mattered far more than owning the index. One warning from history: the Santa rally has lost three years in a row."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7405.49,
+   "chg": "-0.34%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50491.13,
+   "chg": "-0.10%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 25016.33,
+   "chg": "-0.68%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.05,
+   "chg": "+0.36%"
+  },
+  {
+   "name": "VIX",
+   "value": 15.85,
+   "chg": "+6.95%"
+  },
+  {
+   "name": "Gold",
+   "value": 3602.1,
+   "chg": "-1.22%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 48539.0,
+   "chg": "-3.38%"
+  }
+ ],
+ "podcasts": {
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ },
+ "audio": "audio/read-daily/2026-12-28.mp3",
+ "audio_seconds": 83
 }
