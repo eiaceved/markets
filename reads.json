@@ -1,6 +1,6 @@
 {
  "label": "Monday, December 28, 2026 · the reopening edition",
- "updated": "2026-12-28T21:01:59+00:00",
+ "updated": "2026-12-29T00:42:48+00:00",
  "items": [
   {
    "source": "Reuters",
@@ -41,7 +41,7 @@
   },
   {
    "name": "Dow 30",
-   "value": 50482.18,
+   "value": 50481.92,
    "chg": "-0.11%"
   },
   {
@@ -56,18 +56,18 @@
   },
   {
    "name": "VIX",
-   "value": 15.64,
-   "chg": "+5.53%"
+   "value": 15.43,
+   "chg": "+4.12%"
   },
   {
    "name": "Gold",
-   "value": 3604.9,
-   "chg": "-1.15%"
+   "value": 3611.0,
+   "chg": "+0.22%"
   },
   {
    "name": "Bitcoin",
-   "value": 48615.0,
-   "chg": "-2.34%"
+   "value": 49010.0,
+   "chg": "-0.17%"
   }
  ],
  "podcasts": {
