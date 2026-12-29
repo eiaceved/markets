@@ -1,6 +1,6 @@
 {
  "label": "Tuesday, December 29, 2026 · the shrug edition",
- "updated": "2026-12-29T18:38:46+00:00",
+ "updated": "2026-12-29T21:12:51+00:00",
  "items": [
   {
    "source": "Reuters",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7379.78,
-   "chg": "-0.53%"
+   "value": 7393.4,
+   "chg": "-0.34%"
   },
   {
    "name": "Dow 30",
-   "value": 50367.21,
-   "chg": "-0.23%"
+   "value": 50455.94,
+   "chg": "-0.05%"
   },
   {
    "name": "Nasdaq",
-   "value": 24910.85,
-   "chg": "-0.72%"
+   "value": 24936.33,
+   "chg": "-0.61%"
   },
   {
    "name": "10-Yr",
-   "value": 5.07,
-   "chg": "+0.68%"
+   "value": 5.06,
+   "chg": "+0.56%"
   },
   {
    "name": "VIX",
-   "value": 15.82,
-   "chg": "+2.53%"
+   "value": 15.53,
+   "chg": "+0.65%"
   },
   {
    "name": "Gold",
-   "value": 3563.9,
-   "chg": "-1.09%"
+   "value": 3555.1,
+   "chg": "-1.33%"
   },
   {
    "name": "Bitcoin",
-   "value": 47803.0,
-   "chg": "-1.46%"
+   "value": 48044.0,
+   "chg": "-1.27%"
   }
  ],
  "podcasts": {
