@@ -1,78 +1,78 @@
 {
-  "label": "Tuesday, December 29, 2026 · the shrug edition",
-  "updated": "2026-12-29T15:16:00+00:00",
-  "items": [
-    {
-      "source": "Reuters",
-      "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
-      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "take": "The S&P fell just 0.16% to 7,418.97 after opening down 0.7%, the Dow slipped 0.11% to 50,481.92 and the Nasdaq lost 0.38% as the Cuba strike and chip curbs soured the mood. Volume was the season's thinnest, 14.76 billion shares against a 20-day average of 18.75 billion."
-    },
-    {
-      "source": "ChartMill",
-      "title": "The chip index the law targets actually rose, and the 200-day held",
-      "url": "https://www.chartmill.com/news/HSY/Chartmill-60305-stock-market-today-cuba-strike-china-chip-bill-coinbase-hack-2026-12-28",
-      "take": "The Philadelphia Semiconductor Index closed UP 0.84% after an early 1.8% plunge, led by the equipment makers the law targets: Lam Research +3.8%, Teradyne +3.5%, KLA +2.3%. The S&P dipped below its 200-day average early and closed back above it."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "The Cuba strike rearranged whole corners of the market",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-      "take": "The FAA banned US airlines from Cuban airspace until 2pm ET and American canceled its Cuba flights; cruise lines and airlines led the losers while weapons makers gained. Oil was the quiet winner, with Brent rising to about $88 on shipping-route risk."
-    },
-    {
-      "source": "Reuters",
-      "title": "Global stocks edge higher Tuesday, shrugging off the strike",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
-      "take": "World stocks recovered Tuesday as markets treated the Cuba strike as a one-off if diplomacy holds. The dollar's 8% gain for 2026 is the year's quiet story, and money markets now price at least two more Fed hikes next year."
-    },
-    {
-      "source": "Swingfolio",
-      "title": "Lousy auctions and the year's last note sale today",
-      "url": "https://swingfolio.com/daily/us/2026-12-28/afternoon",
-      "take": "Both Monday's Treasury auctions went poorly, the $69B 2-year and $70B 5-year, keeping yields near 5% in thin holiday demand. Today at 1pm ET comes the year's final note sale, $44B of 7-year notes, with Fed minutes landing Wednesday."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7404.76,
-      "chg": "-0.19%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50448.11,
-      "chg": "-0.07%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 25062.19,
-      "chg": "-0.11%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.06,
-      "chg": "+0.56%"
-    },
-    {
-      "name": "VIX",
-      "value": 15.56,
-      "chg": "+0.84%"
-    },
-    {
-      "name": "Gold",
-      "value": 3589.4,
-      "chg": "-0.38%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 48200.0,
-      "chg": "-0.66%"
-    }
-  ],
-  "podcasts": {
-    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ "label": "Tuesday, December 29, 2026 · the shrug edition",
+ "updated": "2026-12-29T15:45:23+00:00",
+ "items": [
+  {
+   "source": "Reuters",
+   "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+   "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+   "take": "The S&P fell just 0.16% to 7,418.97 after opening down 0.7%, the Dow slipped 0.11% to 50,481.92 and the Nasdaq lost 0.38% as the Cuba strike and chip curbs soured the mood. Volume was the season's thinnest, 14.76 billion shares against a 20-day average of 18.75 billion."
   },
-  "audio": "audio/read-daily/2026-12-29.mp3",
-  "audio_seconds": 84
+  {
+   "source": "ChartMill",
+   "title": "The chip index the law targets actually rose, and the 200-day held",
+   "url": "https://www.chartmill.com/news/HSY/Chartmill-60305-stock-market-today-cuba-strike-china-chip-bill-coinbase-hack-2026-12-28",
+   "take": "The Philadelphia Semiconductor Index closed UP 0.84% after an early 1.8% plunge, led by the equipment makers the law targets: Lam Research +3.8%, Teradyne +3.5%, KLA +2.3%. The S&P dipped below its 200-day average early and closed back above it."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "The Cuba strike rearranged whole corners of the market",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "take": "The FAA banned US airlines from Cuban airspace until 2pm ET and American canceled its Cuba flights; cruise lines and airlines led the losers while weapons makers gained. Oil was the quiet winner, with Brent rising to about $88 on shipping-route risk."
+  },
+  {
+   "source": "Reuters",
+   "title": "Global stocks edge higher Tuesday, shrugging off the strike",
+   "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+   "take": "World stocks recovered Tuesday as markets treated the Cuba strike as a one-off if diplomacy holds. The dollar's 8% gain for 2026 is the year's quiet story, and money markets now price at least two more Fed hikes next year."
+  },
+  {
+   "source": "Swingfolio",
+   "title": "Lousy auctions and the year's last note sale today",
+   "url": "https://swingfolio.com/daily/us/2026-12-28/afternoon",
+   "take": "Both Monday's Treasury auctions went poorly, the $69B 2-year and $70B 5-year, keeping yields near 5% in thin holiday demand. Today at 1pm ET comes the year's final note sale, $44B of 7-year notes, with Fed minutes landing Wednesday."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7403.24,
+   "chg": "-0.21%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50433.98,
+   "chg": "-0.09%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 25075.26,
+   "chg": "-0.06%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.06,
+   "chg": "+0.48%"
+  },
+  {
+   "name": "VIX",
+   "value": 15.58,
+   "chg": "+0.97%"
+  },
+  {
+   "name": "Gold",
+   "value": 3575.0,
+   "chg": "-0.78%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 48217.0,
+   "chg": "-0.86%"
+  }
+ ],
+ "podcasts": {
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ },
+ "audio": "audio/read-daily/2026-12-29.mp3",
+ "audio_seconds": 84
 }
