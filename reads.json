@@ -1,6 +1,6 @@
 {
  "label": "Wednesday, December 30, 2026 · the minutes edition",
- "updated": "2026-12-30T15:43:33+00:00",
+ "updated": "2026-12-30T18:30:25+00:00",
  "items": [
   {
    "source": "CNBC",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7365.52,
-   "chg": "-0.38%"
+   "value": 7329.11,
+   "chg": "-0.87%"
   },
   {
    "name": "Dow 30",
-   "value": 50227.24,
-   "chg": "-0.45%"
+   "value": 50020.52,
+   "chg": "-0.86%"
   },
   {
    "name": "Nasdaq",
-   "value": 24819.95,
-   "chg": "-0.47%"
+   "value": 24687.42,
+   "chg": "-1.00%"
   },
   {
    "name": "10-Yr",
-   "value": 5.07,
-   "chg": "+0.08%"
+   "value": 5.06,
+   "chg": "-0.08%"
   },
   {
    "name": "VIX",
-   "value": 15.52,
-   "chg": "-0.19%"
+   "value": 16.96,
+   "chg": "+9.07%"
   },
   {
    "name": "Gold",
-   "value": 3554.2,
-   "chg": "-0.28%"
+   "value": 3528.6,
+   "chg": "-1.00%"
   },
   {
    "name": "Bitcoin",
-   "value": 48843.0,
-   "chg": "+1.29%"
+   "value": 48406.0,
+   "chg": "+1.22%"
   }
  ],
  "podcasts": {
