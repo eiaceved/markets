@@ -1,78 +1,78 @@
 {
-  "label": "Wednesday, December 30, 2026 \u00b7 the minutes edition",
-  "updated": "2026-12-30T15:15:06+00:00",
-  "items": [
-    {
-      "source": "CNBC",
-      "title": "Fed minutes at 2, and the 10-year won't quit",
-      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "take": "Wall Street is trading on a clock today: futures barely moved and everyone waits for the 2pm release of the Fed's December minutes. The 10-year topped 5.06 percent Tuesday, its ninth straight climb, and traders put the odds of another quarter-point hike in January at 85 percent."
-    },
-    {
-      "source": "TheStreet",
-      "title": "An unusual death cross, and the chips bounce back",
-      "url": "https://pro.thestreet.com/stock-market-today/the-us-day-ahead-the-fomc-minutes-headline-another-light-day",
-      "take": "The S&P printed its first death cross since April 2025 on Tuesday, and the odd part is what it hasn't done: trigger the usual selloff. Semis bounced premarket after Tuesday's 4.5 percent Micron slide, with Broadcom, Lam Research and AMD all up around 1 percent."
-    },
-    {
-      "source": "Bloomberg",
-      "title": "A hacker walked off with Gemini's code",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-      "take": "Google disclosed a Christmas intrusion into a cloud-testing environment that stole code for its Gemini 4 Hydrogen and Carbon models, one of the first known attacks of its kind on a major AI developer. Cybersecurity stocks climbed again this morning, CIBR up nearly 4 percent, while Alphabet slid 1.6 percent Tuesday."
-    },
-    {
-      "source": "24/7 Wall St.",
-      "title": "Small caps get the squeeze test",
-      "url": "https://247wallst.com/investing/2026/12/30/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning/",
-      "take": "With the 10-year at 5 percent and November PCE hotter than forecast, small caps are the margin of the trade: IWM is down 3 percent over the past month against SPY's 1.1 percent gain. Floating-rate borrowers feel this first, and the tape decides who survives the squeeze."
-    },
-    {
-      "source": "TheStreet",
-      "title": "Oil slides on a surprise stockpile build",
-      "url": "https://pro.thestreet.com/stock-market-today/the-us-day-ahead-the-fomc-minutes-headline-another-light-day",
-      "take": "Crude is down about 2.6 percent this morning after a private survey showed an unexpected jump in U.S. stockpiles, unwinding part of the Cuba-strike bid that pushed Brent near 88. Energy was the year's best trade at plus 40 percent, and this is the first test of that bid."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7391.38,
-      "chg": "-0.03%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 50387.64,
-      "chg": "-0.14%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24941.7,
-      "chg": "+0.02%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.06,
-      "chg": "-0.04%"
-    },
-    {
-      "name": "VIX",
-      "value": 15.46,
-      "chg": "-0.58%"
-    },
-    {
-      "name": "Gold",
-      "value": 3566.4,
-      "chg": "+0.06%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 48962.0,
-      "chg": "+1.64%"
-    }
-  ],
-  "podcasts": {
-    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ "label": "Wednesday, December 30, 2026 · the minutes edition",
+ "updated": "2026-12-30T15:43:33+00:00",
+ "items": [
+  {
+   "source": "CNBC",
+   "title": "Fed minutes at 2, and the 10-year won't quit",
+   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "take": "Wall Street is trading on a clock today: futures barely moved and everyone waits for the 2pm release of the Fed's December minutes. The 10-year topped 5.06 percent Tuesday, its ninth straight climb, and traders put the odds of another quarter-point hike in January at 85 percent."
   },
-  "audio": "audio/read-daily/2026-12-30.mp3",
-  "audio_seconds": 77
+  {
+   "source": "TheStreet",
+   "title": "An unusual death cross, and the chips bounce back",
+   "url": "https://pro.thestreet.com/stock-market-today/the-us-day-ahead-the-fomc-minutes-headline-another-light-day",
+   "take": "The S&P printed its first death cross since April 2025 on Tuesday, and the odd part is what it hasn't done: trigger the usual selloff. Semis bounced premarket after Tuesday's 4.5 percent Micron slide, with Broadcom, Lam Research and AMD all up around 1 percent."
+  },
+  {
+   "source": "Bloomberg",
+   "title": "A hacker walked off with Gemini's code",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+   "take": "Google disclosed a Christmas intrusion into a cloud-testing environment that stole code for its Gemini 4 Hydrogen and Carbon models, one of the first known attacks of its kind on a major AI developer. Cybersecurity stocks climbed again this morning, CIBR up nearly 4 percent, while Alphabet slid 1.6 percent Tuesday."
+  },
+  {
+   "source": "24/7 Wall St.",
+   "title": "Small caps get the squeeze test",
+   "url": "https://247wallst.com/investing/2026/12/30/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning/",
+   "take": "With the 10-year at 5 percent and November PCE hotter than forecast, small caps are the margin of the trade: IWM is down 3 percent over the past month against SPY's 1.1 percent gain. Floating-rate borrowers feel this first, and the tape decides who survives the squeeze."
+  },
+  {
+   "source": "TheStreet",
+   "title": "Oil slides on a surprise stockpile build",
+   "url": "https://pro.thestreet.com/stock-market-today/the-us-day-ahead-the-fomc-minutes-headline-another-light-day",
+   "take": "Crude is down about 2.6 percent this morning after a private survey showed an unexpected jump in U.S. stockpiles, unwinding part of the Cuba-strike bid that pushed Brent near 88. Energy was the year's best trade at plus 40 percent, and this is the first test of that bid."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7365.52,
+   "chg": "-0.38%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 50227.24,
+   "chg": "-0.45%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24819.95,
+   "chg": "-0.47%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.07,
+   "chg": "+0.08%"
+  },
+  {
+   "name": "VIX",
+   "value": 15.52,
+   "chg": "-0.19%"
+  },
+  {
+   "name": "Gold",
+   "value": 3554.2,
+   "chg": "-0.28%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 48843.0,
+   "chg": "+1.29%"
+  }
+ ],
+ "podcasts": {
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ },
+ "audio": "audio/read-daily/2026-12-30.mp3",
+ "audio_seconds": 77
 }
