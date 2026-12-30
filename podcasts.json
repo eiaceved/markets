@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:17:00+00:00",
+  "updated": "2026-12-30T15:15:32+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -58,6 +58,11 @@
     }
   ],
   "latest": [
+    {
+      "show": "Morgan Stanley Thoughts on the Market",
+      "title": "Midterms Could Delay the AI Buildout, Not Derail It",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/ai-data-centers-midterm-elections-ariana-salvatore"
+    },
     {
       "show": "JPMorgan Making Sense",
       "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world",
