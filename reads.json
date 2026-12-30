@@ -1,6 +1,6 @@
 {
  "label": "Tuesday, December 29, 2026 · the shrug edition",
- "updated": "2026-12-29T21:12:51+00:00",
+ "updated": "2026-12-30T00:57:32+00:00",
  "items": [
   {
    "source": "Reuters",
@@ -56,18 +56,18 @@
   },
   {
    "name": "VIX",
-   "value": 15.53,
-   "chg": "+0.65%"
+   "value": 15.55,
+   "chg": "+0.78%"
   },
   {
    "name": "Gold",
-   "value": 3555.1,
-   "chg": "-1.33%"
+   "value": 3556.4,
+   "chg": "-0.22%"
   },
   {
    "name": "Bitcoin",
-   "value": 48044.0,
-   "chg": "-1.27%"
+   "value": 48100.0,
+   "chg": "-1.77%"
   }
  ],
  "podcasts": {
