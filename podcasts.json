@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:15:32+00:00",
+  "updated": "2026-12-31T15:17:12+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -59,9 +59,9 @@
   ],
   "latest": [
     {
-      "show": "Morgan Stanley Thoughts on the Market",
-      "title": "Midterms Could Delay the AI Buildout, Not Derail It",
-      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/ai-data-centers-midterm-elections-ariana-salvatore"
+      "show": "WSJ What's News",
+      "title": "Investors Hunt for Clues About 2027's Rate Hikes",
+      "url": "https://www.wsj.com/podcasts/whats-news"
     },
     {
       "show": "JPMorgan Making Sense",
@@ -69,9 +69,9 @@
       "url": "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892"
     },
     {
-      "show": "WSJ",
-      "title": "The Stock Market Winners and Losers of 2026",
-      "url": "https://podcasts.apple.com/us/podcast/the-stock-market-winners-and-losers-of-2026/id152016440?i=1000809605697"
+      "show": "Morgan Stanley Thoughts on the Market",
+      "title": "Midterms Could Delay the AI Buildout, Not Derail It",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/ai-data-centers-midterm-elections-ariana-salvatore"
     }
   ],
   "wsj": {
