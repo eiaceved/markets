@@ -1,78 +1,78 @@
 {
-  "label": "Thursday, December 31, 2026 \u00b7 the countdown edition",
-  "updated": "2026-12-31T15:16:58+00:00",
-  "items": [
-    {
-      "source": "Yahoo Finance",
-      "title": "The Fed minutes read hawkish on inflation",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-31-072000614.html",
-      "take": "The December minutes show almost every official sees inflation risks elevated and skewed to the upside, many want more hikes, and a few argued for a half-point move before settling on the 25 basis points. The median forecast calls for two more hikes in 2027, with 8 of 19 members expecting three, and traders price an 85 percent chance of a hike on January 27."
-    },
-    {
-      "source": "Particle News",
-      "title": "A third straight red day, and Santa skips again",
-      "url": "https://particle.news/story/us-stocks-slip-as-fed-minutes-raise-odds-of-january-rate-hike",
-      "take": "The S&P fell 0.8 percent to 7,331 Wednesday, the Dow lost 1 percent, and the Nasdaq slipped 0.8 percent on thin year-end volume, a third straight down day. The Santa Claus window has now been a loser three straight years, the longest such streak since the index grew to 500 stocks in 1957."
-    },
-    {
-      "source": "Livemint",
-      "title": "The year-end scorecard: plus 7, and Tesla's first red year",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-dow-jones-nasdaq-futures-trade-mixed-after-fomc-meeting-minutes-will-fed-hike-interest-in-jan-11798695354411.html",
-      "take": "Futures are mixed in thin holiday trade as the market enters the final session of 2026, where the S&P is set to close the year up more than 7 percent, below the two-decade average of 10. Tesla is headed for its first yearly decline since 2022, down about 22 percent, and Nvidia dropped 2.5 percent Wednesday amid chip weakness."
-    },
-    {
-      "source": "Macropedic",
-      "title": "What the minutes really changed",
-      "url": "https://macropedic.substack.com/p/macro-themes-wednesday-december-30",
-      "take": "The minutes did not drive Wednesday's selloff: the S&P sat at 7,317 a minute before the release and 7,322 after. The real shift is the higher neutral-rate dots, median 3.4 percent, which make 4 to 4.25 percent less restrictive than it looks, so the hike path extends; the 2-year between 4.60 and 4.90 is the tell."
-    },
-    {
-      "source": "Charles Schwab",
-      "title": "A quiet calendar to close the year",
-      "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-      "take": "No major data or earnings land today, and bond markets close at 2pm Eastern, so the year ends on a thin tape. Copper rose 1.4 percent trying to reignite a rally that stalled early this week, while gold stays under pressure from the climbing dollar and hike worries."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7296.99,
-      "chg": "-0.47%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 49687.54,
-      "chg": "-0.55%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24588.77,
-      "chg": "-0.57%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.17,
-      "chg": "+2.16%"
-    },
-    {
-      "name": "VIX",
-      "value": 17.61,
-      "chg": "+4.70%"
-    },
-    {
-      "name": "Gold",
-      "value": 3603.2,
-      "chg": "+1.97%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 50393.0,
-      "chg": "+3.13%"
-    }
-  ],
-  "podcasts": {
-    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ "label": "Thursday, December 31, 2026 · the countdown edition",
+ "updated": "2026-12-31T15:52:19+00:00",
+ "items": [
+  {
+   "source": "Yahoo Finance",
+   "title": "The Fed minutes read hawkish on inflation",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-31-072000614.html",
+   "take": "The December minutes show almost every official sees inflation risks elevated and skewed to the upside, many want more hikes, and a few argued for a half-point move before settling on the 25 basis points. The median forecast calls for two more hikes in 2027, with 8 of 19 members expecting three, and traders price an 85 percent chance of a hike on January 27."
   },
-  "audio": "audio/read-daily/2026-12-31.mp3",
-  "audio_seconds": 88
+  {
+   "source": "Particle News",
+   "title": "A third straight red day, and Santa skips again",
+   "url": "https://particle.news/story/us-stocks-slip-as-fed-minutes-raise-odds-of-january-rate-hike",
+   "take": "The S&P fell 0.8 percent to 7,331 Wednesday, the Dow lost 1 percent, and the Nasdaq slipped 0.8 percent on thin year-end volume, a third straight down day. The Santa Claus window has now been a loser three straight years, the longest such streak since the index grew to 500 stocks in 1957."
+  },
+  {
+   "source": "Livemint",
+   "title": "The year-end scorecard: plus 7, and Tesla's first red year",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-dow-jones-nasdaq-futures-trade-mixed-after-fomc-meeting-minutes-will-fed-hike-interest-in-jan-11798695354411.html",
+   "take": "Futures are mixed in thin holiday trade as the market enters the final session of 2026, where the S&P is set to close the year up more than 7 percent, below the two-decade average of 10. Tesla is headed for its first yearly decline since 2022, down about 22 percent, and Nvidia dropped 2.5 percent Wednesday amid chip weakness."
+  },
+  {
+   "source": "Macropedic",
+   "title": "What the minutes really changed",
+   "url": "https://macropedic.substack.com/p/macro-themes-wednesday-december-30",
+   "take": "The minutes did not drive Wednesday's selloff: the S&P sat at 7,317 a minute before the release and 7,322 after. The real shift is the higher neutral-rate dots, median 3.4 percent, which make 4 to 4.25 percent less restrictive than it looks, so the hike path extends; the 2-year between 4.60 and 4.90 is the tell."
+  },
+  {
+   "source": "Charles Schwab",
+   "title": "A quiet calendar to close the year",
+   "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+   "take": "No major data or earnings land today, and bond markets close at 2pm Eastern, so the year ends on a thin tape. Copper rose 1.4 percent trying to reignite a rally that stalled early this week, while gold stays under pressure from the climbing dollar and hike worries."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7262.34,
+   "chg": "-0.94%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 49495.47,
+   "chg": "-0.93%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24449.15,
+   "chg": "-1.13%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.17,
+   "chg": "+2.35%"
+  },
+  {
+   "name": "VIX",
+   "value": 18.36,
+   "chg": "+9.16%"
+  },
+  {
+   "name": "Gold",
+   "value": 3603.2,
+   "chg": "+1.97%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 50112.0,
+   "chg": "+2.53%"
+  }
+ ],
+ "podcasts": {
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ },
+ "audio": "audio/read-daily/2026-12-31.mp3",
+ "audio_seconds": 88
 }
