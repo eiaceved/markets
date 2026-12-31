@@ -1,6 +1,6 @@
 {
  "label": "Thursday, December 31, 2026 · the countdown edition",
- "updated": "2026-12-31T19:01:35+00:00",
+ "updated": "2026-12-31T21:36:25+00:00",
  "items": [
   {
    "source": "Yahoo Finance",
@@ -36,38 +36,38 @@
  "tape": [
   {
    "name": "S&P 500",
-   "value": 7237.26,
-   "chg": "-1.28%"
+   "value": 7265.61,
+   "chg": "-0.90%"
   },
   {
    "name": "Dow 30",
-   "value": 49368.95,
-   "chg": "-1.19%"
+   "value": 49520.78,
+   "chg": "-0.88%"
   },
   {
    "name": "Nasdaq",
-   "value": 24363.51,
-   "chg": "-1.48%"
+   "value": 24493.17,
+   "chg": "-0.96%"
   },
   {
    "name": "10-Yr",
    "value": 5.2,
-   "chg": "+2.93%"
+   "chg": "+2.85%"
   },
   {
    "name": "VIX",
-   "value": 18.68,
-   "chg": "+11.06%"
+   "value": 17.69,
+   "chg": "+5.17%"
   },
   {
    "name": "Gold",
-   "value": 3590.8,
-   "chg": "+1.62%"
+   "value": 3584.8,
+   "chg": "+1.45%"
   },
   {
    "name": "Bitcoin",
-   "value": 49098.0,
-   "chg": "+1.73%"
+   "value": 49398.0,
+   "chg": "+1.05%"
   }
  ],
  "podcasts": {
