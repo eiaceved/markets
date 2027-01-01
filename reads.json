@@ -1,78 +1,78 @@
 {
-  "label": "Friday, January 1, 2027 \u00b7 the new year edition",
-  "updated": "2027-01-01T15:07:11+00:00",
-  "items": [
-    {
-      "source": "CNBC",
-      "title": "2026 ends on a four-day losing streak",
-      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-      "take": "The S&P closed the year at 7,265.61, down 0.9 percent Thursday, its fourth straight red session, and finished 2026 up 6.1 percent, its smallest annual gain in four years. December was the fourth losing month in a row, the longest such run since 2011."
-    },
-    {
-      "source": "TheStreet",
-      "title": "A worst-in-years final day, on an Iran report",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
-      "take": "The S&P fell on the final trading day for a sixth straight year, the longest streak in data back to 1929, and Thursday's drop was the biggest last-day decline since 2015. A New York Times report that Trump is weighing new strikes on Iran pushed oil up nearly 6 percent and the 10-year to 5.21 percent, its first year-end close above 5 since 2001."
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "The year's scoreboard, and a Tesla correction",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
-      "take": "The modest year masks a wild ride: cybersecurity edged past memory chips as 2026's top AI trade, Moderna gained 764.7 percent as the best S&P member while Fair Isaac fell 64.6 percent, and energy rose 40 percent. A correction to yesterday's read: Tesla ended 2026 down about 13 percent, not 22, its second-worst year since 2010."
-    },
-    {
-      "source": "Ndaq",
-      "title": "Yields and the dollar close the year loudly",
-      "url": "https://ndaq.com/market-close-thursday-december-31-2026/",
-      "take": "The 2-year yield jumped 14 basis points to 4.98 percent, a 52-week high, the 10-year climbed to 5.21, and the dollar hit its highest level in nearly two years, with futures implying an 87 percent chance of a January hike. Virginia also became the fifth state this month to declare a cyberattack emergency."
-    },
-    {
-      "source": "CEO Economy",
-      "title": "Oil moved the day: Chevron up, Anthropic down",
-      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31",
-      "take": "Chevron and Exxon led the final session on the oil jump while Anthropic fell 5.65 percent and CoreWeave 4.18 percent, and the VIX jumped 5.2 percent to 17.69, up 19 percent for the week. For the full year the Russell 2000 gained 5.6 percent and the chip index 31.9 percent."
-    }
-  ],
-  "tape": [
-    {
-      "name": "S&P 500",
-      "value": 7265.61,
-      "chg": "-0.90%"
-    },
-    {
-      "name": "Dow 30",
-      "value": 49520.78,
-      "chg": "-0.88%"
-    },
-    {
-      "name": "Nasdaq",
-      "value": 24493.17,
-      "chg": "-0.96%"
-    },
-    {
-      "name": "10-Yr",
-      "value": 5.2,
-      "chg": "+2.85%"
-    },
-    {
-      "name": "VIX",
-      "value": 17.69,
-      "chg": "+0.00%"
-    },
-    {
-      "name": "Gold",
-      "value": 3588.9,
-      "chg": "+1.56%"
-    },
-    {
-      "name": "Bitcoin",
-      "value": 49011.0,
-      "chg": "-3.30%"
-    }
-  ],
-  "podcasts": {
-    "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ "label": "Friday, January 1, 2027 · the new year edition",
+ "updated": "2027-01-01T16:12:57+00:00",
+ "items": [
+  {
+   "source": "CNBC",
+   "title": "2026 ends on a four-day losing streak",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "take": "The S&P closed the year at 7,265.61, down 0.9 percent Thursday, its fourth straight red session, and finished 2026 up 6.1 percent, its smallest annual gain in four years. December was the fourth losing month in a row, the longest such run since 2011."
   },
-  "audio": "audio/read-daily/2027-01-01.mp3",
-  "audio_seconds": 72
+  {
+   "source": "TheStreet",
+   "title": "A worst-in-years final day, on an Iran report",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+   "take": "The S&P fell on the final trading day for a sixth straight year, the longest streak in data back to 1929, and Thursday's drop was the biggest last-day decline since 2015. A New York Times report that Trump is weighing new strikes on Iran pushed oil up nearly 6 percent and the 10-year to 5.21 percent, its first year-end close above 5 since 2001."
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "The year's scoreboard, and a Tesla correction",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+   "take": "The modest year masks a wild ride: cybersecurity edged past memory chips as 2026's top AI trade, Moderna gained 764.7 percent as the best S&P member while Fair Isaac fell 64.6 percent, and energy rose 40 percent. A correction to yesterday's read: Tesla ended 2026 down about 13 percent, not 22, its second-worst year since 2010."
+  },
+  {
+   "source": "Ndaq",
+   "title": "Yields and the dollar close the year loudly",
+   "url": "https://ndaq.com/market-close-thursday-december-31-2026/",
+   "take": "The 2-year yield jumped 14 basis points to 4.98 percent, a 52-week high, the 10-year climbed to 5.21, and the dollar hit its highest level in nearly two years, with futures implying an 87 percent chance of a January hike. Virginia also became the fifth state this month to declare a cyberattack emergency."
+  },
+  {
+   "source": "CEO Economy",
+   "title": "Oil moved the day: Chevron up, Anthropic down",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31",
+   "take": "Chevron and Exxon led the final session on the oil jump while Anthropic fell 5.65 percent and CoreWeave 4.18 percent, and the VIX jumped 5.2 percent to 17.69, up 19 percent for the week. For the full year the Russell 2000 gained 5.6 percent and the chip index 31.9 percent."
+  }
+ ],
+ "tape": [
+  {
+   "name": "S&P 500",
+   "value": 7265.61,
+   "chg": "-0.90%"
+  },
+  {
+   "name": "Dow 30",
+   "value": 49520.78,
+   "chg": "-0.88%"
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24493.17,
+   "chg": "-0.96%"
+  },
+  {
+   "name": "10-Yr",
+   "value": 5.2,
+   "chg": "+2.85%"
+  },
+  {
+   "name": "VIX",
+   "value": 17.69,
+   "chg": "+0.00%"
+  },
+  {
+   "name": "Gold",
+   "value": 3588.9,
+   "chg": "+1.56%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": 49061.0,
+   "chg": "-0.75%"
+  }
+ ],
+ "podcasts": {
+  "rotated": "Bloomberg Surveillance: Prospects of Year End Rally"
+ },
+ "audio": "audio/read-daily/2027-01-01.mp3",
+ "audio_seconds": 72
 }
