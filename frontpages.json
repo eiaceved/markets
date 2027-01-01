@@ -1,106 +1,132 @@
 {
-  "updated": "2026-12-31T15:18:03+00:00",
-  "label": "Thursday, December 31, 2026",
+  "updated": "2027-01-01T07:08:48-07:00",
+  "label": "Friday, January 1, 2027",
   "pages": [
     {
       "name": "New York Times",
       "source": "nytimes.com",
-      "img": "frontpages/nyt-2026-12-31.jpg",
-      "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-31/front-page-large.jpg"
+      "img": "frontpages/nyt-2027-01-01.jpg",
+      "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2027-01-01/front-page-large.jpg"
     },
     {
       "name": "LA Times",
       "source": "latimes.com",
-      "img": "frontpages/lat-2026-12-31.jpg",
-      "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-31/front-page-large.jpg"
+      "img": "frontpages/lat-2027-01-01.jpg",
+      "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2027-01-01/front-page-large.jpg"
     },
     {
-      "name": "WSJ",
-      "source": "wsj.com",
-      "img": "frontpages/wsj-2026-12-31.jpg",
-      "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-12-31/front-page-large.jpg"
+      "name": "Chicago Tribune",
+      "source": "chicagotribune.com",
+      "img": "frontpages/trib-2027-01-01.jpg",
+      "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2027-01-01/front-page-large.jpg"
     },
     {
       "name": "Boston Globe",
       "source": "bostonglobe.com",
-      "img": "frontpages/globe-2026-12-31.jpg",
-      "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-31/front-page-large.jpg"
+      "img": "frontpages/globe-2027-01-01.jpg",
+      "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2027-01-01/front-page-large.jpg"
     }
   ],
   "history": [
     {
-      "label": "Wednesday, December 30, 2026",
+      "label": "Friday, December 25, 2026",
+      "date": "2026-12-25",
       "pages": [
         {
           "name": "New York Times",
           "source": "nytimes.com",
-          "img": "frontpages/nyt-2026-12-30.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-30/front-page-large.jpg"
+          "img": "frontpages/nyt-2026-12-25.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-25/front-page-large.jpg"
         },
         {
           "name": "LA Times",
           "source": "latimes.com",
-          "img": "frontpages/lat-2026-12-30.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-30/front-page-large.jpg"
-        },
-        {
-          "name": "USA Today",
-          "source": "usatoday.com",
-          "img": "frontpages/usat-2026-12-30.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/usat/2026-12-30/front-page-large.jpg"
+          "img": "frontpages/lat-2026-12-25.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-25/front-page-large.jpg"
         },
         {
           "name": "Chicago Tribune",
           "source": "chicagotribune.com",
-          "img": "frontpages/trib-2026-12-30.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-30/front-page-large.jpg"
-        }
-      ]
-    },
-    {
-      "label": "Tuesday, December 29, 2026",
-      "pages": [
-        {
-          "name": "New York Times",
-          "source": "nytimes.com",
-          "img": "frontpages/nyt-2026-12-29.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-29/front-page-large.jpg"
-        },
-        {
-          "name": "LA Times",
-          "source": "latimes.com",
-          "img": "frontpages/lat-2026-12-29.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-29/front-page-large.jpg"
-        },
-        {
-          "name": "WSJ",
-          "source": "wsj.com",
-          "img": "frontpages/wsj-2026-12-29.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-12-29/front-page-large.jpg"
-        },
-        {
-          "name": "USA Today",
-          "source": "usatoday.com",
-          "img": "frontpages/usat-2026-12-29.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/usat/2026-12-29/front-page-large.jpg"
-        },
-        {
-          "name": "Chicago Tribune",
-          "source": "chicagotribune.com",
-          "img": "frontpages/trib-2026-12-29.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-29/front-page-large.jpg"
+          "img": "frontpages/trib-2026-12-25.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-25/front-page-large.jpg"
         },
         {
           "name": "Boston Globe",
           "source": "bostonglobe.com",
-          "img": "frontpages/globe-2026-12-29.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-29/front-page-large.jpg"
+          "img": "frontpages/globe-2026-12-25.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-25/front-page-large.jpg"
         }
       ]
     },
     {
-      "date": "2026-12-28",
+      "label": "Saturday, December 26, 2026",
+      "date": "2026-12-26",
+      "pages": [
+        {
+          "name": "New York Times",
+          "source": "nytimes.com",
+          "img": "frontpages/nyt-2026-12-26.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-26/front-page-large.jpg"
+        },
+        {
+          "name": "LA Times",
+          "source": "latimes.com",
+          "img": "frontpages/lat-2026-12-26.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-26/front-page-large.jpg"
+        },
+        {
+          "name": "WSJ",
+          "source": "wsj.com",
+          "img": "frontpages/wsj-2026-12-26.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-12-26/front-page-large.jpg"
+        },
+        {
+          "name": "Chicago Tribune",
+          "source": "chicagotribune.com",
+          "img": "frontpages/trib-2026-12-26.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-26/front-page-large.jpg"
+        },
+        {
+          "name": "Boston Globe",
+          "source": "bostonglobe.com",
+          "img": "frontpages/globe-2026-12-26.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-26/front-page-large.jpg"
+        }
+      ]
+    },
+    {
+      "label": "Sunday, December 27, 2026",
+      "date": "2026-12-27",
+      "pages": [
+        {
+          "name": "New York Times",
+          "source": "nytimes.com",
+          "img": "frontpages/nyt-2026-12-27.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-27/front-page-large.jpg"
+        },
+        {
+          "name": "LA Times",
+          "source": "latimes.com",
+          "img": "frontpages/lat-2026-12-27.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-27/front-page-large.jpg"
+        },
+        {
+          "name": "Chicago Tribune",
+          "source": "chicagotribune.com",
+          "img": "frontpages/trib-2026-12-27.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-27/front-page-large.jpg"
+        },
+        {
+          "name": "Boston Globe",
+          "source": "bostonglobe.com",
+          "img": "frontpages/globe-2026-12-27.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-27/front-page-large.jpg"
+        }
+      ]
+    },
+    {
       "label": "Monday, December 28, 2026",
+      "date": "2026-12-28",
       "pages": [
         {
           "name": "New York Times",
@@ -141,134 +167,104 @@
       ]
     },
     {
-      "date": "2026-12-27",
-      "label": "Sunday, December 27, 2026",
+      "label": "Tuesday, December 29, 2026",
+      "date": "2026-12-29",
       "pages": [
         {
           "name": "New York Times",
           "source": "nytimes.com",
-          "img": "frontpages/nyt-2026-12-27.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-27/front-page-large.jpg"
+          "img": "frontpages/nyt-2026-12-29.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-29/front-page-large.jpg"
         },
         {
           "name": "LA Times",
           "source": "latimes.com",
-          "img": "frontpages/lat-2026-12-27.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-27/front-page-large.jpg"
-        },
-        {
-          "name": "Chicago Tribune",
-          "source": "chicagotribune.com",
-          "img": "frontpages/trib-2026-12-27.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-27/front-page-large.jpg"
-        },
-        {
-          "name": "Boston Globe",
-          "source": "bostonglobe.com",
-          "img": "frontpages/globe-2026-12-27.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-27/front-page-large.jpg"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "label": "Saturday, December 26, 2026",
-      "pages": [
-        {
-          "name": "New York Times",
-          "source": "nytimes.com",
-          "img": "frontpages/nyt-2026-12-26.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-26/front-page-large.jpg"
-        },
-        {
-          "name": "LA Times",
-          "source": "latimes.com",
-          "img": "frontpages/lat-2026-12-26.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-26/front-page-large.jpg"
+          "img": "frontpages/lat-2026-12-29.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-29/front-page-large.jpg"
         },
         {
           "name": "WSJ",
           "source": "wsj.com",
-          "img": "frontpages/wsj-2026-12-26.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-12-26/front-page-large.jpg"
+          "img": "frontpages/wsj-2026-12-29.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-12-29/front-page-large.jpg"
+        },
+        {
+          "name": "USA Today",
+          "source": "usatoday.com",
+          "img": "frontpages/usat-2026-12-29.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/usat/2026-12-29/front-page-large.jpg"
         },
         {
           "name": "Chicago Tribune",
           "source": "chicagotribune.com",
-          "img": "frontpages/trib-2026-12-26.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-26/front-page-large.jpg"
+          "img": "frontpages/trib-2026-12-29.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-29/front-page-large.jpg"
         },
         {
           "name": "Boston Globe",
           "source": "bostonglobe.com",
-          "img": "frontpages/globe-2026-12-26.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-26/front-page-large.jpg"
+          "img": "frontpages/globe-2026-12-29.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-29/front-page-large.jpg"
         }
       ]
     },
     {
-      "date": "2026-12-25",
-      "label": "Friday, December 25, 2026",
+      "label": "Wednesday, December 30, 2026",
+      "date": "2026-12-30",
       "pages": [
         {
           "name": "New York Times",
           "source": "nytimes.com",
-          "img": "frontpages/nyt-2026-12-25.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-25/front-page-large.jpg"
+          "img": "frontpages/nyt-2026-12-30.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-30/front-page-large.jpg"
         },
         {
           "name": "LA Times",
           "source": "latimes.com",
-          "img": "frontpages/lat-2026-12-25.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-25/front-page-large.jpg"
+          "img": "frontpages/lat-2026-12-30.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-30/front-page-large.jpg"
+        },
+        {
+          "name": "USA Today",
+          "source": "usatoday.com",
+          "img": "frontpages/usat-2026-12-30.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/usat/2026-12-30/front-page-large.jpg"
         },
         {
           "name": "Chicago Tribune",
           "source": "chicagotribune.com",
-          "img": "frontpages/trib-2026-12-25.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-25/front-page-large.jpg"
-        },
-        {
-          "name": "Boston Globe",
-          "source": "bostonglobe.com",
-          "img": "frontpages/globe-2026-12-25.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-25/front-page-large.jpg"
+          "img": "frontpages/trib-2026-12-30.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-30/front-page-large.jpg"
         }
       ]
     },
     {
-      "date": "2026-12-24",
-      "label": "Thursday, December 24, 2026",
+      "label": "Thursday, December 31, 2026",
+      "date": "2026-12-31",
       "pages": [
         {
           "name": "New York Times",
           "source": "nytimes.com",
-          "img": "frontpages/nyt-2026-12-24.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-24/front-page-large.jpg"
+          "img": "frontpages/nyt-2026-12-31.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ny_nyt/2026-12-31/front-page-large.jpg"
         },
         {
           "name": "LA Times",
           "source": "latimes.com",
-          "img": "frontpages/lat-2026-12-24.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-24/front-page-large.jpg"
+          "img": "frontpages/lat-2026-12-31.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ca_lat/2026-12-31/front-page-large.jpg"
         },
         {
           "name": "WSJ",
           "source": "wsj.com",
-          "img": "frontpages/wsj-2026-12-24.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-12-24/front-page-large.jpg"
-        },
-        {
-          "name": "Chicago Tribune",
-          "source": "chicagotribune.com",
-          "img": "frontpages/trib-2026-12-24.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/il_ct/2026-12-24/front-page-large.jpg"
+          "img": "frontpages/wsj-2026-12-31.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/wsj/2026-12-31/front-page-large.jpg"
         },
         {
           "name": "Boston Globe",
           "source": "bostonglobe.com",
-          "img": "frontpages/globe-2026-12-24.jpg",
-          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-24/front-page-large.jpg"
+          "img": "frontpages/globe-2026-12-31.jpg",
+          "url": "https://d2dr22b2lm4tvw.cloudfront.net/ma_bg/2026-12-31/front-page-large.jpg"
         }
       ]
     }

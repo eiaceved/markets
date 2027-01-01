@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:17:12+00:00",
+  "updated": "2027-01-01T15:07:43+00:00",
   "shows": [
     {
       "name": "What's News",
@@ -59,19 +59,24 @@
   ],
   "latest": [
     {
+      "show": "Bloomberg Surveillance",
+      "title": "Markets Wrap 2026",
+      "url": "https://podcasts.apple.com/us/podcast/bloomberg-surveillance/id296237493"
+    },
+    {
       "show": "WSJ What's News",
       "title": "Investors Hunt for Clues About 2027's Rate Hikes",
       "url": "https://www.wsj.com/podcasts/whats-news"
     },
     {
-      "show": "JPMorgan Making Sense",
-      "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world",
-      "url": "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829?i=1000808230892"
-    },
-    {
       "show": "Morgan Stanley Thoughts on the Market",
       "title": "Midterms Could Delay the AI Buildout, Not Derail It",
-      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/ai-data-centers-midterm-elections-ariana-salvatore"
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/"
+    },
+    {
+      "show": "JPMorgan Making Sense",
+      "title": "Credit markets in 2027: AI, software and defaults in a high-for-long world",
+      "url": "https://podcasts.apple.com/us/podcast/credit-markets-in-2027-ai-software-and-defaults-in/id1456184829"
     }
   ],
   "wsj": {
